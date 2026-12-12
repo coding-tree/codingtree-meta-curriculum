@@ -26,7 +26,11 @@
   --rose-dim: #6b1a2a;
   --text: #e2e8f0;
   --text-muted: #94a3b8;
-  --text-dim: #475569;
+  --text-dim: #8592a6;
+  --green-text: #6ee7b7;
+  --cyan-text: #67e8f9;
+  --amber-text: #fcd34d;
+  --violet-text: #c4b5fd;
   --trunk: #365314;
 }
 
@@ -39,7 +43,7 @@ body { background: var(--bg); font-family: 'Outfit', sans-serif; color: var(--te
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
 <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 <script type="text/babel">
-const { useState, useCallback, useRef, useEffect } = React;
+const { useState, useRef, useEffect } = React;
 
 const STYLE = `
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
@@ -64,7 +68,11 @@ const STYLE = `
   --rose-dim: #6b1a2a;
   --text: #e2e8f0;
   --text-muted: #94a3b8;
-  --text-dim: #475569;
+  --text-dim: #8592a6;
+  --green-text: #6ee7b7;
+  --cyan-text: #67e8f9;
+  --amber-text: #fcd34d;
+  --violet-text: #c4b5fd;
   --trunk: #365314;
 }
 
@@ -148,22 +156,6 @@ const MODULES = [
     project: "Tekstowa gra RPG z postacią, ekwipunkiem (słownik) i systemem walki",
     outcomes: ["Pisze programy w edytorze kodu", "Rozumie typowanie i błędy", "Tworzy i wywołuje własne funkcje"],
   },
-  {
-    id: "WEB1",
-    level: "builder",
-    step: "belt.green.the-web",
-    title: "Web — HTML & CSS",
-    subtitle: "Twoja pierwsza strona",
-    duration: "~12 tygodni",
-    frequency: "1x/tyg, 90 min",
-    prereq: "S2",
-    unlocks: ["WEB2"],
-    summary: "Budowanie stron internetowych — struktura HTML i stylowanie CSS.",
-    skills: ["Struktura dokumentu HTML", "Tagi semantyczne", "CSS selektory i właściwości", "Flexbox i podstawy Grid", "Responsywność (media queries)", "Formularze HTML"],
-    tools: ["VS Code + Live Server", "Chrome DevTools", "Figma (podstawy)"],
-    project: "Portfolio osobiste — strona o sobie z galerią projektów, responsywna na mobile",
-    outcomes: ["Buduje wielostronicową witrynę", "Styluje za pomocą Flexbox/Grid", "Rozumie responsywność"],
-  },
 
   // ── CREATOR (13-14) ──
   {
@@ -181,6 +173,22 @@ const MODULES = [
     tools: ["VS Code", "Git + GitHub", "API: OpenWeatherMap, PokeAPI"],
     project: "Aplikacja pogodowa pobierająca dane z API, zapisująca historię do pliku JSON",
     outcomes: ["Tworzy klasy i korzysta z OOP", "Pracuje z zewnętrznymi bibliotekami", "Używa Git do wersjonowania kodu"],
+  },
+  {
+    id: "WEB1",
+    level: "creator",
+    step: "belt.green.the-web",
+    title: "Web — HTML & CSS",
+    subtitle: "Twoja pierwsza strona",
+    duration: "~12 tygodni",
+    frequency: "1x/tyg, 90 min",
+    prereq: "S2",
+    unlocks: ["WEB2"],
+    summary: "Budowanie stron internetowych — struktura HTML i stylowanie CSS.",
+    skills: ["Struktura dokumentu HTML", "Tagi semantyczne", "CSS selektory i właściwości", "Flexbox i podstawy Grid", "Responsywność (media queries)", "Formularze HTML"],
+    tools: ["VS Code + Live Server", "Chrome DevTools", "Figma (podstawy)"],
+    project: "Portfolio osobiste — strona o sobie z galerią projektów, responsywna na mobile",
+    outcomes: ["Buduje wielostronicową witrynę", "Styluje za pomocą Flexbox/Grid", "Rozumie responsywność"],
   },
   {
     id: "WEB2",
@@ -251,83 +259,308 @@ const MODULES = [
 ];
 
 const LEVEL_COLORS = {
-  explorer: { main: "var(--green)", dim: "var(--green-dim)", bright: "var(--green-bright)" },
-  builder: { main: "var(--cyan)", dim: "var(--cyan-dim)", bright: "var(--cyan)" },
-  creator: { main: "var(--amber)", dim: "var(--amber-dim)", bright: "var(--amber)" },
-  developer: { main: "var(--violet)", dim: "var(--violet-dim)", bright: "var(--violet)" },
+  explorer: { main: "var(--green)", dim: "var(--green-dim)", bright: "var(--green-bright)", text: "var(--green-text)" },
+  builder: { main: "var(--cyan)", dim: "var(--cyan-dim)", bright: "var(--cyan)", text: "var(--cyan-text)" },
+  creator: { main: "var(--amber)", dim: "var(--amber-dim)", bright: "var(--amber)", text: "var(--amber-text)" },
+  developer: { main: "var(--violet)", dim: "var(--violet-dim)", bright: "var(--violet)", text: "var(--violet-text)" },
 };
 
-/* Kroki Curriculum Map (step id → etykieta). Nazwy pasów jak w block-lab (curriculum-step-ids.json). */
-const STEP_LABELS = {
-  "belt.baby-bird.how-a-computer-thinks": "Krok: Baby Bird",
-  "belt.white.first-programs": "Krok: Biały pas",
-  "belt.orange.games-with-logic": "Krok: Pomarańczowy pas",
-  "belt.blue.first-real-language": "Krok: Niebieski pas",
-  "belt.yellow-green.scripts-and-history": "Krok: Żółto-zielony pas",
-  "belt.green.the-web": "Krok: Zielony pas",
-  "belt.brown.servers-and-apps": "Krok: Brązowy pas",
-  "side.tech-world": "Ścieżka: Świat technologii dziś",
-};
+/* ─── DATA: Stopnie i ścieżki boczne ───
+   Skopiowane z ctdojo-curriculum/curriculum-map.json, commit 2503778 (2026-11-30).
+   Nazw, umiejętności i narzędzi nie zmieniamy tutaj. Linki tylko do publicznych stron. */
+
+const RANKS = [
+  {
+    id: "belt.baby-bird.how-a-computer-thinks",
+    name: "Baby Bird",
+    belt: [],
+    level: "explorer",
+    skill: "Jak myśli komputer",
+    tools: ["zabawy bez komputera", "prezentacje"],
+    materials: [
+      { title: "Włącz, wyłącz (Malusi)", url: "https://prez.codingtree.pl/wlacz-wylacz-pl.html" },
+      { title: "Wzorce (Malusi)", url: "https://prez.codingtree.pl/wzorce-pl.html" },
+      { title: "Pikselki (Malusi)", url: "https://prez.codingtree.pl/pikselki-pl.html" },
+      { title: "Części komputera (Malusi)", url: "https://prez.codingtree.pl/czesci-komputera-pl.html" },
+    ],
+  },
+  {
+    id: "belt.white.first-programs",
+    name: "Biały pas",
+    belt: ["#f8fafc"],
+    level: "explorer",
+    skill: "Pierwsze programy",
+    tools: ["Scratch", "BitStack"],
+    materials: [
+      { title: "Kod binarny", url: "https://prez.codingtree.pl/binary-code-pl.html" },
+      { title: "Arytmetyka binarna", url: "https://prez.codingtree.pl/binary-arithmetic-pl.html" },
+      { title: "Tekst i ASCII", url: "https://prez.codingtree.pl/ascii-text-pl.html" },
+      { title: "Bramki logiczne", url: "https://prez.codingtree.pl/logic-gates-pl.html" },
+      { title: "BitStack", url: "https://block-lab.codingtree.pl/bit-stack/" },
+    ],
+  },
+  {
+    id: "belt.orange.games-with-logic",
+    name: "Pomarańczowy pas",
+    belt: ["#f97316"],
+    level: "explorer",
+    skill: "Gry z logiką",
+    tools: ["Scratch", "PixelStack"],
+    materials: [
+      { title: "Mini szachy w Scratchu", url: "https://prez.codingtree.pl/mini-szachy-bloki-pl.html" },
+      { title: "PixelStack", url: "https://block-lab.codingtree.pl/pixel-stack/" },
+    ],
+  },
+  {
+    id: "belt.orange-blue.devices-and-messages",
+    name: "Pas pomarańczowy z niebieskim paskiem",
+    belt: ["#f97316", "#3b82f6"],
+    level: "builder",
+    skill: "Urządzenia i wiadomości",
+    tools: ["micro:bit z rozszerzeniami", "MakeCode", "RadioRoom"],
+    materials: [
+      { title: "RadioRoom", url: "https://block-lab.codingtree.pl/radio-room/" },
+      { title: "AI Block Studio", url: "https://block-lab.codingtree.pl/ai-block-studio/" },
+      { title: "MakeCode dla micro:bit", url: "https://makecode.microbit.org/" },
+    ],
+  },
+  {
+    id: "belt.blue.first-real-language",
+    name: "Niebieski pas",
+    belt: ["#3b82f6"],
+    level: "builder",
+    skill: "Pierwszy prawdziwy język",
+    tools: ["Python"],
+    materials: [
+      { title: "Python dla dzieci (materiały Coding Tree)", url: "https://github.com/coding-tree/python-materials-for-kids" },
+    ],
+  },
+  {
+    id: "belt.blue-yellow.finding-your-way",
+    name: "Pas niebieski z żółtym paskiem",
+    belt: ["#3b82f6", "#facc15"],
+    level: "builder",
+    skill: "Jak odnaleźć się w komputerze",
+    tools: ["terminal"],
+    materials: [],
+  },
+  {
+    id: "belt.yellow.tools-and-secrets",
+    name: "Żółty pas",
+    belt: ["#facc15"],
+    level: "creator",
+    skill: "Narzędzia, które działają razem, i tajemnice",
+    tools: ["terminal"],
+    materials: [],
+  },
+  {
+    id: "belt.yellow-green.scripts-and-history",
+    name: "Pas żółty z zielonym paskiem",
+    belt: ["#facc15", "#22c55e"],
+    level: "creator",
+    skill: "Skrypty i historia",
+    tools: ["skrypty bash", "git", "GitHub"],
+    materials: [],
+  },
+  {
+    id: "belt.green.the-web",
+    name: "Zielony pas",
+    belt: ["#22c55e"],
+    level: "creator",
+    skill: "Strony internetowe",
+    tools: ["HTML i CSS", "JavaScript", "Java (dla chętnych)"],
+    materials: [
+      { title: "Java na luzie", url: "https://prez.codingtree.pl/java-01-swiat-pl.html" },
+    ],
+  },
+  {
+    id: "belt.green-brown.networks",
+    name: "Pas zielony z brązowym paskiem",
+    belt: ["#22c55e", "#92400e"],
+    level: "developer",
+    skill: "Sieci",
+    tools: ["adresy IP", "porty", "DNS", "HTTP i HTTPS"],
+    materials: [],
+  },
+  {
+    id: "belt.brown.servers-and-apps",
+    name: "Brązowy pas",
+    belt: ["#92400e"],
+    level: "developer",
+    skill: "Serwery i aplikacje",
+    tools: ["serwer Linux", "Raspberry Pi", "kontenery", "Flask"],
+    materials: [],
+  },
+  {
+    id: "belt.brown-gold.defence",
+    name: "Pas brązowy ze złotym paskiem",
+    belt: ["#92400e", "#d4a017"],
+    level: "developer",
+    skill: "Obrona",
+    tools: ["logi", "hasła", "utwardzanie serwera", "Cloudflare", "CTF"],
+    materials: [],
+  },
+  {
+    id: "belt.black.ship-it-safely",
+    name: "Czarny pas",
+    belt: ["#000000"],
+    level: "developer",
+    skill: "Wdróż to bezpiecznie",
+    tools: ["darmowa chmura", "Raspberry Pi za Cloudflare Tunnel"],
+    materials: [],
+  },
+];
+
+const SIDE_PATHS = [
+  {
+    id: "side.algorithms",
+    name: "Algorytmy i zawody",
+    materials: [
+      { title: "SortLab", url: "https://block-lab.codingtree.pl/sort-lab/" },
+      { title: "Krok po kroku (algorytmy)", url: "https://prez.codingtree.pl/algorytmy-pl.html" },
+      { title: "Bóbr (Bebras)", url: "https://bobr.edu.pl/" },
+      { title: "Codewars", url: "https://www.codewars.com/" },
+      { title: "Advent of Code", url: "https://adventofcode.com/" },
+      { title: "Olimpiada Informatyczna Juniorów", url: "https://oij.edu.pl/" },
+      { title: "Olimpiada Informatyczna", url: "https://oi.edu.pl/" },
+    ],
+  },
+  {
+    id: "side.tech-world",
+    name: "Świat technologii dziś",
+    materials: [
+      { title: "Języki programowania", url: "https://prez.codingtree.pl/jezyki-programowania-pl.html" },
+    ],
+  },
+  {
+    id: "side.gaming",
+    name: "Gry i e-sport",
+    materials: [
+      { title: "PixelStack", url: "https://block-lab.codingtree.pl/pixel-stack/" },
+      { title: "Mini szachy w Scratchu", url: "https://prez.codingtree.pl/mini-szachy-bloki-pl.html" },
+      { title: "Java na luzie", url: "https://prez.codingtree.pl/java-01-swiat-pl.html" },
+    ],
+  },
+  {
+    id: "side.digital-life",
+    name: "Cyfrowe życie",
+    materials: [],
+  },
+];
 
 /* ─── COMPONENTS ─── */
 
-const StepTag = ({ mod }) => (
-  <span
-    data-module={mod.id}
-    data-step={mod.step}
-    title={mod.step}
-    style={{
-      display: "inline-block", maxWidth: "100%",
-      fontSize: 11, color: "var(--text-muted)",
-      border: "1px solid var(--border)", background: "var(--bg)",
-      padding: "2px 8px", borderRadius: 6, overflowWrap: "break-word",
-    }}
-  >
-    {STEP_LABELS[mod.step]}
-  </span>
-);
-
-const ModuleCard = ({ mod, isSelected, onClick, isUnlocked }) => {
-  const colors = LEVEL_COLORS[mod.level];
-  const level = Object.values(LEVELS).find(l => l.id === mod.level);
-
+const StepTag = ({ mod }) => {
+  const rank = RANKS.find(r => r.id === mod.step);
+  const label = rank ? `Krok: ${rank.name}` : `Ścieżka: ${SIDE_PATHS.find(p => p.id === mod.step).name}`;
   return (
-    <div
-      onClick={onClick}
+    <span
+      data-module={mod.id}
+      data-step={mod.step}
       style={{
-        background: isSelected ? colors.dim : "var(--card)",
-        border: `2px solid ${isSelected ? colors.main : "var(--border)"}`,
-        borderRadius: 14,
-        padding: "16px 18px",
-        cursor: "pointer",
-        transition: "all 0.25s ease",
-        opacity: isUnlocked ? 1 : 0.4,
-        position: "relative",
-        overflow: "hidden",
+        display: "inline-block", maxWidth: "100%",
+        fontSize: 11, color: "var(--text-muted)",
+        border: "1px solid var(--border)", background: "var(--bg)",
+        padding: "2px 8px", borderRadius: 6, overflowWrap: "break-word",
       }}
     >
-      {isSelected && (
-        <div style={{
-          position: "absolute", top: 0, left: 0, right: 0, height: 3,
-          background: `linear-gradient(90deg, ${colors.main}, ${colors.bright})`,
-        }} />
-      )}
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 8 }}>
-        <span style={{
-          fontFamily: "'Fira Code', monospace", fontSize: 11, fontWeight: 500,
-          color: colors.main, background: colors.dim,
-          padding: "3px 8px", borderRadius: 6,
-        }}>
-          {mod.id}
-        </span>
-        <span style={{ fontSize: 11, color: "var(--text-dim)" }}>{mod.duration}</span>
+      {label}
+    </span>
+  );
+};
+
+/* Pas: jeden kolor albo kolor z paskiem. Baby Bird nie jest pasem. */
+const BeltSwatch = ({ belt }) => belt.length === 0 ? (
+  <span aria-hidden="true" style={{ width: 44, flexShrink: 0, textAlign: "center", fontSize: 20, lineHeight: 1 }}>🐣</span>
+) : (
+  <span aria-hidden="true" style={{
+    width: 44, height: 16, flexShrink: 0, borderRadius: 4,
+    border: "1px solid var(--text-dim)",
+    background: belt.length === 1
+      ? belt[0]
+      : `linear-gradient(90deg, ${belt[0]} 62%, ${belt[1]} 62% 82%, ${belt[0]} 82%)`,
+  }} />
+);
+
+const ModuleButton = ({ mod, isSelected, onClick }) => {
+  const colors = LEVEL_COLORS[mod.level];
+  return (
+    <button
+      type="button"
+      data-module-button={mod.id}
+      aria-expanded={isSelected}
+      onClick={onClick}
+      style={{
+        background: colors.dim, color: "var(--text)",
+        border: `2px solid ${isSelected ? colors.main : "transparent"}`,
+        borderRadius: 10, padding: "8px 12px", cursor: "pointer",
+        fontFamily: "'Outfit', sans-serif", fontSize: 13, fontWeight: 500, textAlign: "left",
+      }}
+    >
+      <span style={{ fontFamily: "'Fira Code', monospace", fontSize: 12, color: colors.text, marginRight: 8 }}>{mod.id}</span>
+      {mod.title} <span aria-hidden="true">{isSelected ? "▴" : "▾"}</span>
+    </button>
+  );
+};
+
+/* Wiersz stopnia albo ścieżki bocznej. Szczegóły modułu otwierają się tuż pod nim. */
+const StepRow = ({ step, selected, onSelect }) => {
+  const modules = MODULES.filter(m => m.step === step.id);
+  const selectedMod = modules.find(m => m.id === selected);
+  return (
+    <div data-row={step.id}>
+      <div style={{
+        background: "var(--card)", border: "1px solid var(--border)",
+        borderRadius: 14, padding: "16px 18px",
+      }}>
+        <div style={{ display: "flex", gap: 14, alignItems: "center" }}>
+          {step.belt && <BeltSwatch belt={step.belt} />}
+          <div style={{ minWidth: 0 }}>
+            <h3 style={{ fontSize: 16, fontWeight: 600 }}>{step.name}</h3>
+            {step.skill && <div style={{ fontSize: 14, color: "var(--text-muted)" }}>{step.skill}</div>}
+          </div>
+        </div>
+        {step.tools && (
+          <div style={{ fontSize: 12, color: "var(--text-dim)", marginTop: 10, lineHeight: 1.5 }}>
+            Narzędzia: {step.tools.join(", ")}
+          </div>
+        )}
+        {modules.length > 0 && (
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 12 }}>
+            {modules.map(mod => (
+              <ModuleButton key={mod.id} mod={mod} isSelected={selected === mod.id} onClick={() => onSelect(mod.id)} />
+            ))}
+          </div>
+        )}
+        {step.materials.length > 0 && (
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "4px 16px", marginTop: 12 }}>
+            {step.materials.map(item => (
+              <a key={item.url} href={item.url} target="_blank" rel="noopener" style={{
+                fontSize: 13, color: "var(--cyan-text)", padding: "4px 0",
+              }}>
+                {item.title} <span aria-hidden="true">↗</span>
+              </a>
+            ))}
+          </div>
+        )}
+        {modules.length === 0 && step.materials.length === 0 && (
+          <div style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 12 }}>Materiały na zajęciach</div>
+        )}
       </div>
-      <div style={{ fontSize: 16, fontWeight: 600, marginBottom: 4 }}>{mod.title}</div>
-      <div style={{ fontSize: 12, color: "var(--text-muted)", marginBottom: 8 }}>{mod.subtitle}</div>
-      <div style={{ marginBottom: 10 }}><StepTag mod={mod} /></div>
-      <div style={{ fontSize: 12, color: "var(--text-dim)", lineHeight: 1.5 }}>
-        {mod.summary.slice(0, 80)}{mod.summary.length > 80 ? "…" : ""}
-      </div>
+      {selectedMod && <Details mod={selectedMod} onClose={() => onSelect(selectedMod.id)} />}
+    </div>
+  );
+};
+
+/* Przewija do szczegółów po otwarciu. */
+const Details = ({ mod, onClose }) => {
+  const ref = useRef(null);
+  useEffect(() => {
+    ref.current.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }, [mod.id]);
+  return (
+    <div ref={ref} data-details={mod.id} style={{ marginTop: 10 }}>
+      <DetailPanel mod={mod} onClose={onClose} />
     </div>
   );
 };
@@ -340,7 +573,7 @@ const DetailPanel = ({ mod, onClose }) => {
     <div style={{ marginBottom: 22 }}>
       <div style={{
         fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1.5,
-        color: colors.main, marginBottom: 8,
+        color: colors.text, marginBottom: 8,
       }}>
         {title}
       </div>
@@ -367,13 +600,13 @@ const DetailPanel = ({ mod, onClose }) => {
           <div style={{ display: "flex", gap: 10, alignItems: "center", marginBottom: 6 }}>
             <span style={{
               fontFamily: "'Fira Code', monospace", fontSize: 13, fontWeight: 500,
-              color: colors.main, background: colors.dim,
+              color: colors.text, background: colors.dim,
               padding: "4px 10px", borderRadius: 6,
             }}>
               {mod.id}
             </span>
             <span style={{
-              fontSize: 11, background: colors.dim, color: colors.main,
+              fontSize: 11, background: colors.dim, color: colors.text,
               padding: "3px 8px", borderRadius: 6,
             }}>
               {level.icon} {level.label} ({level.age} lat)
@@ -383,6 +616,8 @@ const DetailPanel = ({ mod, onClose }) => {
           <div style={{ fontSize: 14, color: "var(--text-muted)" }}>{mod.subtitle}</div>
         </div>
         <button
+          type="button"
+          aria-label="Zamknij"
           onClick={onClose}
           style={{
             background: "var(--border)", border: "none", borderRadius: 8,
@@ -417,7 +652,7 @@ const DetailPanel = ({ mod, onClose }) => {
         <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
           {mod.skills.map((skill, i) => (
             <span key={i} style={{
-              fontSize: 12, background: colors.dim, color: colors.main,
+              fontSize: 12, background: colors.dim, color: colors.text,
               padding: "5px 10px", borderRadius: 8,
             }}>
               {skill}
@@ -456,7 +691,7 @@ const DetailPanel = ({ mod, onClose }) => {
               display: "flex", gap: 8, alignItems: "flex-start",
               fontSize: 13, color: "var(--text-muted)", lineHeight: 1.5,
             }}>
-              <span style={{ color: colors.main, flexShrink: 0 }}>✓</span>
+              <span style={{ color: colors.text, flexShrink: 0 }}>✓</span>
               {outcome}
             </div>
           ))}
@@ -465,13 +700,13 @@ const DetailPanel = ({ mod, onClose }) => {
 
       {mod.unlocks.length > 0 && (
         <Section title="Odblokowuje">
-          <div style={{ display: "flex", gap: 6 }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
             {mod.unlocks.map(id => {
               const next = MODULES.find(m => m.id === id);
               return next ? (
                 <span key={id} style={{
                   fontSize: 12, background: LEVEL_COLORS[next.level].dim,
-                  color: LEVEL_COLORS[next.level].main,
+                  color: LEVEL_COLORS[next.level].text,
                   padding: "5px 10px", borderRadius: 8,
                 }}>
                   {id}: {next.title} →
@@ -490,19 +725,11 @@ const DetailPanel = ({ mod, onClose }) => {
 function CodingTreeMap() {
   const [selected, setSelected] = useState(null);
   const [viewMode, setViewMode] = useState("map"); // map | list
-  const detailRef = useRef(null);
-
-  const selectedMod = MODULES.find(m => m.id === selected);
-
-  useEffect(() => {
-    if (selectedMod && detailRef.current) {
-      detailRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  }, [selected]);
+  const toggle = id => setSelected(selected === id ? null : id);
 
   const levelGroups = Object.values(LEVELS).map(level => ({
     ...level,
-    modules: MODULES.filter(m => m.level === level.id),
+    ranks: RANKS.filter(r => r.level === level.id),
   }));
 
   const totalWeeks = MODULES.reduce((sum, m) => {
@@ -529,8 +756,8 @@ function CodingTreeMap() {
             </h1>
           </div>
           <p style={{ fontSize: 14, color: "var(--text-muted)", maxWidth: 600, lineHeight: 1.6 }}>
-            Ścieżka kształcenia programistycznego dla grup 9-17 lat.
-            {MODULES.length} modułów • ~{totalWeeks} tygodni łącznego programu • 4 poziomy zaawansowania
+            Droga od Baby Bird do czarnego pasa dla grup 9-17 lat.{" "}
+            {RANKS.length} stopni • {SIDE_PATHS.length} ścieżki boczne • {MODULES.length} modułów (~{totalWeeks} tygodni)
           </p>
 
           {/* Stats row */}
@@ -542,11 +769,11 @@ function CodingTreeMap() {
                 display: "flex", alignItems: "center", gap: 8,
               }}>
                 <span>{lg.icon}</span>
-                <span style={{ fontSize: 13, fontWeight: 600, color: LEVEL_COLORS[lg.id].main }}>
+                <span style={{ fontSize: 13, fontWeight: 600, color: LEVEL_COLORS[lg.id].text }}>
                   {lg.label}
                 </span>
-                <span style={{ fontSize: 11, color: "var(--text-dim)" }}>
-                  {lg.age} lat • {lg.modules.length} moduły
+                <span style={{ fontSize: 11, color: "var(--text)" }}>
+                  {lg.age} lat • {lg.ranks.length} stopnie
                 </span>
               </div>
             ))}
@@ -555,11 +782,13 @@ function CodingTreeMap() {
           {/* View toggle */}
           <div style={{ display: "flex", gap: 4, marginTop: 16 }}>
             {[
-              { id: "map", label: "🗺 Mapa ścieżek" },
+              { id: "map", label: "🗺 Mapa pasów" },
               { id: "list", label: "📋 Lista modułów" },
             ].map(v => (
               <button
                 key={v.id}
+                type="button"
+                aria-pressed={viewMode === v.id}
                 onClick={() => setViewMode(v.id)}
                 style={{
                   background: viewMode === v.id ? "var(--card)" : "transparent",
@@ -590,29 +819,18 @@ function CodingTreeMap() {
                 }}>
                   <span style={{ fontSize: 24 }}>{lg.icon}</span>
                   <div>
-                    <div style={{ fontSize: 18, fontWeight: 700, color: LEVEL_COLORS[lg.id].main }}>
+                    <h2 style={{ fontSize: 18, fontWeight: 700, color: LEVEL_COLORS[lg.id].text }}>
                       Poziom {levelIdx + 1}: {lg.label}
-                    </div>
+                    </h2>
                     <div style={{ fontSize: 12, color: "var(--text-dim)" }}>
-                      Wiek {lg.age} lat • {lg.modules.length} {lg.modules.length === 1 ? "moduł" : lg.modules.length < 5 ? "moduły" : "modułów"}
+                      Wiek {lg.age} lat • {lg.ranks.length} stopnie
                     </div>
                   </div>
                 </div>
 
-                {/* Module cards grid */}
-                <div style={{
-                  display: "grid",
-                  gridTemplateColumns: `repeat(auto-fill, minmax(260px, 1fr))`,
-                  gap: 14,
-                }}>
-                  {lg.modules.map(mod => (
-                    <ModuleCard
-                      key={mod.id}
-                      mod={mod}
-                      isSelected={selected === mod.id}
-                      isUnlocked={true}
-                      onClick={() => setSelected(selected === mod.id ? null : mod.id)}
-                    />
+                <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  {lg.ranks.map(rank => (
+                    <StepRow key={rank.id} step={rank} selected={selected} onSelect={toggle} />
                   ))}
                 </div>
 
@@ -630,6 +848,18 @@ function CodingTreeMap() {
                 )}
               </div>
             ))}
+
+            <div>
+              <div style={{ marginBottom: 16, paddingBottom: 12, borderBottom: "1px solid var(--border)" }}>
+                <h2 style={{ fontSize: 18, fontWeight: 700 }}>Ścieżki boczne</h2>
+                <div style={{ fontSize: 12, color: "var(--text-dim)" }}>Dla chętnych, obok drogi pasów</div>
+              </div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                {SIDE_PATHS.map(path => (
+                  <StepRow key={path.id} step={path} selected={selected} onSelect={toggle} />
+                ))}
+              </div>
+            </div>
           </div>
         ) : (
           /* ─── LIST VIEW ─── */
@@ -638,10 +868,14 @@ function CodingTreeMap() {
               const colors = LEVEL_COLORS[mod.level];
               const level = Object.values(LEVELS).find(l => l.id === mod.level);
               return (
-                <div
-                  key={mod.id}
-                  onClick={() => setSelected(selected === mod.id ? null : mod.id)}
+                <div key={mod.id}>
+                <button
+                  type="button"
+                  data-module-button={mod.id}
+                  aria-expanded={selected === mod.id}
+                  onClick={() => toggle(mod.id)}
                   style={{
+                    width: "100%", textAlign: "left", color: "var(--text)", fontFamily: "'Outfit', sans-serif",
                     background: selected === mod.id ? colors.dim : "var(--card)",
                     border: `1px solid ${selected === mod.id ? colors.main : "var(--border)"}`,
                     borderRadius: 12, padding: "14px 18px",
@@ -651,7 +885,7 @@ function CodingTreeMap() {
                 >
                   <span style={{
                     fontFamily: "'Fira Code', monospace", fontSize: 13, fontWeight: 600,
-                    color: colors.main, background: colors.dim,
+                    color: colors.text, background: colors.dim,
                     padding: "4px 10px", borderRadius: 6, flexShrink: 0,
                   }}>
                     {mod.id}
@@ -663,23 +897,18 @@ function CodingTreeMap() {
                   </div>
                   <div style={{ display: "flex", gap: 8, flexShrink: 0, alignItems: "center" }}>
                     <span style={{
-                      fontSize: 10, background: colors.dim, color: colors.main,
+                      fontSize: 10, background: colors.dim, color: colors.text,
                       padding: "3px 8px", borderRadius: 6,
                     }}>
                       {level.icon} {level.label}
                     </span>
                     <span style={{ fontSize: 11, color: "var(--text-dim)" }}>{mod.duration}</span>
                   </div>
+                </button>
+                {selected === mod.id && <Details mod={mod} onClose={() => toggle(mod.id)} />}
                 </div>
               );
             })}
-          </div>
-        )}
-
-        {/* Detail panel */}
-        {selectedMod && (
-          <div ref={detailRef} style={{ marginTop: 24 }}>
-            <DetailPanel mod={selectedMod} onClose={() => setSelected(null)} />
           </div>
         )}
 
@@ -691,30 +920,24 @@ function CodingTreeMap() {
           <div style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1.5, color: "var(--text-dim)", marginBottom: 14 }}>
             Schemat progresji
           </div>
-          <div style={{ fontFamily: "'Fira Code', monospace", fontSize: 13, lineHeight: 2.2, color: "var(--text-muted)" }}>
-            <span style={{ color: "var(--green)" }}>CT1</span>
-            <span style={{ color: "var(--text-dim)" }}> → </span>
-            <span style={{ color: "var(--green)" }}>S1</span>
-            <span style={{ color: "var(--text-dim)" }}> → </span>
-            <span style={{ color: "var(--green)" }}>S2</span>
-            <span style={{ color: "var(--text-dim)" }}> ┬→ </span>
-            <span style={{ color: "var(--cyan)" }}>PY1</span>
-            <span style={{ color: "var(--text-dim)" }}> → </span>
-            <span style={{ color: "var(--amber)" }}>PY2</span>
-            <span style={{ color: "var(--text-dim)" }}> ┬→ </span>
-            <span style={{ color: "var(--violet)" }}>PY3</span>
-            <br />
-            <span style={{ color: "var(--text-dim)", marginLeft: 0 }}>{"                              "}</span>
-            <span style={{ color: "var(--text-dim)" }}>│{"                              "}└→ </span>
-            <span style={{ color: "var(--violet)" }}>DATA1</span>
-            <span style={{ color: "var(--text-dim)" }}> (opcjonalny)</span>
-            <br />
-            <span style={{ color: "var(--text-dim)" }}>{"                              "}└→ </span>
-            <span style={{ color: "var(--cyan)" }}>WEB1</span>
-            <span style={{ color: "var(--text-dim)" }}> → </span>
-            <span style={{ color: "var(--amber)" }}>WEB2</span>
-            <span style={{ color: "var(--text-dim)" }}> → </span>
-            <span style={{ color: "var(--violet)" }}>WEB3</span>
+          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+            {[
+              { label: "Wspólny start", ids: ["CT1", "S1", "S2"] },
+              { label: "Python (po S2)", ids: ["PY1", "PY2", "PY3"] },
+              { label: "Web (po S2)", ids: ["WEB1", "WEB2", "WEB3"] },
+              { label: "Dane i AI (po PY2, opcjonalnie)", ids: ["DATA1"] },
+            ].map(track => (
+              <div key={track.label} style={{ display: "flex", flexWrap: "wrap", gap: "2px 12px", fontSize: 13 }}>
+                <span style={{ flex: "0 0 210px", color: "var(--text-muted)" }}>{track.label}</span>
+                <span style={{ fontFamily: "'Fira Code', monospace" }}>
+                  {track.ids.map((id, i) => (
+                    <span key={id} style={{ color: LEVEL_COLORS[MODULES.find(m => m.id === id).level].text }}>
+                      {i > 0 && <span style={{ color: "var(--text-dim)" }}> → </span>}{id}
+                    </span>
+                  ))}
+                </span>
+              </div>
+            ))}
           </div>
           <div style={{ fontSize: 12, color: "var(--text-dim)", marginTop: 12, lineHeight: 1.6 }}>
             Po module S2 (Scratch Zaawansowany) uczeń wybiera ścieżkę Python lub Web (lub obie równolegle).
