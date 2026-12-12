@@ -7,24 +7,32 @@ opublikowane pod adresem **https://meta.codingtree.pl/**.
 
 | Katalog | Tytuł | Co to jest |
 |---------|-------|------------|
-| `meta-struktura/` | Curriculum Map | Interaktywna mapa ścieżek kursów: 10 modułów w 4 poziomach progresji, od Explorer (9-10 lat) do Developer (15-17 lat), z prerekwizytami i efektami kształcenia. |
+| `meta-struktura/` | Curriculum Map | Droga pasów Coding Tree: 13 stopni od Baby Bird do czarnego pasa w 4 poziomach wiekowych, 4 ścieżki boczne i 10 modułów z prerekwizytami i efektami kształcenia. |
 | `fundamenty/` | Fundamenty myślenia | 80 kluczowych pojęć naukowych, matematycznych i programistycznych dla dzieci 11-14 lat, w 14 sekcjach: analogie z gier, zadania, 3 gry grupowe i mini projekt. |
 
 `index.html` to strona główna z kartą dla każdej z nich.
 
-## Kroki Curriculum Map
+## Stopnie i moduły
 
-Każdy moduł w `meta-struktura/index.html` ma pole `step` z identyfikatorem
-kroku z Curriculum Map Coding Tree (np. `belt.orange.games-with-logic`).
-Karta modułu na mapie i wiersz na liście pokazują go jako etykietę
-„Krok: <pas>”, np. „Krok: Pomarańczowy pas” (nazwy pasów jak w
-block-lab). DATA1 należy do ścieżki bocznej `side.tech-world`
-(„Ścieżka: Świat technologii dziś”). Etykiety są w `STEP_LABELS`.
-Na razie bez linku: strona `/mapa` platformy nie ma jeszcze
-publicznego adresu.
+`meta-struktura/index.html` ma trzy listy danych:
 
-Test `scripts/step-tags.test.mjs` (bez zależności) sprawdza identyfikatory
-i etykiety: `node --test scripts/*.test.mjs`.
+- `RANKS`: 13 stopni w oficjalnej kolejności,
+- `SIDE_PATHS`: 4 ścieżki boczne,
+- `MODULES`: 10 modułów; pole `step` wskazuje stopień albo ścieżkę boczną.
+
+Nazwy, umiejętności, narzędzia i poziomy wiekowe w `RANKS` oraz nazwy w
+`SIDE_PATHS` są skopiowane z `curriculum-map.json` w repozytorium
+`ctdojo-curriculum` (commit `2503778`). Nie wymyślamy ich tutaj. Gdy
+oficjalna mapa się zmieni, trzeba ręcznie poprawić dane na stronie, listy
+w teście i numer commita w obu miejscach oraz tutaj.
+
+Linkujemy tylko do publicznych stron. Stopień bez modułu i bez publicznych
+materiałów pokazuje „Materiały na zajęciach”. Na razie bez linku do strony
+`/mapa` platformy, bo nie ma jeszcze publicznego adresu.
+
+Test `scripts/belt-map.test.mjs` (bez zależności) sprawdza stopnie,
+przypisanie modułów, linki i kontrast tekstu:
+`node --test scripts/*.test.mjs`.
 
 | Moduł | Krok |
 |-------|------|
