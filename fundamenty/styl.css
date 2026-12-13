@@ -46,6 +46,8 @@ summary span { font-size: 15px; color: #5a5a7a; }
 .panel { background: #fff; border: 1px solid #e8e4de; border-radius: 14px; padding: 16px 18px; font-size: 15px; }
 .panel h2 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
 .panel p + p { margin-top: 8px; }
+.panel ul { padding-left: 24px; }
+.panel.about { margin-top: 12px; }
 .panel ol { padding-left: 24px; margin-bottom: 18px; }
 .panel li { padding: 5px 0 5px 4px; }
 .muted { color: #5a5a7a; }

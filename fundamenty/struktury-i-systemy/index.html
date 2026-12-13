@@ -1,80 +1,14 @@
 <!DOCTYPE html>
 <html lang="pl">
-<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<!-- Plik generowany: node scripts/build-fundamenty.mjs -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Struktury i systemy — Fundamenty myślenia</title>
-<meta name="description" content="Jak rzeczy się organizują w większe całości.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styl.css">
+<title>Struktury i systemy</title>
+<script>location.replace("../dzialy/struktury-i-systemy/" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../dzialy/struktury-i-systemy/"></noscript>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../">Fundamenty myślenia</a></p>
-    <h1>🧩 Struktury i systemy</h1>
-    <p>Jak rzeczy się organizują w większe całości.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../" class="active">Działy</a>
-      <a href="../gry/">Gry grupowe</a>
-      <a href="../projekt/">Mini projekt</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-<div class="section" style="--c: #1abc9c; --dim: #e0f7f0">
-  <details id="struktura">
-    <summary><h2>Struktura</h2><span>Sposób, w jaki części są ułożone. Ten sam materiał w różnej strukturze = zupełnie inna rzecz.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Te same klocki LEGO ułożone inaczej = dom lub samochód. Struktura to instrukcja budowy.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Tablica [1,2,3] vs obiekt {imię: 'Jan', wiek: 12} — te same dane, inna struktura.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Węgiel i diament to ten sam atom! Dlaczego tak różne? (Struktura!)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>2 budowle z tych samych 10 kwadratów: wieżę i most. Ta sama ilość — inna funkcja.</p></div>
-    </div>
-  </details>
-  <details id="system">
-    <summary><h2>System</h2><span>Grupa rzeczy współpracujących razem. Jeden element sam niewiele może.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Drużyna: tank, healer, DPS — każdy robi co innego, razem pokonują bossa.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Aplikacja: frontend + backend + baza danych. Usuń jedno — przestaje działać.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Twoje ciało to system. Jakie podsystemy masz? Co jeśli jeden przestanie działać?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Ekosystem: trawa rośnie, króliki jedzą trawę, lisy jedzą króliki. Obserwuj równowagę!</p></div>
-    </div>
-  </details>
-  <details id="stan">
-    <summary><h2>Stan</h2><span>Opis tego, jak coś wygląda TERAZ. Jak zdjęcie — zamrożony moment.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Save game = zapisany stan. Pozycja, HP, ekwipunek, pora dnia — wszystko w jednym 'zdjęciu'.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Stan programu = wartości wszystkich zmiennych teraz. useState() w React. Stan zmienia się → ekran się zmienia.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jaki jest twój 'stan' teraz? Ile zmiennych potrzebujesz, żeby go opisać?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Sygnalizator: CZERWONY → CZERWONY + ŻÓŁTY → ZIELONY → ŻÓŁTY → CZERWONY. Zmiana co 3s. Maszyna stanów!</p></div>
-    </div>
-  </details>
-  <details id="konfiguracja">
-    <summary><h2>Konfiguracja</h2><span>Konkretny układ elementów systemu. Zmiana konfiguracji = system działa inaczej, te same części.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Ustawienia gry: grafika niska/wysoka. Ta sama gra, inna konfiguracja — wygląda inaczej.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>{ tryb: 'łatwy', dźwięk: true, język: 'PL' }. Zmiana jednej wartości zmienia zachowanie.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak zmieniłbyś konfigurację pokoju, żeby lepiej się uczyć? Nie dodając nic nowego!</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Gra z 3 suwakami: prędkość, grawitacja, rozmiar postaci. Zmiana suwaków → gra się zmienia na żywo.</p></div>
-    </div>
-  </details>
-  <details id="organizacja">
-    <summary><h2>Organizacja</h2><span>Sposób porządkowania elementów, żeby system działał sprawnie. Dobra organizacja = mniej chaosu.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Inventory posortowane wg typu vs wszystko w stosie. Łatwiej znaleźć, co potrzebujesz.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Pliki w folderach vs 100 plików na pulpicie. Organizacja kodu = czytelność.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak jest zorganizowana szkoła? Co by się stało bez tej organizacji?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>20 losowych słów → posortuj na 4 kategorie (stwórz je sam!). Ćwiczenie organizacji danych.</p></div>
-    </div>
-  </details>
-</div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  <a href="../wlasnosci-i-liczby/">← Własności i liczby</a>
-  <a href="../relacje-i-sieci/">Relacje i sieci →</a>
-</nav>
-<script src="../skrypt.js"></script>
-</main>
+<p>Ta strona ma nowy adres: <a href="../dzialy/struktury-i-systemy/">Struktury i systemy</a></p>
 </body>
 </html>

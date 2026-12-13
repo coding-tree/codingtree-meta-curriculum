@@ -12,9 +12,9 @@ function plural(n, one, few, many) {
 }
 const concepts = (n) => plural(n, "pojęcie", "pojęcia", "pojęć");
 
-// base: droga z tej strony do fundamenty/ ("" albo "../")
+// base: droga z tej strony do fundamenty/
 function layout({ base, title, heading, intro, tab, body }) {
-  const tabs = [["sekcje", "Działy", base || "./"], ["gry", "Gry grupowe", `${base}gry/`], ["projekt", "Mini projekt", `${base}projekt/`]];
+  const tabs = [["start", "Strona główna", base || "./"], ["dzialy", "Działy", `${base}dzialy/`], ["gry", "Gry grupowe", `${base}gry/`], ["projekt", "Mini projekt", `${base}projekt/`]];
   return `<!DOCTYPE html>
 <html lang="pl">
 <!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
@@ -29,11 +29,11 @@ function layout({ base, title, heading, intro, tab, body }) {
 <body>
 <header>
   <div class="wrap">
-    <p class="brand">${base ? `<a href="${base}">Fundamenty myślenia</a>` : `<a href="../">Coding Tree</a>`}</p>
+    <p class="brand">${tab === "start" ? `<a href="../">Coding Tree</a>` : `<a href="${base}">Fundamenty myślenia</a>`}</p>
     <h1>${esc(heading)}</h1>
     <p>${esc(intro)}</p>
     <nav aria-label="Fundamenty myślenia">
-${tabs.map(([id, label, href]) => `      <a href="${href}"${id === tab ? ' class="active"' : ""}>${label}</a>`).join("\n")}
+${tabs.map(([id, label, href]) => `      <a href="${href}"${id === tab ? ' class="active" aria-current="true"' : ""}>${label}</a>`).join("\n")}
     </nav>
   </div>
 </header>
@@ -45,11 +45,41 @@ ${body}
 `;
 }
 
-function indexPage({ sections, games }) {
-  const total = sections.reduce((n, s) => n + s.concepts.length, 0);
+const countConcepts = (sections) => concepts(sections.reduce((n, s) => n + s.concepts.length, 0));
+const countSections = (sections) => plural(sections.length, "dział", "działy", "działów");
+
+function mainPage({ sections, games, project }) {
+  const card = (href, icon, title, text, count, color, dim) => `  <a class="card" href="${href}" style="--c: ${color}; --dim: ${dim}">
+    <span class="icon" aria-hidden="true">${icon}</span>
+    <h2>${title}</h2>
+    <p>${esc(text)}</p>
+    <span class="count">${count}</span>
+  </a>`;
   return layout({
-    base: "", tab: "sekcje", title: "Coding Tree — Fundamenty myślenia", heading: "Fundamenty myślenia",
-    intro: `${concepts(total)}, ${plural(sections.length, "dział", "działy", "działów")}, ${plural(games.length, "gra", "gry", "gier")} i 1 projekt`,
+    base: "", tab: "start", title: "Coding Tree — Fundamenty myślenia", heading: "Fundamenty myślenia",
+    intro: "Kluczowe pojęcia z nauki, matematyki i programowania dla dzieci 11-14 lat.",
+    body: `<div class="grid">
+${card("dzialy/", "🧩", "Działy", "Wszystkie pojęcia, ułożone tematami.", `${countSections(sections)}, ${countConcepts(sections)}`, "#5c6bc0", "#e8eaf6")}
+${card("gry/", "🎲", "Gry grupowe", "Gry z pojęciami dla całej grupy.", plural(games.length, "gra", "gry", "gier"), "#e67e22", "#fef0e0")}
+${card("projekt/", "🚀", "Mini projekt", project.desc, plural(project.steps.length, "krok", "kroki", "kroków"), "#00897b", "#e0f2f1")}
+</div>
+<section class="panel about">
+  <h2>Co jest przy każdym pojęciu?</h2>
+  <ul>
+    <li><strong>Wyjaśnienie</strong> prostymi słowami</li>
+    <li><strong>Analogia</strong> z gier albo codziennego życia</li>
+    <li><strong>W programowaniu</strong>: gdzie to pojęcie spotkasz w kodzie</li>
+    <li><strong>Pytanie</strong> do rozmowy w grupie</li>
+    <li><strong>Mini zadanie</strong> do zrobienia</li>
+  </ul>
+</section>`,
+  });
+}
+
+function sectionsPage({ sections }) {
+  return layout({
+    base: "../", tab: "dzialy", title: "Działy — Fundamenty myślenia", heading: "Działy",
+    intro: `${countSections(sections)}, ${countConcepts(sections)}`,
     body: `<div class="grid">
 ${sections.map((s) => `  <a class="card" href="${s.slug}/" style="--c: ${s.color}; --dim: ${s.colorDim}">
     <span class="icon" aria-hidden="true">${s.icon}</span>
@@ -65,7 +95,7 @@ function sectionPage(sections, i) {
   const s = sections[i], prev = sections[i - 1], next = sections[i + 1];
   const box = (kind, icon, label, text) => `      <div class="box ${kind}"><h3><span aria-hidden="true">${icon}</span> ${label}</h3><p>${esc(text)}</p></div>`;
   return layout({
-    base: "../", tab: "sekcje", title: `${s.title} — Fundamenty myślenia`, heading: `${s.icon} ${s.title}`, intro: s.desc,
+    base: "../../", tab: "dzialy", title: `${s.title} — Fundamenty myślenia`, heading: `${s.icon} ${s.title}`, intro: s.desc,
     body: `<div class="section" style="--c: ${s.color}; --dim: ${s.colorDim}">
 ${s.concepts.map((c) => `  <details id="${c.slug}">
     <summary><h2>${esc(c.name)}</h2><span>${esc(c.explain)}</span></summary>
@@ -81,7 +111,7 @@ ${box("task", "🎯", "Mini zadanie", c.task)}
   ${prev ? `<a href="../${prev.slug}/">← ${esc(prev.title)}</a>` : "<span></span>"}
   ${next ? `<a href="../${next.slug}/">${esc(next.title)} →</a>` : "<span></span>"}
 </nav>
-<script src="../skrypt.js"></script>`,
+<script src="../../skrypt.js"></script>`,
   });
 }
 
@@ -112,10 +142,33 @@ ${project.steps.map((step) => `    <li>${esc(step)}</li>`).join("\n")}
   });
 }
 
+// Stary adres: od razu przenosi na nowy i zachowuje link do pojęcia (#...).
+function redirectPage(target, title) {
+  return `<!DOCTYPE html>
+<html lang="pl">
+<!-- Plik generowany: node scripts/build-fundamenty.mjs -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${esc(title)}</title>
+<script>location.replace("${target}" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=${target}"></noscript>
+</head>
+<body>
+<p>Ta strona ma nowy adres: <a href="${target}">${esc(title)}</a></p>
+</body>
+</html>
+`;
+}
+
 export function buildPages(content) {
   return {
-    "fundamenty/index.html": indexPage(content),
-    ...Object.fromEntries(content.sections.map((s, i) => [`fundamenty/${s.slug}/index.html`, sectionPage(content.sections, i)])),
+    "fundamenty/index.html": mainPage(content),
+    "fundamenty/dzialy/index.html": sectionsPage(content),
+    ...Object.fromEntries(content.sections.flatMap((s, i) => [
+      [`fundamenty/dzialy/${s.slug}/index.html`, sectionPage(content.sections, i)],
+      [`fundamenty/${s.slug}/index.html`, redirectPage(`../dzialy/${s.slug}/`, s.title)],
+    ])),
     "fundamenty/gry/index.html": gamesPage(content),
     "fundamenty/projekt/index.html": projectPage(content),
   };

@@ -1,4 +1,4 @@
-// Otwarte pojęcie trafia do adresu (np. /fundamenty/logika/#negacja),
+// Otwarte pojęcie trafia do adresu (np. /fundamenty/dzialy/logika/#negacja),
 // a wejście z takiego linku od razu je otwiera.
 const items = [...document.querySelectorAll("details[id]")];
 

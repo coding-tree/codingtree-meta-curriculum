@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pl">
+<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myślenie komputacyjne — Fundamenty myślenia</title>
+<meta name="description" content="Jak myśli programista — rozbijanie problemów, szukanie wzorców, upraszczanie.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styl.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand"><a href="../../">Fundamenty myślenia</a></p>
+    <h1>🧮 Myślenie komputacyjne</h1>
+    <p>Jak myśli programista — rozbijanie problemów, szukanie wzorców, upraszczanie.</p>
+    <nav aria-label="Fundamenty myślenia">
+      <a href="../../">Strona główna</a>
+      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
+      <a href="../../gry/">Gry grupowe</a>
+      <a href="../../projekt/">Mini projekt</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<div class="section" style="--c: #00897b; --dim: #e0f2f1">
+  <details id="dekompozycja">
+    <summary><h2>Dekompozycja</h2><span>Rozbijanie dużego problemu na małe kawałki. Duży problem jest straszny — małe kawałki są łatwe.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Budowa domu w Minecrafcie: nie budujesz 'dom'. Budujesz: fundamenty → ściany → dach → drzwi → meble. Kawałek po kawałku.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Duży program = wiele małych funkcji. Zamiast jednego kodu na 500 linii — 20 funkcji po 25 linii. Każda robi jedną rzecz.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak rozłożyłbyś problem 'zorganizuj urodziny' na 5 mniejszych zadań?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Weź problem: 'stwórz grę w Scratch'. Rozłóż go na 8 podzadań. Dla każdego napisz jedno zdanie, co trzeba zrobić.</p></div>
+    </div>
+  </details>
+  <details id="rozpoznawanie-wzorcow">
+    <summary><h2>Rozpoznawanie wzorców</h2><span>Zauważanie, że coś się powtarza lub jest podobne do czegoś innego. Wzorzec = powtarzający się schemat.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W grach: każdy boss ma pattern (wzorzec ataku). 3 uderzenia → pauza → atak specjalny. Rozpoznajesz wzorzec → wygrywasz.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Pętla to wzorzec: coś się powtarza. Zamiast pisać 100 razy to samo — piszesz pętlę. Widzisz wzorzec → upraszczasz kod.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jaki wzorzec widzisz w: 2, 4, 8, 16, 32, ...? A w dniach tygodnia?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Narysuj 3 wzory (np. ▲○▲○▲○). Kolega musi kontynuować. Potem zaprogramujcie jeden wzór w Scratch — duszek rysuje go automatycznie.</p></div>
+    </div>
+  </details>
+  <details id="abstrakcja">
+    <summary><h2>Abstrakcja</h2><span>Ukrywanie szczegółów, które teraz nie są ważne. Skupianie się na tym, co istotne.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Mapa metra: nie pokazuje każdej ulicy, budynku, drzewa. Pokazuje TYLKO stacje i linie. Bo to jedyne, co ci potrzebne do podróży.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Funkcja to abstrakcja: wiesz CO robi (sortuje listę), nie musisz wiedzieć JAK. Używasz sort() bez znajomości algorytmu wewnątrz.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Gdybyś miał opisać szkołę kosmicie w 3 zdaniach — co byś zostawił, a co byś pominął? To abstrakcja!</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Narysuj mapę szkoły z TYLKO 5 elementami (to, co najważniejsze). Porównaj z kolegą — co wybraliście inaczej? Dlaczego?</p></div>
+    </div>
+  </details>
+  <details id="generalizacja">
+    <summary><h2>Generalizacja</h2><span>Gdy rozwiązanie jednego problemu działa też dla innych podobnych problemów. Rozwiążesz raz — stosujesz wszędzie.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Nauczyłeś się grać jedną postacią w bijatyce. Inny bohater ma podobne combo — od razu umiesz! Przeniosłeś wiedzę.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Funkcja sumuj(a, b) działa dla DOWOLNYCH dwóch liczb. Nie piszesz osobnej funkcji dla 2+3, osobnej dla 5+7. Generalizujesz!</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Umiesz przejść przez jedno przejście dla pieszych. Czy musisz się uczyć osobno dla każdego? Dlaczego nie?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz funkcję, która zamienia temperaturę z Celsjusza na Fahrenheita. Przetestuj ją dla 5 różnych wartości. Jedna funkcja — wiele zastosowań!</p></div>
+    </div>
+  </details>
+  <details id="sekwencja">
+    <summary><h2>Sekwencja</h2><span>Kolejność ma znaczenie! Instrukcje wykonywane krok po kroku, jedna po drugiej.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Przepis: najpierw wbijesz jajka, potem smażysz. Nie odwrotnie! W grze: najpierw logujesz się, potem grasz. Kolejność = sekwencja.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Kod wykonuje się linia po linii, od góry do dołu. Zamień dwie linie miejscami — program może się zepsuć!</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Co się stanie, jeśli najpierw wlejesz mleko, a potem włożysz kubek? Kolejność ma znaczenie!</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz algorytm 'mycie rąk' w 8 krokach. Wymieszaj je losowo. Kolega musi je ułożyć w poprawną sekwencję.</p></div>
+    </div>
+  </details>
+  <details id="schemat-blokowy">
+    <summary><h2>Schemat blokowy</h2><span>Rysunek, który pokazuje jak działa program lub proces — krok po kroku, z decyzjami (TAK/NIE).</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Mapa w escape room: idziesz korytarzem → drzwi zamknięte? → TAK: szukaj klucza → NIE: idź dalej. To schemat blokowy!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Przed pisaniem kodu warto narysować schemat blokowy. To jak plan budowy — widzisz całość zanim zaczniesz kodować.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Narysuj schemat blokowy swojego poranku: od budzika do wyjścia z domu. Ile decyzji (TAK/NIE) podejmujesz?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Narysuj schemat blokowy gry 'Zgadnij liczbę 1-100': komputer losuje, gracz zgaduje, komputer mówi za dużo/za mało. Potem zaprogramuj to!</p></div>
+    </div>
+  </details>
+  <details id="pseudokod">
+    <summary><h2>Pseudokod</h2><span>Zapis programu zwykłym językiem (polskim!), bez martwienia się o składnię. Plan w ludzkich słowach.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Jak opisanie filmu koleżance zanim go obejrzy. Nie odtwarzasz filmu — opowiadasz, co się dzieje, w skrócie.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Zanim napiszesz kod: POWTARZAJ 10 RAZY: losuj liczbę, JEŚLI &gt; 5 TO wypisz ją. Potem zamieniasz na prawdziwy kod.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Napisz pseudokod dla 'wybrania najlepszego miejsca w autobusie'. Jakie kroki? Jakie warunki?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz pseudokod gry 'Kamień, Nożyce, Papier' (gracz vs komputer). Potem zamień go na prawdziwy Scratch/Python.</p></div>
+    </div>
+  </details>
+</div>
+<nav class="pager" aria-label="Sąsiednie działy">
+  <span></span>
+  <a href="../logika/">Logika →</a>
+</nav>
+<script src="../../skrypt.js"></script>
+</main>
+</body>
+</html>

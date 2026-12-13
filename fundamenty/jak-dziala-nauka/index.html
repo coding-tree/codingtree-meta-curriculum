@@ -1,80 +1,14 @@
 <!DOCTYPE html>
 <html lang="pl">
-<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<!-- Plik generowany: node scripts/build-fundamenty.mjs -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jak działa nauka — Fundamenty myślenia</title>
-<meta name="description" content="Jak ludzie odkrywają prawdy o świecie.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styl.css">
+<title>Jak działa nauka</title>
+<script>location.replace("../dzialy/jak-dziala-nauka/" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../dzialy/jak-dziala-nauka/"></noscript>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../">Fundamenty myślenia</a></p>
-    <h1>🧭 Jak działa nauka</h1>
-    <p>Jak ludzie odkrywają prawdy o świecie.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../" class="active">Działy</a>
-      <a href="../gry/">Gry grupowe</a>
-      <a href="../projekt/">Mini projekt</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-<div class="section" style="--c: #795548; --dim: #efebe9">
-  <details id="teoria">
-    <summary><h2>Teoria</h2><span>Najlepsze wyjaśnienie, jakie DZIŚ mamy. Oparte na wielu dowodach. Może się zmienić z nowymi odkryciami.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Meta w grze — najlepsza znana strategia. Może się zmienić z nowym patchem, ale teraz to TOP.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Architektura programu to 'teoria' jak wszystko powinno działać. Może się zmienić.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy teoria to zgadywanie? Czym różni się teoria naukowa od spiskowej?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Teoria 'dlaczego w klasie jest ciepło'. Zaproponuj eksperyment sprawdzający.</p></div>
-    </div>
-  </details>
-  <details id="eksperyment">
-    <summary><h2>Eksperyment</h2><span>Celowe testowanie pomysłu. Robisz coś specjalnie, żeby zobaczyć co się stanie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>A/B testing: deweloper daje 50% graczy nową broń. Sprawdza czy grają dłużej. Eksperyment!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>'Co się stanie jeśli podam -1?' Uruchamiasz, obserwujesz, uczysz się.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak sprawdzisz, czy rośliny rosną szybciej z muzyką? Zaprojektuj eksperyment.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Czy for jest szybszy od while? Zmierz czas 1000 iteracji obu. Zapisz wynik.</p></div>
-    </div>
-  </details>
-  <details id="hipoteza">
-    <summary><h2>Hipoteza</h2><span>Przypuszczenie, które MOŻNA sprawdzić. 'Myślę, że rośliny rosną szybciej z muzyką' — do przetestowania!</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Przed bossem: 'chyba jest słaby na ogień'. Hipoteza. Testujesz w walce.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Przed debugowaniem: 'chyba błąd w pętli'. Dodajesz print() → sprawdzasz.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Wymyśl hipotezę o tym pokoju, którą sprawdzisz w 2 minuty.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Hipoteza: 'im szybszy duszek, tym trudniej go kliknąć'. Gra testująca! 3 prędkości, mierz czas.</p></div>
-    </div>
-  </details>
-  <details id="model-standardowy">
-    <summary><h2>Model standardowy</h2><span>Wielki zestaw reguł opisujący z czego składa się wszystko. Instrukcja do LEGO dla wszechświata.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Rulebook największej gry — wszystkie cząstki, siły, reguły. Działa świetnie, ale nie wyjaśnia wszystkiego.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Framework: React, Angular — 'model standardowy' budowania aplikacji.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy jeden zestaw reguł może opisać WSZYSTKO? Jakie ograniczenia?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Model Standardowy klasy: opiszcie WSZYSTKIE typy cząstek (uczniów, nauczycieli) i siły między nimi.</p></div>
-    </div>
-  </details>
-  <details id="ograniczenia-wiedzy">
-    <summary><h2>Ograniczenia wiedzy</h2><span>Nie wszystko wiemy. I to jest OK! Nauka to 'wiemy coraz więcej, ale dużo do odkrycia'.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Fog of War: nawet najlepszy gracz nie widzi mapy na starcie. Odkrywasz kawałek po kawałku.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Bugs: nawet najlepszy program ma błędy. Testy pomagają, ale 100% pewności nie dają.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>3 rzeczy, których ludzkość NIE wie. Czy kiedyś się dowiemy?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Lista: wiem / nie wiem / chcę wiedzieć. 3 w każdej kategorii. Dyskusja!</p></div>
-    </div>
-  </details>
-</div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  <a href="../myslenie-matematyczne/">← Myślenie matematyczne</a>
-  <span></span>
-</nav>
-<script src="../skrypt.js"></script>
-</main>
+<p>Ta strona ma nowy adres: <a href="../dzialy/jak-dziala-nauka/">Jak działa nauka</a></p>
 </body>
 </html>

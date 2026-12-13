@@ -1,80 +1,14 @@
 <!DOCTYPE html>
 <html lang="pl">
-<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<!-- Plik generowany: node scripts/build-fundamenty.mjs -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Świat i rzeczy — Fundamenty myślenia</title>
-<meta name="description" content="Wszystko, co istnieje wokół nas — z czego się składa i co się z tym dzieje.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styl.css">
+<title>Świat i rzeczy</title>
+<script>location.replace("../dzialy/swiat-i-rzeczy/" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../dzialy/swiat-i-rzeczy/"></noscript>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../">Fundamenty myślenia</a></p>
-    <h1>🌍 Świat i rzeczy</h1>
-    <p>Wszystko, co istnieje wokół nas — z czego się składa i co się z tym dzieje.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../" class="active">Działy</a>
-      <a href="../gry/">Gry grupowe</a>
-      <a href="../projekt/">Mini projekt</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-<div class="section" style="--c: #2ecc71; --dim: #e8f8f0">
-  <details id="obiekt">
-    <summary><h2>Obiekt</h2><span>Cokolwiek, co możemy nazwać i o czym możemy myśleć. Może być fizyczne (piłka) lub wirtualne (postać w grze).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Minecrafcie każdy blok, mob, narzędzie — to obiekt. Ma cechy (kolor, wytrzymałość) i zachowania (spada, wybucha).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W programowaniu obiekt to 'rzecz' z właściwościami. Postać w Scratch ma x, y, kostium, rozmiar — to jej właściwości.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Wymień 5 obiektów w tym pokoju. A teraz 3 obiekty, które nie istnieją fizycznie (np. są w telefonie).</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>W Scratch stwórz duszka 'Piłka' z trzema właściwościami: kolor, rozmiar, szybkość. Zmień każdą po kliknięciu.</p></div>
-    </div>
-  </details>
-  <details id="materia">
-    <summary><h2>Materia</h2><span>Wszystko, co zajmuje miejsce i ma masę. Można tego dotknąć (albo przynajmniej zważyć).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Minecrafcie materia to bloki — kamień, drewno, woda. Każdy zajmuje jedno pole. Powietrze też jest materią!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W programowaniu dane to 'cyfrowa materia' — zajmują miejsce w pamięci komputera, tak jak bloki zajmują miejsce w grze.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy światło to materia? Czy dźwięk? Czy myśl? Dlaczego tak lub nie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zrób listę 10 rzeczy. Podziel na 'materia' i 'nie materia'. Przedyskutujcie kontrowersyjne przypadki.</p></div>
-    </div>
-  </details>
-  <details id="energia">
-    <summary><h2>Energia</h2><span>Zdolność do zmieniania czegoś. Bez energii nic się nie rusza, nie świeci, nie grzeje.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W grach masz pasek energii / many / staminy. Jak się skończy — nie możesz nic robić. Jedzenie = twoje 'ładowanie energii'.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W grze: jeśli energia &gt; 0, postać może biegać. Jeśli 0 — stoi. Energia to zmienna, która decyduje, co możesz zrobić.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Skąd telefon bierze energię? A ty? A Słońce?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Postać ma 100 energii. Każdy ruch kosztuje 5. Gdy 0 → mówi 'Muszę odpocząć!' i stoi 3 sekundy.</p></div>
-    </div>
-  </details>
-  <details id="ruch">
-    <summary><h2>Ruch</h2><span>Zmiana pozycji czegoś w czasie. Coś było tu, teraz jest tam.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Ruch joystickiem = zmiana pozycji postaci. W Minecrafcie WASD zmienia twoje x, y, z.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Scratch: 'zmień x o 10' = ruch. To zmiana liczby (pozycji) w czasie.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy Ziemia się rusza? Czy siedzisz nieruchomo? (Ziemia kręci się z prędkością ~1670 km/h!)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Animacja piłki, która odbija się od ścian. Użyj zmiennych prędkośćX i prędkośćY.</p></div>
-    </div>
-  </details>
-  <details id="zmiana">
-    <summary><h2>Zmiana</h2><span>Gdy coś jest inne niż wcześniej. Może być szybka (eksplozja) albo powolna (rdzewienie).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Crafting w Minecrafcie to zmiana — bierzesz drewno, dostajesz deski. Wejście → proces → wyjście.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Każda instrukcja w programie powoduje zmianę. Program bez zmian = program, który nic nie robi.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Co się zmieniło od rana do teraz? 3 zmiany widoczne i 3 niewidoczne.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Duszek zmienia kolor co 2 sekundy, przechodzi przez 5 stanów i wraca do początku. Cykl zmian.</p></div>
-    </div>
-  </details>
-</div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  <a href="../logika/">← Logika</a>
-  <a href="../oddzialywania-i-wplyw/">Oddziaływania i wpływ →</a>
-</nav>
-<script src="../skrypt.js"></script>
-</main>
+<p>Ta strona ma nowy adres: <a href="../dzialy/swiat-i-rzeczy/">Świat i rzeczy</a></p>
 </body>
 </html>

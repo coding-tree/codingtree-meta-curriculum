@@ -14,9 +14,14 @@ opublikowane pod adresem **https://meta.codingtree.pl/**.
 
 ## Fundamenty: podstrony
 
-Każdy z 14 działów ma własny adres, np. `/fundamenty/logika/`, a każde
-pojęcie własny link, np. `/fundamenty/logika/#negacja`. Osobne strony mają
-też gry (`/fundamenty/gry/`) i projekt (`/fundamenty/projekt/`).
+| Adres | Strona |
+|-------|--------|
+| `/fundamenty/` | strona główna |
+| `/fundamenty/dzialy/` | lista 14 działów |
+| `/fundamenty/dzialy/logika/` | jeden dział |
+| `/fundamenty/dzialy/logika/#negacja` | jedno pojęcie, od razu otwarte |
+| `/fundamenty/gry/` | gry grupowe |
+| `/fundamenty/projekt/` | mini projekt |
 
 Treść jest w `fundamenty/tresc.json`. Po każdej zmianie wygeneruj strony
 i dodaj je do commita razem z treścią:
@@ -27,6 +32,8 @@ Nie zmieniaj ręcznie plików `index.html` w `fundamenty/`, bo skrypt je
 nadpisze. Wygląd jest w `fundamenty/styl.css`. Pole `slug` to adres działu
 albo pojęcia; jego zmiana psuje linki, które ktoś już dostał. Test
 `scripts/fundamenty.test.mjs` sprawdza, czy strony są aktualne.
+
+Starsze adresy działów (np. `/fundamenty/logika/`) przekierowują na nowe. Nie usuwaj ich, bo ktoś mógł już dostać taki link.
 
 ## Stopnie i moduły
 

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Równowaga i stabilność — Fundamenty myślenia</title>
+<meta name="description" content="Dlaczego systemy dążą do równowagi — i co się dzieje, gdy ją tracą.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styl.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand"><a href="../../">Fundamenty myślenia</a></p>
+    <h1>⚖️ Równowaga i stabilność</h1>
+    <p>Dlaczego systemy dążą do równowagi — i co się dzieje, gdy ją tracą.</p>
+    <nav aria-label="Fundamenty myślenia">
+      <a href="../../">Strona główna</a>
+      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
+      <a href="../../gry/">Gry grupowe</a>
+      <a href="../../projekt/">Mini projekt</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<div class="section" style="--c: #00695c; --dim: #e0f2f1">
+  <details id="rownowaga">
+    <summary><h2>Równowaga</h2><span>Stan, w którym nic się nie zmienia, bo wszystkie siły się znoszą. System jest spokojny — nie dlatego, że nic nie działa, ale dlatego, że wszystko się balansuje.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Huśtawka z dwiema osobami o tej samej wadze — stoi prosto. W Minecrafcie: piston pcha blok, a drugi pcha z drugiej strony — blok stoi w miejscu.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Gra: HP bohatera = 100. Co sekundę traci 2 HP (trucizna), ale regeneruje 2 HP (mikstura). HP nie spada i nie rośnie — równowaga!</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Temperatura twojego ciała to zawsze ok. 36.6°C. Na dworze jest -10°C albo +35°C — a ty masz ciągle tyle samo. Jak to możliwe?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Stwórz symulację: zmienna 'poziom wody' = 50. Co sekundę losowo dodaje lub odejmuje 1-5. Dodaj mechanizm, który ciągnie wartość z powrotem do 50. Obserwuj wykres!</p></div>
+    </div>
+  </details>
+  <details id="homeostaza">
+    <summary><h2>Homeostaza</h2><span>Zdolność systemu do utrzymywania stabilnych warunków wewnątrz, mimo zmian na zewnątrz. Ciało to robi non-stop!</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Termostat w domu: gdy jest zimno — włącza grzanie, gdy gorąco — wyłącza. Sam utrzymuje temperaturę. Twoje ciało działa tak samo — pot gdy gorąco, dreszcze gdy zimno.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Algorytm termostatu: if (temp &lt; 20) wlaczOgrzewanie(); if (temp &gt; 22) wylaczOgrzewanie(); Nieskończona pętla kontroli!</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego się pocisz gdy biegasz? Co by było, gdyby ciało nie umiało się chłodzić?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zaprogramuj 'inteligentny termostat': cel = 21°C. Temperatura losowo się zmienia. Program włącza/wyłącza grzanie. Wyświetlaj wykres temperatury w czasie.</p></div>
+    </div>
+  </details>
+  <details id="sprzezenie-zwrotne">
+    <summary><h2>Sprzężenie zwrotne (feedback)</h2><span>Gdy wynik działania wraca i wpływa na to samo działanie. Jak echo — efekt wraca do przyczyny.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Mikrofon zbliżony do głośnika: dźwięk → głośnik → mikrofon → głośnik → jeszcze głośniej → PISZCZENIE! To sprzężenie zwrotne dodatnie. Termostat to sprzężenie ujemne — hamuje zmianę.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Pętla z warunkiem: while (score &lt; 100) { score += bonus; if (score &gt; 80) bonus = bonus * 0.5; } — im bliżej celu, tym wolniej rośnie.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Kula śnieżna tocząc się po śniegu rośnie — im większa, tym więcej śniegu zbiera, tym szybciej rośnie. Jakie to sprzężenie? Gdzie się kończy?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę część ginie z głodu proporcjonalnie do liczebności (ujemne — stabilizacja). Porównaj wykresy!</p></div>
+    </div>
+  </details>
+  <details id="feedback-ujemny">
+    <summary><h2>Feedback ujemny (stabilizujący)</h2><span>Gdy system SAM SIĘ HAMUJE — zbyt duża zmiana w jedną stronę wywołuje przeciwdziałanie. To jest klucz do stabilności!</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Jadąc rowerem: przechylasz się w lewo → automatycznie skręcasz kierownicę w lewo → prostujesz się. Nie myślisz o tym — ciało samo koryguje!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Autopilot: if (samolot_za_wysoko) silnik_mniej(); if (samolot_za_nisko) silnik_wiecej(); Ciągła korekta w obie strony.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>W klasie jest za głośno → nauczyciel ucisza → jest cicho → uczniowie znów gadają → znów głośno... Czy to się kiedyś zatrzyma?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Duszek porusza się w stronę kursora myszy, ale im bliżej, tym wolniej (prędkość = odległość / 10). Nigdy nie 'przeskakuje' — gładko zwalnia. To feedback ujemny w akcji!</p></div>
+    </div>
+  </details>
+  <details id="feedback-dodatni">
+    <summary><h2>Feedback dodatni (wzmacniający)</h2><span>Gdy zmiana WZMACNIA SAMĄ SIEBIE — coraz szybciej, coraz więcej, aż do eksplozji lub załamania. Brak hamulca!</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Wirusowy filmik na TikToku: 10 osób udostępnia → 100 widzi → 50 udostępnia → 5000 widzi → VIRAL! Każde udostępnienie przyspiesza kolejne.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>followers = followers * 1.1 co dzień. Zaczyna się od 100. Po 30 dniach? Po 100 dniach? Wzrost wykładniczy — zaskakująco szybki!</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Panika w tłumie: ktoś krzyczy → inni się boją → więcej krzyczy → więcej paniki. Jak przerwać takie sprzężenie?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Symulacja 'plotka': 1 duszek 'wie'. Co turę każdy 'wiedzący' mówi 2 losowym sąsiadom. Policz: ile tur do momentu gdy wiedzą wszyscy (z 50)?</p></div>
+    </div>
+  </details>
+  <details id="punkt-krytyczny">
+    <summary><h2>Punkt krytyczny (tipping point)</h2><span>Moment, w którym mała zmiana powoduje ogromny efekt. Jak ostatnia kropla, która przelewa szklankę.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Jenga: wyciągasz klocek po klocku — wieża stoi. Aż jeden klocek — BUM! Ten jeden klocek to punkt krytyczny. System nie wraca do normy.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if (stres &gt; 99) { system_crash(); } — system działa pod obciążeniem, ale jest granica. Jeden request za dużo i serwer pada.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Lód topi się przy 0°C. Przy -1°C jest zamrożony, przy +1°C jest wodą. Mała zmiana (2 stopnie!) — ogromna różnica. Jakie inne 'tipping points' znasz?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Symulacja: stos klocków (liczba 0-100). Co sekundę losowo dodaje się 0-3. Gdy osiągnie 100 → 'zawalenie' (reset do 0 + animacja). Dodaj alarm przy 80!</p></div>
+    </div>
+  </details>
+  <details id="oscylacja">
+    <summary><h2>Oscylacja</h2><span>Wahanie w tę i z powrotem wokół punktu równowagi. Jak wahadło — nie stoi w miejscu, ale ciągle wraca do środka.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Huśtawka: leci w przód, potem w tył, potem znów w przód — waha się wokół środka. Dzień i noc, pory roku, oddychanie — wszystko oscyluje!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>x = 50 + Math.sin(czas) * 30 — pozycja waha się między 20 a 80, zawsze wracając do 50. Sinusoida to królowa oscylacji!</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Twój głód oscyluje: rośnie → jesz → spada → znów rośnie. Czy kiedykolwiek jest dokładnie 'zero głodu'? Czy raczej zawsze się waha?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Duszek porusza się sinusoidalnie (x = sin(czas), y = cos(czas)). Zmień częstotliwość suwakiem. Szybko / wolno. Dodaj ślad — rysuje okrąg!</p></div>
+    </div>
+  </details>
+  <details id="entropia">
+    <summary><h2>Entropia (bałagan)</h2><span>Wszystko dąży do bałaganu, jeśli nic nie robisz. Pokój sam się nie posprząta. Lód sam się stopi. Porządek wymaga energii!</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Pokój: zostawiasz na tydzień → bałagan. Nigdy odwrotnie — bałagan nie zamienia się sam w porządek. W Minecrafcie: creeper wybucha = entropia rośnie!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Tablica posortowana [1,2,3,4,5]. Losowo zamieniaj elementy — szybko staje się [3,1,5,2,4]. Sortowanie (porządek) wymaga algorytmu (energii). Bałagan jest za darmo.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego trzeba CIĄGLE sprzątać pokój? Dlaczego nie wystarczy posprzątać raz na zawsze?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Stwórz 20 duszków ładnie ustawionych w siatce. Przycisk 'entropia' — każdy przesuwa się losowo o 1-10px. Przycisk 'porządkuj' — wracają na miejsce (ale to zajmuje 3 sekundy pętli!).</p></div>
+    </div>
+  </details>
+  <details id="emergencja">
+    <summary><h2>Emergencja</h2><span>Gdy proste elementy razem tworzą coś, czego żaden z nich sam nie potrafi. Mrówki są głupie, ale mrowisko jest mądre!</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Jedna ryba — płynie losowo. 1000 ryb razem — tworzą kształty, uciekają przed drapieżnikiem, wyglądają jak jeden organizm. Nikt nie jest 'szefem' — to emergencja!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Boids: 3 proste reguły dla każdego obiektu (trzymaj się blisko, nie zderzaj, leć w tym samym kierunku) → cała grupa zachowuje się jak stado!</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Korek uliczny: żaden kierowca nie chce stać. Ale razem tworzą korek. Skąd on się bierze, skoro nikt go nie planuje?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>10 duszków z 3 regułami: 1) idź w stronę środka grupy, 2) uciekaj od zbyt bliskich, 3) dostosuj kierunek do sąsiadów. Obserwuj — zachowują się jak stado ptaków!</p></div>
+    </div>
+  </details>
+</div>
+<nav class="pager" aria-label="Sąsiednie działy">
+  <a href="../procesy-i-zmiany/">← Procesy i zmiany</a>
+  <a href="../myslenie-i-modele/">Myślenie i modele →</a>
+</nav>
+<script src="../../skrypt.js"></script>
+</main>
+</body>
+</html>
