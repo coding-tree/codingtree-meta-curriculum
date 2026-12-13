@@ -72,3 +72,17 @@ test("the main page leads to sections, games and the project", () => {
   const main = pages["fundamenty/index.html"].split("<main")[1];
   for (const href of ["dzialy/", "gry/", "projekt/"]) assert.ok(main.includes(`href="${href}"`), href);
 });
+
+test("the section list shows every group with its sections, in page order", () => {
+  const html = pages["fundamenty/dzialy/index.html"];
+  const inGroups = content.groups.flatMap((g) => content.sections.filter((s) => s.group === g.slug));
+  assert.deepEqual(inGroups.map((s) => s.slug), content.sections.map((s) => s.slug), "sections follow the group order");
+  const parts = html.split('<section class="group"').slice(1);
+  assert.equal(parts.length, content.groups.length);
+  content.groups.forEach((g, i) => {
+    assert.ok(parts[i].includes(`id="${g.slug}"`) && parts[i].includes(g.title), g.slug);
+    const links = [...parts[i].matchAll(/class="card" href="([^"]+)\/"/g)].map((m) => m[1]);
+    assert.deepEqual(links, content.sections.filter((s) => s.group === g.slug).map((s) => s.slug), g.slug);
+    assert.ok(links.length > 0, g.slug);
+  });
+});

@@ -23,6 +23,10 @@ opublikowane pod adresem **https://meta.codingtree.pl/**.
 | `/fundamenty/gry/` | gry grupowe |
 | `/fundamenty/projekt/` | mini projekt |
 
+Działy są w 5 grupach (`groups`). Pole `group` działu wskazuje jego grupę,
+a kolejność działów w `sections` to kolejność na stronie i w linkach
+„poprzedni / następny”; działy jednej grupy muszą stać obok siebie.
+
 Treść jest w `fundamenty/tresc.json`. Po każdej zmianie wygeneruj strony
 i dodaj je do commita razem z treścią:
 
