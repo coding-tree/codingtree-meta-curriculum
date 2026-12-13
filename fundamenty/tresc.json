@@ -478,11 +478,11 @@
         {
           "slug": "zmiana",
           "name": "Zmiana",
-          "explain": "Gdy coś jest inne niż wcześniej. Może być szybka (eksplozja) albo powolna (rdzewienie).",
-          "analogy": "Crafting w Minecrafcie to zmiana — bierzesz drewno, dostajesz deski. Wejście → proces → wyjście.",
-          "programming": "Każda instrukcja w programie powoduje zmianę. Program bez zmian = program, który nic nie robi.",
+          "explain": "Różnica między PRZED i PO. Żeby zauważyć zmianę, musisz wiedzieć, jak było wcześniej.",
+          "analogy": "Crafting w Minecrafcie: PRZED masz drewno, PO masz deski. Coś zniknęło, coś się pojawiło.",
+          "programming": "przed = 10, po = 13, a zmiana = po - przed, czyli 3. Wynik ujemny znaczy, że czegoś ubyło.",
           "question": "Co się zmieniło od rana do teraz? 3 zmiany widoczne i 3 niewidoczne.",
-          "task": "Duszek zmienia kolor co 2 sekundy, przechodzi przez 5 stanów i wraca do początku. Cykl zmian."
+          "task": "Duszek zmienia kolor co 2 sekundy, przechodzi przez 5 stanów i wraca do początku. Zapisz każdą zmianę: PRZED i PO."
         }
       ]
     },
@@ -563,9 +563,9 @@
         {
           "slug": "wartosc",
           "name": "Wartość",
-          "explain": "To, co kryje się za nazwą. Zmienna 'imię' ma wartość 'Ania'. Zmienna 'wiek' ma wartość 12.",
-          "analogy": "Miecz ma atak = 25. '25' to wartość. Może się zmienić (ulepszenie → 30).",
-          "programming": "wynik = 0. 'wynik' to nazwa, a 0 to wartość. Wartość może się zmienić: wynik = wynik + 10.",
+          "explain": "Konkretna treść: liczba 12, tekst 'Ania', prawda albo fałsz. To ona jest w środku zmiennej.",
+          "analogy": "Miecz ma atak 25. '25' to wartość. Po ulepszeniu atak ma inną wartość: 30.",
+          "programming": "a = 5 i b = 5. Dwie zmienne, ale ta sama wartość, więc a == b daje True.",
           "question": "Jakie 'wartości' opisują ciebie? (wzrost, wiek, kolor oczu...)",
           "task": "Sklep: 3 przedmioty z ceną. Gracz kupuje → złoto maleje, ekwipunek rośnie."
         },
@@ -574,14 +574,14 @@
           "name": "Zmienna",
           "explain": "Pudełko z etykietą, do którego wkładasz wartość. Możesz zmienić zawartość, etykieta zostaje.",
           "analogy": "Szafka z twoim nazwiskiem. Dziś kurtka, jutro plecak. Szafka ta sama, zawartość inna.",
-          "programming": "Dziś temperatura = 22, a jutro temperatura = 18. Nazwa ta sama, wartość inna. Dlatego 'zmienna'!",
+          "programming": "temperatura = 22, a potem temperatura = temperatura - 4. Nazwa ta sama, w środku jest już 18. Dlatego 'zmienna'!",
           "question": "Jakie zmienne zmieniają się w ciągu dnia? (głód, temperatura, bateria telefonu...)",
           "task": "3 zmienne: głód, energia, radość. Co sekundę głód rośnie, energia maleje. 'Jedz' → głód -20, energia +10."
         },
         {
           "slug": "kwantyzacja",
           "name": "Kwantyzacja (porcje)",
-          "explain": "Niektóre rzeczy istnieją tylko w paczkach — nie da się mieć pół paczki. Jest 1 grosz, ale nie pół grosza.",
+          "explain": "Niektóre rzeczy istnieją tylko w całych porcjach i można je LICZYĆ: 1, 2, 3. Jest 1 grosz, ale nie ma monety pół grosza.",
           "analogy": "Ekwipunek w Minecrafcie ma 36 miejsc. Możesz zająć 1, 2 albo 3, ale nie 2.5 miejsca. Miejsca są 'skwantyzowane'.",
           "programming": "W Pythonie int to liczby całkowite (1, 2, 3), a float to liczby z ułamkiem (2.5). int(2.9) ucina resztę i zostaje 2.",
           "question": "Czy możesz kupić pół jajka? A pół litra mleka? Dlaczego jedno tak, a drugie nie?",
@@ -590,7 +590,7 @@
         {
           "slug": "ciaglosc-vs-porcje",
           "name": "Ciągłość vs porcje",
-          "explain": "Niektóre rzeczy zmieniają się płynnie (temperatura), inne skokowo (piętro w budynku).",
+          "explain": "Dwa sposoby zmieniania się: płynnie (temperatura) albo skokowo (piętro w budynku). Porcje się LICZY, a ciągłe rzeczy się MIERZY.",
           "analogy": "Rampa vs schody. Rampa = ciągłość. Schody = porcje (tylko konkretne poziomy).",
           "programming": "Animacja 60fps = wygląda ciągle, ale to 60 osobnych klatek! Komputer udaje ciągłość porcjami.",
           "question": "Czas płynie ciągle czy w porcjach? A film? (24 klatki/s!)",
@@ -814,8 +814,8 @@
         {
           "slug": "zmiana-w-czasie",
           "name": "Zmiana w czasie",
-          "explain": "Prawie nic nie jest stałe. Rzeczy rosną, maleją, przyspieszają, zwalniają.",
-          "analogy": "Timelapse: kwiat kwitnie w 10 sekund. Normalnie trwa to dni. Zmiana jest zawsze.",
+          "explain": "Tu liczy się TEMPO: jak szybko coś się zmienia. Rzeczy rosną, maleją, przyspieszają i zwalniają. Eksplozja trwa chwilę, rdzewienie lata.",
+          "analogy": "Timelapse: kwiat kwitnie w 10 sekund, a normalnie trwa to dni. Zmiana jest ta sama, inne jest tempo.",
           "programming": "Animacja w Scratch: 'zawsze', a w środku 'następny kostium' i 'czekaj 0.1 sekundy'. Co chwilę zmienia się jedna mała rzecz.",
           "question": "Co zmienia się szybko (mrugnięcie: 0.3s)? Co wolno (góry: mm/rok)?",
           "task": "Wykres życia rośliny: ziarno → kiełek → roślina → kwiat → owoc. Animuj wzrost."
@@ -1020,27 +1020,27 @@
         {
           "slug": "rownowaga",
           "name": "Równowaga",
-          "explain": "Stan, w którym nic się nie zmienia, bo wszystkie siły się znoszą. System jest spokojny — nie dlatego, że nic nie działa, ale dlatego, że wszystko się balansuje.",
+          "explain": "Stan, w którym nic się nie zmienia, bo siły działające w przeciwne strony są równe. Jest spokojnie, choć wszystko działa.",
           "analogy": "Huśtawka z dwiema osobami o tej samej wadze — stoi prosto. W Minecrafcie: piston pcha blok, a drugi pcha z drugiej strony — blok stoi w miejscu.",
           "programming": "Gra: HP bohatera = 100. Co sekundę traci 2 HP (trucizna), ale regeneruje 2 HP (mikstura). HP nie spada i nie rośnie — równowaga!",
-          "question": "Temperatura twojego ciała to zawsze ok. 36.6°C. Na dworze jest -10°C albo +35°C — a ty masz ciągle tyle samo. Jak to możliwe?",
-          "task": "Stwórz symulację: zmienna 'poziom wody' = 50. Co sekundę losowo dodaje lub odejmuje 1-5. Dodaj mechanizm, który ciągnie wartość z powrotem do 50. Obserwuj wykres!"
+          "question": "Przeciąganie liny: obie drużyny ciągną z całych sił, a lina stoi w miejscu. Dlaczego? Co się stanie, gdy jedna osoba puści?",
+          "task": "Zbiornik ma 50 litrów. Zrób dwa suwaki: 'dopływ' i 'odpływ'. Znajdź 3 ustawienia, przy których poziom wody stoi w miejscu. Co mają wspólnego?"
         },
         {
           "slug": "homeostaza",
           "name": "Homeostaza",
-          "explain": "Zdolność systemu do utrzymywania stabilnych warunków wewnątrz, mimo zmian na zewnątrz. Ciało to robi non-stop!",
-          "analogy": "Termostat w domu: gdy jest zimno — włącza grzanie, gdy gorąco — wyłącza. Sam utrzymuje temperaturę. Twoje ciało działa tak samo — pot gdy gorąco, dreszcze gdy zimno.",
+          "explain": "Utrzymywanie stałych warunków w środku, gdy na zewnątrz wszystko się zmienia. Ciało robi to non stop i pilnuje wielu rzeczy naraz: ciepła, wody, cukru.",
+          "analogy": "Gra survival: pilnujesz naraz głodu, wody i temperatury, żeby żaden pasek nie wyszedł poza zakres. Twoje ciało robi to samo: pot, gdy gorąco, dreszcze, gdy zimno.",
           "programming": "Termostat sprawdza w kółko: if temp < 20: grzanie = True, a if temp > 22: grzanie = False. Nieskończona pętla kontroli!",
-          "question": "Dlaczego się pocisz gdy biegasz? Co by było, gdyby ciało nie umiało się chłodzić?",
+          "question": "Na dworze jest -10°C albo +35°C, a twoje ciało ma ciągle ok. 36.6°C. Jak to robi? Co by było, gdyby nie umiało się chłodzić?",
           "task": "Zaprogramuj 'inteligentny termostat': cel = 21°C. Temperatura losowo się zmienia. Program włącza/wyłącza grzanie. Wyświetlaj wykres temperatury w czasie."
         },
         {
           "slug": "sprzezenie-zwrotne",
           "name": "Sprzężenie zwrotne (feedback)",
-          "explain": "Gdy wynik działania wraca i wpływa na to samo działanie. Jak echo — efekt wraca do przyczyny.",
+          "explain": "Gdy wynik działania wraca i wpływa na to samo działanie. Powstaje koło. Są dwa rodzaje: jedno zmianę WZMACNIA (dodatnie), drugie ją HAMUJE (ujemne).",
           "analogy": "Mikrofon zbliżony do głośnika: dźwięk → głośnik → mikrofon → głośnik → jeszcze głośniej → PISZCZENIE! To sprzężenie zwrotne dodatnie. Termostat to sprzężenie ujemne — hamuje zmianę.",
-          "programming": "W pętli: wynik = wynik + (100 - wynik) * 0.1. Im bliżej 100, tym mniejszy krok, więc wynik rośnie coraz wolniej.",
+          "programming": "W pętli nowe x zależy od starego x. x = x * 1.1 rośnie coraz szybciej (dodatnie). x = x * 0.9 maleje coraz wolniej (ujemne).",
           "question": "Kula śnieżna tocząc się po śniegu rośnie — im większa, tym więcej śniegu zbiera, tym szybciej rośnie. Jakie to sprzężenie? Gdzie się kończy?",
           "task": "Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę ginie z głodu populacja × populacja / 1000, więc im większy tłok, tym większa część (ujemne — stabilizacja). Zacznij od 10 królików. Porównaj wykresy!"
         },
@@ -1049,7 +1049,7 @@
           "name": "Feedback ujemny (stabilizujący)",
           "explain": "Gdy system SAM SIĘ HAMUJE — zbyt duża zmiana w jedną stronę wywołuje przeciwdziałanie. To jest klucz do stabilności!",
           "analogy": "Jadąc rowerem: przechylasz się w lewo → automatycznie skręcasz kierownicę w lewo → prostujesz się. Nie myślisz o tym — ciało samo koryguje!",
-          "programming": "Autopilot w pętli: if wysokosc > cel: moc = moc - 1, a if wysokosc < cel: moc = moc + 1. Ciągła korekta w obie strony.",
+          "programming": "Autopilot w pętli: wysokosc = wysokosc + (cel - wysokosc) * 0.1. Za nisko? Leci w górę. Za wysoko? W dół. Im bliżej celu, tym mniejsza poprawka.",
           "question": "W klasie jest za głośno → nauczyciel ucisza → jest cicho → uczniowie znów gadają → znów głośno... Czy to się kiedyś zatrzyma?",
           "task": "Duszek porusza się w stronę kursora myszy, ale im bliżej, tym wolniej (prędkość = odległość / 10). Nigdy nie 'przeskakuje' — gładko zwalnia. To feedback ujemny w akcji!"
         },
@@ -1078,7 +1078,7 @@
           "analogy": "Huśtawka: leci w przód, potem w tył, potem znów w przód — waha się wokół środka. Dzień i noc, pory roku, oddychanie — wszystko oscyluje!",
           "programming": "x = 50 + math.sin(czas) * 30. Pozycja waha się między 20 a 80 i ciągle wraca do 50. Sinusoida to królowa oscylacji!",
           "question": "Twój głód oscyluje: rośnie → jesz → spada → znów rośnie. Czy kiedykolwiek jest dokładnie 'zero głodu'? Czy raczej zawsze się waha?",
-          "task": "Duszek porusza się sinusoidalnie (x = sin(czas), y = cos(czas)). Zmień częstotliwość suwakiem. Szybko / wolno. Dodaj ślad — rysuje okrąg!"
+          "task": "Duszek porusza się sinusoidalnie (x = 100 * sin(czas), y = 100 * cos(czas)). Zmień częstotliwość suwakiem. Szybko / wolno. Dodaj ślad — rysuje okrąg!"
         },
         {
           "slug": "entropia",
