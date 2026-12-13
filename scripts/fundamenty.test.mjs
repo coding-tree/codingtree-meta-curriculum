@@ -55,6 +55,19 @@ test("old addresses redirect to /fundamenty/dzialy/ and keep the concept link", 
   }
 });
 
+test("every section leads up to the list and to its neighbours, at the top and at the end", () => {
+  content.sections.forEach((s, i) => {
+    const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
+    assert.ok(html.includes('<a href="../">Działy</a>'), `${s.slug}: link up`);
+    for (const kind of ["bar", "pager"]) {
+      const nav = html.split(`<nav class="${kind}"`)[1].split("</nav>")[0];
+      const links = [...nav.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+      const around = [content.sections[i - 1], null, content.sections[i + 1]];
+      assert.deepEqual(links, around.flatMap((t, n) => n === 1 ? [`../#${s.group}`] : t ? [`../${t.slug}/`] : []), `${s.slug}: ${kind}`);
+    }
+  });
+});
+
 test("a moved concept keeps its old link", () => {
   const moved = content.sections.flatMap((s) => s.concepts.filter((c) => c.movedFrom).map((c) => [c.movedFrom, c.slug, s.slug]));
   assert.ok(moved.length > 0);
