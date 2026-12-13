@@ -21,8 +21,8 @@ test("committed pages match tresc.json (run: node scripts/build-fundamenty.mjs)"
 });
 
 test("every section has its own page with all its concepts", () => {
-  assert.equal(content.sections.length, 14);
-  assert.equal(content.sections.flatMap((s) => s.concepts).length, 80);
+  assert.equal(content.sections.length, 15);
+  assert.equal(content.sections.flatMap((s) => s.concepts).length, 87);
   for (const s of content.sections) {
     const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
     assert.ok(html, s.slug);

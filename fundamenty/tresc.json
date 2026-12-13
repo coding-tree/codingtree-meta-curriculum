@@ -74,6 +74,79 @@
       ]
     },
     {
+      "slug": "abstrakcja",
+      "icon": "🗺️",
+      "title": "Abstrakcja",
+      "color": "#00838f",
+      "colorDim": "#e0f7fa",
+      "desc": "Jak pomijać szczegóły, żeby zobaczyć to, co ważne.",
+      "concepts": [
+        {
+          "slug": "wazne-i-niewazne",
+          "name": "Ważne i nieważne",
+          "explain": "Abstrakcja zaczyna się od pytania: co jest mi TERAZ potrzebne? Resztę świadomie pomijasz. To, co ważne, zależy od celu.",
+          "analogy": "Ten sam bohater na dwóch ekranach: w walce widzisz HP i atak, w sklepie złoto i ekwipunek. Postać ta sama, ważne są inne rzeczy.",
+          "programming": "Program szkolny zapisuje imię, klasę i oceny ucznia. Ulubionego koloru nie, bo do niczego go nie używa. Wybierasz tylko potrzebne dane.",
+          "question": "Opisz swój rower: raz dla kupującego, raz dla policjanta, który szuka skradzionego roweru. Co się zmieniło w opisie?",
+          "task": "Wybierz jedną rzecz w sali. Opisz ją 3 cechami dla malarza i 3 cechami dla kogoś, kto ma ją przenieść. Porównajcie listy."
+        },
+        {
+          "slug": "symbol",
+          "name": "Symbol",
+          "explain": "Znak, który zastępuje coś innego. Nie musi tego przypominać. Wystarczy, że wszyscy umówili się, co znaczy.",
+          "analogy": "Serduszko w grze to życie. Nikt nie myśli, że postać nosi w kieszeni serca. Prosty znak zastępuje skomplikowaną rzecz.",
+          "programming": "Nazwa zmiennej to symbol: 'wynik' zastępuje liczbę w pamięci. Kolor też można zapisać symbolem: #ff0000 to czerwony.",
+          "question": "Skąd wiesz, że trójkąt na przycisku znaczy 'odtwórz'? Czy ktoś, kto nigdy nie widział odtwarzacza, też by to wiedział?",
+          "task": "Wymyśl 5 symboli, które zastąpią polecenia: idź, skręć w lewo, skręć w prawo, podnieś, stop. Zapisz nimi trasę po sali. Kolega ją przechodzi."
+        },
+        {
+          "slug": "kategoria-i-przyklad",
+          "name": "Kategoria i przykład",
+          "explain": "Kategoria zbiera to, co wspólne dla wielu rzeczy. 'Pies' to kategoria, a Burek to konkretny przykład. Kategorii nie pogłaszczesz, Burka tak.",
+          "analogy": "W Minecrafcie 'creeper' to rodzaj moba: zielony, wybucha. Ten creeper za twoimi plecami to konkretny przykład, z własną pozycją i HP.",
+          "programming": "Klasa to kategoria, obiekt to przykład. Klasa Pies mówi: każdy pies ma imię i wiek. Obiekt burek ma imię 'Burek' i wiek 4.",
+          "question": "Pies, zwierzę, Burek, istota żywa. Ułóż od najbardziej konkretnego do najbardziej ogólnego. Co tracisz z każdym krokiem?",
+          "task": "W Scratch stwórz duszka 'wróg' i 5 klonów. Każdy klon ma własną szybkość i miejsce startu. Co jest wspólne, a co inne?"
+        },
+        {
+          "slug": "czarna-skrzynka",
+          "name": "Czarna skrzynka",
+          "explain": "Coś, czego używasz, nie wiedząc, co dzieje się w środku. Wiesz tylko, co wkładasz i co dostajesz.",
+          "analogy": "Automat z napojami: wrzucasz monetę, wciskasz numer, wypada puszka. Nie musisz znać mechanizmu, żeby się napić.",
+          "programming": "Funkcja random() daje losową liczbę. Nie wiesz, jak ją wybiera, a i tak robisz z niej kostkę do gry. W Scratch tak działa własny blok.",
+          "question": "Których urządzeń używasz codziennie, choć nie wiesz, jak działają? Czy to ci przeszkadza? Kiedy zaczyna przeszkadzać?",
+          "task": "W Scratch zrób własny blok 'narysuj kwadrat' z parametrem 'bok'. Daj go koledze. Niech narysuje nim 3 kwadraty bez zaglądania do środka."
+        },
+        {
+          "slug": "interfejs",
+          "name": "Interfejs",
+          "explain": "To, przez co używasz jakiejś rzeczy: przyciski, pokrętła, polecenia. Pokazuje, co możesz zrobić, a ukrywa, jak to się dzieje.",
+          "analogy": "Pad do konsoli: te same przyciski działają w wielu grach. Uczysz się pada, a nie elektroniki w środku.",
+          "programming": "Polecenie lista.sort() to interfejs. Programiści mogą zmienić sposób sortowania w środku, a twój kod dalej działa, bo polecenie jest to samo.",
+          "question": "Dlaczego po przesiadce do innego samochodu kierowca dalej umie jechać? Co by było, gdyby każdy samochód miał inne pedały?",
+          "task": "Zaprojektuj pilota do robota: najwyżej 5 przycisków. Kolega gra robota i reaguje tylko na nie. Czego nie da się zrobić? Popraw pilota."
+        },
+        {
+          "slug": "poziomy-abstrakcji",
+          "name": "Poziomy abstrakcji",
+          "explain": "Na tę samą rzecz możesz patrzeć z daleka albo z bliska. Im wyżej, tym mniej szczegółów i tym szerszy widok.",
+          "analogy": "Mapa w grze: oddalasz i widzisz cały świat, przybliżasz i widzisz jedną ulicę. Nie ma lepszego poziomu. Jest ten, którego teraz potrzebujesz.",
+          "programming": "Blok 'idź 10 kroków' → polecenia programu → instrukcje procesora → zera i jedynki. Każdy poziom ukrywa ten pod spodem.",
+          "question": "'Idę do szkoły', 'idę prosto i skręcam', 'podnoszę prawą nogę'. Kiedy przydaje się każdy z tych opisów?",
+          "task": "Opisz zrobienie herbaty na 3 poziomach: jednym zdaniem, w 5 krokach i w 15 krokach. Który opis dasz tacie, a który robotowi?"
+        },
+        {
+          "slug": "nieszczelna-abstrakcja",
+          "name": "Nieszczelna abstrakcja",
+          "explain": "Czasem ukryte szczegóły wychodzą na wierzch i musisz je poznać, żeby zrozumieć, co się stało. Żadne uproszczenie nie działa zawsze.",
+          "analogy": "Gra online wygląda tak, jakby wszyscy byli w jednym miejscu. Gdy masz lagi, przypominasz sobie, że dane lecą przez sieć do serwera.",
+          "programming": "0.1 + 0.2 daje w Pythonie 0.30000000000000004. Zwykle nie myślisz o tym, jak komputer zapisuje ułamki. Tu nagle to widać!",
+          "question": "Nawigacja prowadzi cię na zamkniętą drogę. Którego szczegółu zabrakło na mapie? Czy da się zrobić mapę bez takich wpadek?",
+          "task": "W Scratch dodawaj do zmiennej 0.1 dziesięć razy i za każdym razem ją wyświetlaj. Czy na końcu 'zmienna = 1' jest prawdą? Sprawdź!"
+        }
+      ]
+    },
+    {
       "slug": "logika",
       "icon": "🔮",
       "title": "Logika",
