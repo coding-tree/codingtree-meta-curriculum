@@ -8,7 +8,7 @@
     {
       "slug": "z-czego-jest-swiat",
       "title": "Z czego jest świat",
-      "desc": "Rzeczy, ich części i cechy."
+      "desc": "Rzeczy, ich części i cechy, także w komputerze."
     },
     {
       "slug": "co-sie-dzieje",
@@ -82,6 +82,15 @@
           "task": "Napisz algorytm 'mycie rąk' w 8 krokach. Wymieszaj je losowo. Kolega musi je ułożyć w poprawną sekwencję."
         },
         {
+          "slug": "petla",
+          "name": "Pętla",
+          "explain": "Powtarzanie tych samych kroków bez pisania ich od nowa. Mówisz, co powtórzyć i kiedy przestać.",
+          "analogy": "Okrążenia w wyścigu: jedziesz tę samą trasę 3 razy. Nikt nie rysuje trzech torów, wystarczy licznik okrążeń.",
+          "programming": "for i in range(10): print('Hop!') wypisze 'Hop!' 10 razy. W Scratch to blok 'powtórz 10 razy'. Pętla 'zawsze' nie kończy się sama.",
+          "question": "Co robisz w kółko każdego dnia? Skąd wiesz, kiedy przestać: po liczbie razy czy po spełnionym warunku?",
+          "task": "Narysuj w Scratch kwadrat bez pętli, a potem z pętlą 'powtórz 4 razy'. Policz bloki. Co zmienisz, żeby powstał sześciokąt?"
+        },
+        {
           "slug": "schemat-blokowy",
           "name": "Schemat blokowy",
           "explain": "Rysunek, który pokazuje jak działa program lub proces — krok po kroku, z decyzjami (TAK/NIE).",
@@ -98,6 +107,71 @@
           "programming": "Zanim napiszesz kod: POWTARZAJ 10 RAZY: losuj liczbę, JEŚLI > 5 TO wypisz ją. Potem zamieniasz na prawdziwy kod.",
           "question": "Napisz pseudokod dla 'wybrania najlepszego miejsca w autobusie'. Jakie kroki? Jakie warunki?",
           "task": "Napisz pseudokod gry 'Kamień, Nożyce, Papier' (gracz vs komputer). Potem zamień go na prawdziwy Scratch/Python."
+        }
+      ]
+    },
+    {
+      "slug": "logika",
+      "group": "jak-myslec",
+      "icon": "🔮",
+      "title": "Logika",
+      "color": "#5c6bc0",
+      "colorDim": "#e8eaf6",
+      "desc": "Jak myśleć precyzyjnie — prawda, fałsz, warunki i wnioskowanie.",
+      "concepts": [
+        {
+          "slug": "prawda-falsz",
+          "name": "Prawda / Fałsz (Boolean)",
+          "explain": "Każde stwierdzenie jest albo prawdziwe, albo fałszywe. Nie ma 'trochę prawdziwe'. To fundament logiki i programowania.",
+          "analogy": "Przełącznik światła: ON albo OFF. Drzwi: otwarte albo zamknięte. W grze: quest ukończony = true, nieukończony = false.",
+          "programming": "Boolean: true/false. Każdy warunek if zwraca true albo false. if (wiek >= 18) → true = wpuść, false = nie wpuść.",
+          "question": "'Pada deszcz' — prawda czy fałsz? A 'ten film jest fajny' — czy to DA SIĘ określić jako prawdę/fałsz? Dlaczego nie?",
+          "task": "Napisz 10 stwierdzeń. Oznacz każde jako TRUE lub FALSE. Uwaga: 3 z nich muszą być takie, o które można się spierać — przedyskutujcie!"
+        },
+        {
+          "slug": "oraz",
+          "name": "I / ORAZ (AND)",
+          "explain": "Dwie rzeczy muszą być prawdziwe JEDNOCZEŚNIE. Jedziesz na wycieczkę JEŚLI masz zgodę rodziców I zapłaciłeś.",
+          "analogy": "Boss w grze jest nietykalny DOPÓKI tarcza jest aktywna I jest w trybie ataku. Wystarczy, że wyłączysz JEDNO z nich, i już możesz go zranić!",
+          "programming": "if (hasKey == true AND door == closed) → otwórz drzwi. Obie rzeczy muszą być true.",
+          "question": "Żeby kupić bilet na film 16+: musisz mieć 16 lat I mieć pieniądze. Co jeśli masz jedno, ale nie drugie?",
+          "task": "Stwórz 'zamek logiczny': drzwi otwierają się TYLKO gdy przycisk A jest wciśnięty I przycisk B jest wciśnięty jednocześnie."
+        },
+        {
+          "slug": "lub",
+          "name": "LUB (OR)",
+          "explain": "Wystarczy, że JEDNA z rzeczy jest prawdziwa. Idziesz do kina JEŚLI masz bilet LUB znasz kogoś, kto cię wpuści.",
+          "analogy": "W grze dostajesz XP JEŚLI pokonasz wroga LUB ukończysz quest. Wystarczy jedno (ale oba też OK!).",
+          "programming": "if (keyPressed == 'W' OR keyPressed == 'ArrowUp') → idź do góry. Dwa sposoby na ten sam efekt.",
+          "question": "'Mogę pójść do parku JEŚLI jest ładnie LUB mam parasol.' Kiedy NIE pójdziesz?",
+          "task": "Alarm w Scratch: duszek krzyczy JEŚLI dotyka czerwonego LUB dotyka granicy ekranu. Przetestuj oba warunki osobno i razem."
+        },
+        {
+          "slug": "negacja",
+          "name": "NIE / NEGACJA (NOT)",
+          "explain": "Odwrócenie prawdy. Jeśli coś jest prawdą, negacja czyni to fałszem. I odwrotnie.",
+          "analogy": "Tryb niewidzialności w grze: NOT widoczny = niewidzialny. Odwracasz stan.",
+          "programming": "if (NOT gameOver) → kontynuuj grę. Dopóki gra NIE jest skończona — graj dalej.",
+          "question": "Zaprzecz: 'Wszystkie koty są czarne'. Czy wystarczy znaleźć jednego nieczarnego kota?",
+          "task": "Przycisk pauzy w grze: kliknięcie zmienia pauza = NOT pauza. True staje się false, false staje się true. Zaimplementuj!"
+        },
+        {
+          "slug": "warunek",
+          "name": "Warunek (IF / THEN)",
+          "explain": "JEŚLI coś jest prawdą, TO zrób coś. Najbardziej fundamentalna konstrukcja w programowaniu i myśleniu.",
+          "analogy": "JEŚLI pada deszcz → weź parasol. JEŚLI wróg blisko → atakuj. JEŚLI głodny → jedz. Codziennie podejmujesz setki takich decyzji!",
+          "programming": "if (score >= 100) { level_up(); } — JEŚLI wynik ≥ 100, TO awansuj na wyższy level.",
+          "question": "Ile decyzji 'JEŚLI/TO' podjąłeś dzisiaj rano? Spróbuj policzyć — będzie ich więcej niż myślisz!",
+          "task": "Stwórz chatbota w Scratch: JEŚLI użytkownik pisze 'cześć' → odpowiedz 'hej!', JEŚLI 'jak się masz' → 'dobrze!', W PRZECIWNYM RAZIE → 'nie rozumiem'."
+        },
+        {
+          "slug": "implikacja",
+          "name": "Implikacja (JEŚLI... TO...)",
+          "explain": "Związek między dwiema rzeczami: JEŚLI A jest prawdą, TO B też. Ale uwaga: jeśli A jest fałszem — o B nic nie wiemy!",
+          "analogy": "JEŚLI zdasz egzamin, TO dostaniesz rower. Ale jeśli NIE zdasz — może i tak dostaniesz (mama jest miła). Implikacja działa w jedną stronę!",
+          "programming": "JEŚLI użytkownik jest adminem, TO ma dostęp do panelu. Ale sam dostęp NIE znaczy, że ktoś jest adminem — może to moderator, który też go dostał.",
+          "question": "'JEŚLI pada, TO trawa jest mokra.' Trawa jest mokra — czy na pewno padało? (Może ktoś podlewał ogród!)",
+          "task": "Wymyśl 3 implikacje. Dla każdej sprawdźcie: czy działa w drugą stronę? (Zwykle nie!) To częsty błąd logiczny."
         }
       ]
     },
@@ -176,67 +250,76 @@
       ]
     },
     {
-      "slug": "logika",
+      "slug": "bledy-i-debugowanie",
       "group": "jak-myslec",
-      "icon": "🔮",
-      "title": "Logika",
-      "color": "#5c6bc0",
-      "colorDim": "#e8eaf6",
-      "desc": "Jak myśleć precyzyjnie — prawda, fałsz, warunki i wnioskowanie.",
+      "icon": "🐞",
+      "title": "Błędy i debugowanie",
+      "color": "#c0392b",
+      "colorDim": "#fdecea",
+      "desc": "Jak znaleźć i naprawić to, co nie działa.",
       "concepts": [
         {
-          "slug": "prawda-falsz",
-          "name": "Prawda / Fałsz (Boolean)",
-          "explain": "Każde stwierdzenie jest albo prawdziwe, albo fałszywe. Nie ma 'trochę prawdziwe'. To fundament logiki i programowania.",
-          "analogy": "Przełącznik światła: ON albo OFF. Drzwi: otwarte albo zamknięte. W grze: quest ukończony = true, nieukończony = false.",
-          "programming": "Boolean: true/false. Każdy warunek if zwraca true albo false. if (wiek >= 18) → true = wpuść, false = nie wpuść.",
-          "question": "'Pada deszcz' — prawda czy fałsz? A 'ten film jest fajny' — czy to DA SIĘ określić jako prawdę/fałsz? Dlaczego nie?",
-          "task": "Napisz 10 stwierdzeń. Oznacz każde jako TRUE lub FALSE. Uwaga: 3 z nich muszą być takie, o które można się spierać — przedyskutujcie!"
+          "slug": "blad",
+          "name": "Błąd (bug)",
+          "explain": "Program robi co innego, niż chcesz. Komputer nie jest złośliwy: wykonuje dokładnie to, co zostało napisane.",
+          "analogy": "Postać w grze wpada pod podłogę albo utyka w ścianie. Twórcy tego nie chcieli. To bug!",
+          "programming": "Słowo 'bug' znaczy 'robak'. W 1947 roku w komputerze Mark II naprawdę znaleziono ćmę i wklejono ją do dziennika.",
+          "question": "Jaki najśmieszniejszy bug udało ci się zobaczyć w grze? Co program zrobił, a co miał zrobić?",
+          "task": "W parach: jedna osoba psuje jedną rzecz w projekcie w Scratch. Druga opisuje: co miało się dziać i co się dzieje. Potem naprawia."
         },
         {
-          "slug": "oraz",
-          "name": "I / ORAZ (AND)",
-          "explain": "Dwie rzeczy muszą być prawdziwe JEDNOCZEŚNIE. Jedziesz na wycieczkę JEŚLI masz zgodę rodziców I zapłaciłeś.",
-          "analogy": "Boss w grze jest nietykalny DOPÓKI tarcza jest aktywna I jest w trybie ataku. Wystarczy, że wyłączysz JEDNO z nich, i już możesz go zranić!",
-          "programming": "if (hasKey == true AND door == closed) → otwórz drzwi. Obie rzeczy muszą być true.",
-          "question": "Żeby kupić bilet na film 16+: musisz mieć 16 lat I mieć pieniądze. Co jeśli masz jedno, ale nie drugie?",
-          "task": "Stwórz 'zamek logiczny': drzwi otwierają się TYLKO gdy przycisk A jest wciśnięty I przycisk B jest wciśnięty jednocześnie."
+          "slug": "komunikat-o-bledzie",
+          "name": "Komunikat o błędzie",
+          "explain": "Wiadomość od komputera, że coś nie działa. To wskazówka, a nie wyrok. Zwykle mówi, GDZIE szukać i CO jest nie tak.",
+          "analogy": "Kontrolka w samochodzie nie naprawi silnika, ale powie kierowcy, gdzie zajrzeć.",
+          "programming": "NameError: name 'wynk' is not defined. Python mówi: nie znam nazwy 'wynk'. Literówka! Miało być 'wynik'. Obok podaje numer linii.",
+          "question": "Dlaczego komunikat 'Błąd w linii 7' jest lepszy niż 'Coś poszło nie tak'? Jak brzmi najlepszy komunikat, jaki potrafisz wymyślić?",
+          "task": "Napisz w Pythonie 3 linie z literówką w nazwie zmiennej. Uruchom. Znajdź w komunikacie numer linii i nazwę błędu, a potem go popraw."
         },
         {
-          "slug": "lub",
-          "name": "LUB (OR)",
-          "explain": "Wystarczy, że JEDNA z rzeczy jest prawdziwa. Idziesz do kina JEŚLI masz bilet LUB znasz kogoś, kto cię wpuści.",
-          "analogy": "W grze dostajesz XP JEŚLI pokonasz wroga LUB ukończysz quest. Wystarczy jedno (ale oba też OK!).",
-          "programming": "if (keyPressed == 'W' OR keyPressed == 'ArrowUp') → idź do góry. Dwa sposoby na ten sam efekt.",
-          "question": "'Mogę pójść do parku JEŚLI jest ładnie LUB mam parasol.' Kiedy NIE pójdziesz?",
-          "task": "Alarm w Scratch: duszek krzyczy JEŚLI dotyka czerwonego LUB dotyka granicy ekranu. Przetestuj oba warunki osobno i razem."
+          "slug": "odtworzenie-bledu",
+          "name": "Odtworzenie błędu",
+          "explain": "Znalezienie kroków, po których błąd pojawia się za każdym razem. Gdy umiesz go wywołać, możesz go zbadać.",
+          "analogy": "Rower stuka. Zawsze? Tylko pod górkę? Tylko na trzecim biegu? Gdy wiesz kiedy, mechanik szybko znajdzie przyczynę.",
+          "programming": "Dobre zgłoszenie błędu: 1) włącz grę, 2) skocz przy ścianie, 3) postać znika. Każdy może powtórzyć te kroki i to zobaczyć.",
+          "question": "'Gra czasem się psuje.' O co zapytasz, żeby móc pomóc osobie, która to napisała?",
+          "task": "Znajdź błąd w projekcie kolegi i zapisz kroki, które do niego prowadzą. Daj kartkę trzeciej osobie. Czy udało jej się go wywołać?"
         },
         {
-          "slug": "negacja",
-          "name": "NIE / NEGACJA (NOT)",
-          "explain": "Odwrócenie prawdy. Jeśli coś jest prawdą, negacja czyni to fałszem. I odwrotnie.",
-          "analogy": "Tryb niewidzialności w grze: NOT widoczny = niewidzialny. Odwracasz stan.",
-          "programming": "if (NOT gameOver) → kontynuuj grę. Dopóki gra NIE jest skończona — graj dalej.",
-          "question": "Zaprzecz: 'Wszystkie koty są czarne'. Czy wystarczy znaleźć jednego nieczarnego kota?",
-          "task": "Przycisk pauzy w grze: kliknięcie zmienia pauza = NOT pauza. True staje się false, false staje się true. Zaimplementuj!"
+          "slug": "zawezanie",
+          "name": "Zawężanie",
+          "explain": "Szukanie błędu przez dzielenie: sprawdzasz, w której połowie siedzi, i odrzucasz resztę. Powtarzasz, aż zostanie jedno miejsce.",
+          "analogy": "Zgadujesz liczbę od 1 do 100. Pytasz 'większa niż 50?' i od razu znika połowa możliwości. Wystarczy 7 pytań!",
+          "programming": "Wstaw print() w środku programu. Wartość jest jeszcze dobra? Błąd jest niżej. Już zła? Błąd jest wyżej.",
+          "question": "Lampka na biurku nie świeci. Co sprawdzisz najpierw, żeby jednym ruchem wykluczyć jak najwięcej przyczyn?",
+          "task": "Kolega ukrywa jeden błędny krok w instrukcji z 16 kroków. Pytasz tylko: 'Czy do kroku X wszystko jest dobrze?'. Znajdź go w 4 pytaniach."
         },
         {
-          "slug": "warunek",
-          "name": "Warunek (IF / THEN)",
-          "explain": "JEŚLI coś jest prawdą, TO zrób coś. Najbardziej fundamentalna konstrukcja w programowaniu i myśleniu.",
-          "analogy": "JEŚLI pada deszcz → weź parasol. JEŚLI wróg blisko → atakuj. JEŚLI głodny → jedz. Codziennie podejmujesz setki takich decyzji!",
-          "programming": "if (score >= 100) { level_up(); } — JEŚLI wynik ≥ 100, TO awansuj na wyższy level.",
-          "question": "Ile decyzji 'JEŚLI/TO' podjąłeś dzisiaj rano? Spróbuj policzyć — będzie ich więcej niż myślisz!",
-          "task": "Stwórz chatbota w Scratch: JEŚLI użytkownik pisze 'cześć' → odpowiedz 'hej!', JEŚLI 'jak się masz' → 'dobrze!', W PRZECIWNYM RAZIE → 'nie rozumiem'."
+          "slug": "przypadek-brzegowy",
+          "name": "Przypadek brzegowy",
+          "explain": "Nietypowa sytuacja na granicy: zero, pusto, najwięcej, najmniej. Właśnie tam najczęściej chowają się błędy.",
+          "analogy": "Pełny ekwipunek i podnosisz kolejny miecz. Co ma się stać? Ktoś musiał o tym pomyśleć.",
+          "programming": "Średnia to sum(oceny) / len(oceny). Działa, dopóki lista nie jest pusta. Wtedy dzielisz przez zero i program się zatrzymuje.",
+          "question": "Automat sprzedaje bilety dla 1-10 osób. Jakie liczby wpiszesz, żeby go sprawdzić? Dlaczego nie tylko 5?",
+          "task": "Napisz program, który pyta o wiek i mówi, ile lat brakuje do 18. Wpisz 0, 18, 19, -3 i 'kot'. Co trzeba poprawić?"
         },
         {
-          "slug": "implikacja",
-          "name": "Implikacja (JEŚLI... TO...)",
-          "explain": "Związek między dwiema rzeczami: JEŚLI A jest prawdą, TO B też. Ale uwaga: jeśli A jest fałszem — o B nic nie wiemy!",
-          "analogy": "JEŚLI zdasz egzamin, TO dostaniesz rower. Ale jeśli NIE zdasz — może i tak dostaniesz (mama jest miła). Implikacja działa w jedną stronę!",
-          "programming": "JEŚLI użytkownik jest adminem, TO ma dostęp do panelu. Ale sam dostęp NIE znaczy, że ktoś jest adminem — może to moderator, który też go dostał.",
-          "question": "'JEŚLI pada, TO trawa jest mokra.' Trawa jest mokra — czy na pewno padało? (Może ktoś podlewał ogród!)",
-          "task": "Wymyśl 3 implikacje. Dla każdej sprawdźcie: czy działa w drugą stronę? (Zwykle nie!) To częsty błąd logiczny."
+          "slug": "test",
+          "name": "Test",
+          "explain": "Sprawdzenie zapisane tak, żeby dało się je powtórzyć: co wkładam i co powinno wyjść. Robisz je po każdej zmianie.",
+          "analogy": "Przed lotem pilot zawsze przechodzi tę samą listę kontrolną. Nawet jeśli wczoraj wszystko działało.",
+          "programming": "assert podwoj(5) == 10. Jeśli wyjdzie co innego, Python od razu to zgłosi. Test pilnuje, żeby poprawka nie zepsuła czegoś innego.",
+          "question": "Naprawiasz skok postaci, a psuje się bieganie. Jak zauważyć to od razu, a nie po tygodniu?",
+          "task": "Zrób listę 5 testów swojej gry: 'robię X, powinno stać się Y'. Zmień coś w grze i przejdź całą listę jeszcze raz."
+        },
+        {
+          "slug": "gumowa-kaczka",
+          "name": "Gumowa kaczka",
+          "explain": "Tłumaczysz swój program na głos, linia po linii, komuś albo... gumowej kaczce. W połowie zdania często widzisz błąd.",
+          "analogy": "Opowiadasz koledze, jak szukasz kluczy, i nagle: 'Czekaj, przecież mam je w kurtce!'. Samo mówienie pomogło.",
+          "programming": "Programiści naprawdę stawiają kaczkę na biurku. Mówisz, co każda linia MA robić, i porównujesz z tym, co robi.",
+          "question": "Dlaczego tłumaczenie na głos działa lepiej niż czytanie po cichu?",
+          "task": "Wybierz przedmiot, który będzie twoją kaczką. Wytłumacz mu swój projekt blok po bloku. Zapisz jedną rzecz, którą udało ci się zauważyć."
         }
       ]
     },
@@ -299,9 +382,9 @@
           "name": "Dowód",
           "explain": "Pokazanie, że coś ZAWSZE jest prawdą — nie raz, nie teraz, ale zawsze.",
           "analogy": "'Ten miecz jest najlepszy' — przetestowałeś raz? Z każdym wrogiem i zbroją? To dopiero dowód.",
-          "programming": "Testy: sprawdzasz funkcję dla WIELU przypadków. 100% coverage → bliżej dowodu.",
+          "programming": "Testy: sprawdzasz funkcję dla WIELU przypadków. Im więcej, tym mniejsza szansa na błąd, ale to jeszcze nie dowód.",
           "question": "'Wszystkie łabędzie są białe.' Ile musisz zobaczyć, żeby udowodnić? A ile czarnych, żeby obalić?",
-          "task": "Napisz funkcję. 10 testów. Wszystkie OK? Prawie-dowód że działa!"
+          "task": "Napisz funkcję. 10 testów. Wszystkie OK? To mocna poszlaka, ale nie dowód. Spróbuj znaleźć jedenasty test, który ją zepsuje!"
         },
         {
           "slug": "zalozenie",
@@ -323,12 +406,12 @@
         },
         {
           "slug": "warunek",
-          "name": "Warunek",
-          "explain": "Okoliczność, która MUSI być spełniona. 'Możesz grać JEŚLI odrobiłeś lekcje.'",
-          "analogy": "Drzwi w grze: otwierają się JEŚLI masz klucz. Brak klucza = zamknięte.",
-          "programming": "if (wiek >= 18), if (hasło === 'abc'). Warunki kontrolują przepływ programu.",
-          "question": "Jakie warunki musisz spełnić, żeby dostać się do kina?",
-          "task": "Zamek szyfrowy: 3 warunki jednocześnie (kolor = niebieski AND liczba > 5 AND hasło = 'drzwi')."
+          "name": "Warunek konieczny i wystarczający",
+          "explain": "Konieczny: bez niego się nie uda. Wystarczający: sam wystarczy. To nie to samo!",
+          "analogy": "Do bossa potrzebujesz klucza, więc klucz jest KONIECZNY. Ale sam klucz nie wystarczy, żeby wygrać walkę.",
+          "programming": "Liczba dzieli się przez 4? To wystarczy, żeby była parzysta. Ale nie jest konieczne: 6 jest parzyste, a przez 4 się nie dzieli.",
+          "question": "Kwadrat ma 4 równe boki. Czy 4 równe boki wystarczą, żeby figura była kwadratem? Poszukaj innej takiej figury.",
+          "task": "Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację."
         },
         {
           "slug": "algorytm",
@@ -383,7 +466,7 @@
           "explain": "Zmiana pozycji czegoś w czasie. Coś było tu, teraz jest tam.",
           "analogy": "Ruch joystickiem = zmiana pozycji postaci. W Minecrafcie WASD zmienia twoje x, y, z.",
           "programming": "W Scratch: 'zmień x o 10' = ruch. To zmiana liczby (pozycji) w czasie.",
-          "question": "Czy Ziemia się rusza? Czy siedzisz nieruchomo? (Ziemia kręci się z prędkością ~1670 km/h!)",
+          "question": "Czy Ziemia się rusza? Czy siedzisz nieruchomo? (Na równiku Ziemia kręci się z prędkością ~1670 km/h, a w Polsce ~1000 km/h!)",
           "task": "Animacja piłki, która odbija się od ścian. Użyj zmiennych prędkośćX i prędkośćY."
         },
         {
@@ -427,7 +510,7 @@
         {
           "slug": "elektron",
           "name": "Elektron",
-          "explain": "Lekka cząstka krążąca wokół atomu. Ma ładunek ujemny. Przepływ elektronów to prąd!",
+          "explain": "Lekka cząstka krążąca wokół jądra atomu. Ma ładunek ujemny. Przepływ elektronów to prąd!",
           "analogy": "Elektrony to woda w rurach. Bateria to pompa. Kabel to rura. Żarówka to młyn wodny.",
           "programming": "Elektrony w procesorze to podstawa komputera. Każdy bit (0/1) to wynik przepływu elektronów!",
           "question": "Co się dzieje, gdy włączasz latarkę? Skąd biorą się elektrony?",
@@ -493,7 +576,7 @@
           "slug": "kwantyzacja",
           "name": "Kwantyzacja (porcje)",
           "explain": "Niektóre rzeczy istnieją tylko w paczkach — nie da się mieć pół paczki. Jest 1 grosz, ale nie pół grosza.",
-          "analogy": "W Minecrafcie: 1, 2, 3 bloki — nie 2.5 bloku. Bloki są 'skwantyzowane'.",
+          "analogy": "Ekwipunek w Minecrafcie ma 36 miejsc. Możesz zająć 1, 2 albo 3, ale nie 2.5 miejsca. Miejsca są 'skwantyzowane'.",
           "programming": "Integer vs Float. int = porcje (1,2,3). Math.floor() zamienia ciągłą liczbę na porcję.",
           "question": "Czy możesz kupić pół jajka? A pół litra mleka? Dlaczego jedno tak, a drugie nie?",
           "task": "Suwak 0-100 (ciągły). Obok wersja zaokrąglona do 10. Pokaż różnicę wizualnie."
@@ -506,6 +589,80 @@
           "programming": "Animacja 60fps = wygląda ciągle, ale to 60 osobnych klatek! Komputer udaje ciągłość porcjami.",
           "question": "Czas płynie ciągle czy w porcjach? A film? (24 klatki/s!)",
           "task": "Dwa duszki z A do B. Jeden płynnie (+1px/klatkę). Drugi skacze co 0.5s o 30px. Który naturalniejszy?"
+        }
+      ]
+    },
+    {
+      "slug": "dane-i-kodowanie",
+      "group": "z-czego-jest-swiat",
+      "icon": "💾",
+      "title": "Dane i kodowanie",
+      "color": "#455a64",
+      "colorDim": "#eceff1",
+      "desc": "Jak komputer zapisuje liczby, tekst i obraz.",
+      "concepts": [
+        {
+          "slug": "bit",
+          "name": "Bit",
+          "explain": "Najmniejsza porcja informacji: 0 albo 1. Tak lub nie. Wszystko w komputerze składa się z bitów.",
+          "analogy": "Włącznik światła ma dwa stany. Jeden włącznik to jeden bit. Osiem włączników daje już 256 układów!",
+          "programming": "Osiem bitów to bajt. Zmienna pauza = True potrzebuje tylko jednej odpowiedzi: tak albo nie. Tyle mieści jeden bit.",
+          "question": "Ile różnych wiadomości wyślesz jedną latarką (świeci / nie świeci)? A dwiema? A trzema?",
+          "task": "Ustalcie w parach kod z 3 bitów (ręka w górze = 1, w dole = 0) dla 8 słów. Przekażcie sobie trzy słowa bez mówienia."
+        },
+        {
+          "slug": "kod-binarny",
+          "name": "Kod binarny",
+          "explain": "Zapis liczb samymi zerami i jedynkami. Każde miejsce jest warte dwa razy więcej niż to po jego prawej: 8, 4, 2, 1.",
+          "analogy": "Masz po jednym odważniku 8, 4, 2 i 1 kg. Żeby odważyć 5 kg, bierzesz 4 i 1. Zapis: 0101.",
+          "programming": "bin(13) w Pythonie daje '0b1101', bo 13 = 8 + 4 + 1. Początek '0b' znaczy: to jest zapis binarny.",
+          "question": "Do ilu policzysz na palcach jednej ręki? A jeśli każdy palec to bit? (Do 31!)",
+          "task": "Zrób 5 kartek: 16, 8, 4, 2, 1. Odkrywaj je tak, żeby suma dała twój wiek. Zapisz wynik zerami i jedynkami."
+        },
+        {
+          "slug": "tekst-jako-liczby",
+          "name": "Tekst jako liczby",
+          "explain": "Komputer nie zna liter. Każda litera, cyfra i emoji ma swój numer, a komputer zapisuje numery.",
+          "analogy": "Szyfr z numerami: A=1, B=2, C=3. Kto zna tabelę, ten odczyta wiadomość. Komputery mają jedną wspólną tabelę: Unicode.",
+          "programming": "ord('A') w Pythonie daje 65, a chr(66) daje 'B'. Polskie 'Ż' ma numer 379, a emoji numery powyżej stu tysięcy.",
+          "question": "Czasem zamiast 'ż' widać krzaczki. Co mogło pójść nie tak, skoro litery to numery z tabeli?",
+          "task": "Zapisz swoje imię numerami z ord(). Daj je koledze, niech odczyta je przez chr()."
+        },
+        {
+          "slug": "piksel",
+          "name": "Piksel",
+          "explain": "Jeden mały punkt obrazu. Obraz to siatka pikseli, a każdy piksel to liczby, które mówią, jaki ma kolor.",
+          "analogy": "Budujesz obrazek z kolorowych bloków w Minecrafcie. Z bliska widać kwadraty, z daleka widać smoka.",
+          "programming": "Kolor piksela to trzy liczby od 0 do 255: czerwony, zielony, niebieski. (255, 0, 0) to czerwony, (0, 0, 0) to czarny.",
+          "question": "Dlaczego mocno powiększone zdjęcie robi się kwadratowe? Czy da się dołożyć szczegóły, których nie było?",
+          "task": "Na kartce w kratkę narysuj obrazek 8x8, tylko czarne i białe pola. Zapisz go zerami i jedynkami. Kolega rysuje go z samych liczb."
+        },
+        {
+          "slug": "typ-danych",
+          "name": "Typ danych",
+          "explain": "Rodzaj wartości: liczba, tekst, prawda/fałsz. Od typu zależy, co można z nią zrobić.",
+          "analogy": "Zupę wlewasz do miski, a nie do koperty. Liczby się dodaje, a litery skleja.",
+          "programming": "W Pythonie 2 + 3 daje 5, ale '2' + '3' daje '23'. Cudzysłów zmienia liczbę w tekst!",
+          "question": "Numer telefonu składa się z cyfr. Czy to liczba? Czy ma sens dodać do siebie dwa numery telefonu?",
+          "task": "Napisz program, który pyta o dwie liczby i je dodaje. Najpierw bez int(), potem z int(input()). Porównaj wyniki."
+        },
+        {
+          "slug": "lista",
+          "name": "Lista",
+          "explain": "Wiele wartości pod jedną nazwą, ułożonych po kolei. Każda ma swój numer miejsca.",
+          "analogy": "Kolejka do zjeżdżalni: wiadomo, kto jest pierwszy, a kto ostatni. Ktoś może dojść na koniec albo zrezygnować.",
+          "programming": "gracze = ['Ola', 'Kuba', 'Iga']. W Pythonie liczymy od zera, więc gracze[0] to Ola. W Scratch pierwsze miejsce ma numer 1.",
+          "question": "Masz 100 wyników z gry. Dlaczego jedna lista jest lepsza niż 100 osobnych zmiennych?",
+          "task": "Zrób w Scratch listę 'najlepsze wyniki'. Po każdej grze dodaj wynik. Wyświetl, ile jest wyników i który jest największy."
+        },
+        {
+          "slug": "tabela",
+          "name": "Tabela",
+          "explain": "Dane w wierszach i kolumnach. Wiersz to jedna rzecz, kolumna to jedna cecha. Tak łatwo coś znaleźć i porównać.",
+          "analogy": "Plan lekcji: kolumny to dni, wiersze to godziny. Patrzysz na przecięcie i wiesz, gdzie masz być.",
+          "programming": "Tabela 'gracze' ma kolumny: imię, poziom, punkty. Tak zapisują dane arkusze i wiele baz danych.",
+          "question": "Gdzie widzisz tabele poza szkołą? Co byłoby w wierszach, a co w kolumnach tabeli o twoich ulubionych grach?",
+          "task": "Zbierzcie w grupie dane: imię, ulubiona gra, godziny grania w tygodniu. Zróbcie tabelę. Wymyślcie 3 pytania, na które odpowiada."
         }
       ]
     },
@@ -682,8 +839,8 @@
           "name": "Struktura",
           "explain": "Sposób, w jaki części są ułożone. Ten sam materiał w różnej strukturze = zupełnie inna rzecz.",
           "analogy": "Te same klocki LEGO ułożone inaczej = dom lub samochód. Struktura to instrukcja budowy.",
-          "programming": "Tablica [1,2,3] vs obiekt {imię: 'Jan', wiek: 12} — te same dane, inna struktura.",
-          "question": "Węgiel i diament to ten sam atom! Dlaczego tak różne? (Struktura!)",
+          "programming": "Lista ['Jan', 12] i słownik {'imię': 'Jan', 'wiek': 12} — te same dane, inna struktura.",
+          "question": "Grafit z ołówka i diament są z tych samych atomów węgla! Dlaczego są tak różne? (Struktura!)",
           "task": "2 budowle z tych samych 10 kwadratów: wieżę i most. Ta sama ilość — inna funkcja."
         },
         {
@@ -805,7 +962,7 @@
           "analogy": "Mikrofon zbliżony do głośnika: dźwięk → głośnik → mikrofon → głośnik → jeszcze głośniej → PISZCZENIE! To sprzężenie zwrotne dodatnie. Termostat to sprzężenie ujemne — hamuje zmianę.",
           "programming": "Pętla z warunkiem: while (score < 100) { score += bonus; if (score > 80) bonus = bonus * 0.5; } — im bliżej celu, tym wolniej rośnie.",
           "question": "Kula śnieżna tocząc się po śniegu rośnie — im większa, tym więcej śniegu zbiera, tym szybciej rośnie. Jakie to sprzężenie? Gdzie się kończy?",
-          "task": "Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę część ginie z głodu proporcjonalnie do liczebności (ujemne — stabilizacja). Porównaj wykresy!"
+          "task": "Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę ginie z głodu populacja × populacja / 1000, więc im większy tłok, tym większa część (ujemne — stabilizacja). Zacznij od 10 królików. Porównaj wykresy!"
         },
         {
           "slug": "feedback-ujemny",
@@ -867,7 +1024,7 @@
       "slug": "myslenie-i-modele",
       "group": "jak-poznajemy-swiat",
       "icon": "🧠",
-      "title": "Myślenie i modele",
+      "title": "Modele i opisy",
       "color": "#ff9800",
       "colorDim": "#fff3e0",
       "desc": "Jak opisujemy i rozumiemy świat.",
