@@ -96,6 +96,16 @@
           "task": "Narysuj w Scratch kwadrat bez pętli, a potem z pętlą 'powtórz 4 razy'. Policz bloki. Co zmienisz, żeby powstał sześciokąt?"
         },
         {
+          "slug": "algorytm",
+          "name": "Algorytm",
+          "explain": "Przepis krok po kroku. Jasna instrukcja — każdy ją wykona i uzyska ten sam wynik.",
+          "analogy": "Przepis na naleśniki: krok 1, 2, 3... Każdy dostaje naleśniki.",
+          "programming": "Każdy program to algorytm. Sortowanie, wyszukiwanie Google, GPS — algorytmy!",
+          "question": "Algorytm 'mycie zębów' — ile kroków? Czy ktoś inny wykona go tak samo?",
+          "task": "W parach: algorytm 'kanapka' (10 kroków). Wymiana i DOSŁOWNE wykonanie. Co poszło nie tak?",
+          "movedFrom": "myslenie-matematyczne"
+        },
+        {
           "slug": "schemat-blokowy",
           "name": "Schemat blokowy",
           "explain": "Rysunek, który pokazuje jak działa program lub proces — krok po kroku, z decyzjami (TAK/NIE).",
@@ -128,8 +138,8 @@
           "slug": "prawda-falsz",
           "name": "Prawda / Fałsz (Boolean)",
           "explain": "Każde stwierdzenie jest albo prawdziwe, albo fałszywe. Nie ma 'trochę prawdziwe'. To fundament logiki i programowania.",
-          "analogy": "Przełącznik światła: ON albo OFF. Drzwi: otwarte albo zamknięte. W grze: quest ukończony = true, nieukończony = false.",
-          "programming": "Boolean: true/false. Każdy warunek if zwraca true albo false. if (wiek >= 18) → true = wpuść, false = nie wpuść.",
+          "analogy": "Przełącznik światła: ON albo OFF. Drzwi: otwarte albo zamknięte. W grze: quest ukończony = True, nieukończony = False.",
+          "programming": "W Pythonie to True albo False. Warunek wiek >= 18 zawsze daje jedno z dwóch. if wiek >= 18: print('Wchodzisz').",
           "question": "'Pada deszcz' — prawda czy fałsz? A 'ten film jest fajny' — czy to DA SIĘ określić jako prawdę/fałsz? Dlaczego nie?",
           "task": "Napisz 10 stwierdzeń. Oznacz każde jako TRUE lub FALSE. Uwaga: 3 z nich muszą być takie, o które można się spierać — przedyskutujcie!"
         },
@@ -138,7 +148,7 @@
           "name": "I / ORAZ (AND)",
           "explain": "Dwie rzeczy muszą być prawdziwe JEDNOCZEŚNIE. Jedziesz na wycieczkę JEŚLI masz zgodę rodziców I zapłaciłeś.",
           "analogy": "Boss w grze jest nietykalny DOPÓKI tarcza jest aktywna I jest w trybie ataku. Wystarczy, że wyłączysz JEDNO z nich, i już możesz go zranić!",
-          "programming": "if (hasKey == true AND door == closed) → otwórz drzwi. Obie rzeczy muszą być true.",
+          "programming": "if ma_klucz and drzwi == 'zamknięte': print('Otwieram'). Słowo 'and' znaczy ORAZ: obie rzeczy muszą być prawdą.",
           "question": "Żeby kupić bilet na film 16+: musisz mieć 16 lat I mieć pieniądze. Co jeśli masz jedno, ale nie drugie?",
           "task": "Stwórz 'zamek logiczny': drzwi otwierają się TYLKO gdy przycisk A jest wciśnięty I przycisk B jest wciśnięty jednocześnie."
         },
@@ -147,7 +157,7 @@
           "name": "LUB (OR)",
           "explain": "Wystarczy, że JEDNA z rzeczy jest prawdziwa. Idziesz do kina JEŚLI masz bilet LUB znasz kogoś, kto cię wpuści.",
           "analogy": "W grze dostajesz XP JEŚLI pokonasz wroga LUB ukończysz quest. Wystarczy jedno (ale oba też OK!).",
-          "programming": "if (keyPressed == 'W' OR keyPressed == 'ArrowUp') → idź do góry. Dwa sposoby na ten sam efekt.",
+          "programming": "if klawisz == 'w' or klawisz == 'góra': y = y + 10. Słowo 'or' znaczy LUB: dwa sposoby na ten sam efekt.",
           "question": "'Mogę pójść do parku JEŚLI jest ładnie LUB mam parasol.' Kiedy NIE pójdziesz?",
           "task": "Alarm w Scratch: duszek krzyczy JEŚLI dotyka czerwonego LUB dotyka granicy ekranu. Przetestuj oba warunki osobno i razem."
         },
@@ -156,16 +166,16 @@
           "name": "NIE / NEGACJA (NOT)",
           "explain": "Odwrócenie prawdy. Jeśli coś jest prawdą, negacja czyni to fałszem. I odwrotnie.",
           "analogy": "Tryb niewidzialności w grze: NOT widoczny = niewidzialny. Odwracasz stan.",
-          "programming": "if (NOT gameOver) → kontynuuj grę. Dopóki gra NIE jest skończona — graj dalej.",
+          "programming": "while not koniec_gry: graj(). Słowo 'not' znaczy NIE. Dopóki gra NIE jest skończona, graj dalej.",
           "question": "Zaprzecz: 'Wszystkie koty są czarne'. Czy wystarczy znaleźć jednego nieczarnego kota?",
-          "task": "Przycisk pauzy w grze: kliknięcie zmienia pauza = NOT pauza. True staje się false, false staje się true. Zaimplementuj!"
+          "task": "Przycisk pauzy w grze: kliknięcie zmienia pauza = not pauza. True staje się False, a False staje się True. Zaimplementuj!"
         },
         {
           "slug": "warunek",
           "name": "Warunek (IF / THEN)",
           "explain": "JEŚLI coś jest prawdą, TO zrób coś. Najbardziej fundamentalna konstrukcja w programowaniu i myśleniu.",
           "analogy": "JEŚLI pada deszcz → weź parasol. JEŚLI wróg blisko → atakuj. JEŚLI głodny → jedz. Codziennie podejmujesz setki takich decyzji!",
-          "programming": "if (score >= 100) { level_up(); } — JEŚLI wynik ≥ 100, TO awansuj na wyższy level.",
+          "programming": "if wynik >= 100: poziom = poziom + 1. JEŚLI masz co najmniej 100 punktów, TO przechodzisz na wyższy poziom.",
           "question": "Ile decyzji 'JEŚLI/TO' podjąłeś dzisiaj rano? Spróbuj policzyć — będzie ich więcej niż myślisz!",
           "task": "Stwórz chatbota w Scratch: JEŚLI użytkownik pisze 'cześć' → odpowiedz 'hej!', JEŚLI 'jak się masz' → 'dobrze!', W PRZECIWNYM RAZIE → 'nie rozumiem'."
         },
@@ -342,7 +352,7 @@
           "name": "Aksjomat",
           "explain": "Zasada przyjęta na start, bez dowodu. Fundament, na którym budujesz resztę.",
           "analogy": "Reguły gry: 'wieża jeździ prosto' — nie udowadniasz, akceptujesz i grasz.",
-          "programming": "Założenia języka: 1+1=2, true != false. Przyjmujesz i budujesz na tym.",
+          "programming": "Reguły samego Pythona: True to nie False, a miejsca na liście liczymy od zera. Nikt tego nie dowodzi. Przyjmujesz i budujesz na tym programy.",
           "question": "Jakie aksjomaty obowiązują w twojej klasie? Kto je ustalił?",
           "task": "Wymyśl grę z 3 aksjomatami. Zagrajcie. Co gdyby zmienić jeden aksjomat?"
         },
@@ -351,7 +361,7 @@
           "name": "Definicja",
           "explain": "Dokładne wyjaśnienie, co słowo znaczy. Bez definicji ludzie mówią o różnych rzeczach tym samym słowem.",
           "analogy": "'Mob' w Minecrafcie = ruchoma istota. Na ulicy = co innego. Definicja mówi: w NASZEJ rozmowie to znaczy...",
-          "programming": "function = definicja zachowania. class = definicja obiektu. Definiujesz co coś JEST i ROBI.",
+          "programming": "def skocz(): mówi, co znaczy 'skocz' w twoim programie. class Gracz: mówi, co ma i umie każdy gracz.",
           "question": "Zdefiniuj 'gra' tak, żeby każdy się zgodził. Trudne? Dlaczego?",
           "task": "Napisz definicje 5 słów programistycznych własnymi słowami. Porównaj z kolegą."
         },
@@ -360,7 +370,7 @@
           "name": "Zbiór",
           "explain": "Kolekcja rzeczy, które łączy jakaś cecha. 'Liczby parzyste', 'uczniowie tej klasy'.",
           "analogy": "Inventory = zbiór przedmiotów. Friendlist = zbiór znajomych. Playlist = zbiór piosenek.",
-          "programming": "Tablica/lista: ['jabłko', 'banan']. Set w Pythonie: unikalny zbiór bez powtórzeń.",
+          "programming": "owoce = {'jabłko', 'banan'} to zbiór (set). Dodasz jabłko drugi raz i nic się nie zmieni: w zbiorze nic się nie powtarza.",
           "question": "Do ilu zbiorów jednocześnie należysz? (uczniowie, Polacy, ludzie, ssaki...)",
           "task": "3 listy: owoce, warzywa, napoje. Losuj 10 produktów — przypisz do zbioru. Sprawdź!"
         },
@@ -369,7 +379,7 @@
           "name": "Element",
           "explain": "Jedna rzecz w zbiorze. 'Jabłko' to element zbioru 'owoce'. Należy albo nie — nie ma 'trochę'.",
           "analogy": "Jeden item w inventory. Jeden piksel. Jeden gracz w drużynie.",
-          "programming": "lista[0] — pierwszy element. lista.includes('jabłko') — czy jest w zbiorze?",
+          "programming": "'jabłko' in owoce pyta: czy jabłko jest w zbiorze? Odpowiedź to True albo False.",
           "question": "Czy 7 jest w zbiorze 'nieparzyste'? A 8?",
           "task": "Bramkarz: wpisz słowo → program sprawdza listę. Jest → wpuszcza, nie ma → blokuje."
         },
@@ -378,7 +388,7 @@
           "name": "Funkcja",
           "explain": "Maszyna: wejście → proces → wyjście. Wrzucasz jabłko → dostajesz sok.",
           "analogy": "Sokowirówka: WEJŚCIE (owoc) → PROCES (mielenie) → WYJŚCIE (sok). Zawsze tak samo.",
-          "programming": "function podwoj(x) { return x*2 } — 5 → 10, 100 → 200. Przewidywalne!",
+          "programming": "def podwoj(x): return x * 2. Dla 5 zawsze wyjdzie 10, a dla 100 zawsze 200. Przewidywalne!",
           "question": "Jakie funkcje wykonujesz codziennie? Co jest wejściem i wyjściem?",
           "task": "3 maszyny-funkcje: podwaja, dodaje 10, neguje. Połącz w łańcuch! Co wejdzie jako 5?"
         },
@@ -405,7 +415,7 @@
           "name": "Wniosek",
           "explain": "Co wynika z tego, co wiemy. 'Pada' + 'wychodzę' → wniosek: 'zmokę'.",
           "analogy": "Wróg ma 10 HP, twój atak = 15. Wniosek: pokonasz jednym ciosem.",
-          "programming": "if (HP <= 0) → wniosek: postać nie żyje. Program wyciąga wnioski z danych.",
+          "programming": "if hp <= 0: print('Koniec gry'). Program wyciąga wniosek z danych: nie ma życia, więc gra się kończy.",
           "question": "Temperatura = 35°C, brak chmur — jakie wnioski?",
           "task": "Detektyw: 3 fakty (mokra trawa, zamknięty parasol, suche buty). Program wyciąga wniosek!"
         },
@@ -417,15 +427,6 @@
           "programming": "Liczba dzieli się przez 4? To wystarczy, żeby była parzysta. Ale nie jest konieczne: 6 jest parzyste, a przez 4 się nie dzieli.",
           "question": "Kwadrat ma 4 równe boki. Czy 4 równe boki wystarczą, żeby figura była kwadratem? Poszukaj innej takiej figury.",
           "task": "Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację."
-        },
-        {
-          "slug": "algorytm",
-          "name": "Algorytm",
-          "explain": "Przepis krok po kroku. Jasna instrukcja — każdy ją wykona i uzyska ten sam wynik.",
-          "analogy": "Przepis na naleśniki: krok 1, 2, 3... Każdy dostaje naleśniki.",
-          "programming": "Każdy program to algorytm. Sortowanie, wyszukiwanie Google, GPS — algorytmy!",
-          "question": "Algorytm 'mycie zębów' — ile kroków? Czy ktoś inny wykona go tak samo?",
-          "task": "W parach: algorytm 'kanapka' (10 kroków). Wymiana i DOSŁOWNE wykonanie. Co poszło nie tak?"
         }
       ]
     },
@@ -526,7 +527,7 @@
           "name": "Proton",
           "explain": "Ciężka cząstka w jądrze atomu. Ładunek dodatni. Liczba protonów = typ atomu (1=wodór, 79=złoto).",
           "analogy": "Dowód osobisty atomu. Numer protonów = tożsamość. 6 protonów = węgiel, 8 = tlen.",
-          "programming": "Jak ID w bazie danych. user_id = 1 to Jan. proton_count = element_id.",
+          "programming": "uczniowie = {1: 'Jan', 2: 'Ola'}. Numer mówi, kto to jest, tak jak liczba protonów mówi, jaki to atom.",
           "question": "Co trzeba zrobić, żeby zmienić ołów w złoto? (Zmienić liczbę protonów!)",
           "task": "Kreator atomów: suwak 1-10 protonów → wyświetla nazwę pierwiastka."
         },
@@ -535,7 +536,7 @@
           "name": "Kwark",
           "explain": "Jeszcze mniejszy niż proton! Proton = 3 kwarki. Klocek wewnątrz klocka — najgłębszy poziom.",
           "analogy": "Piksele w pikselu. Klocek LEGO wygląda na jeden kawałek, ale ma mniejsze części wewnątrz.",
-          "programming": "Zagnieżdżone struktury: obiekt w obiekcie. class Proton { kwarki: [k1, k2, k3] }. Warstwy abstrakcji!",
+          "programming": "proton = ['górny', 'górny', 'dolny'], neutron = ['górny', 'dolny', 'dolny'], a jadro = [proton, neutron]. Lista w liście, jak klocek w klocku!",
           "question": "Czy kwarki składają się z czegoś jeszcze mniejszego? Czy jest ostatni poziom?",
           "task": "Piramida zoom-in: CIAŁO → KOMÓRKA → CZĄSTECZKA → ATOM → PROTON → KWARK."
         }
@@ -555,7 +556,7 @@
           "name": "Liczba",
           "explain": "Sposób na opisanie 'ile' czegoś jest. Bez liczb nie opiszesz świata precyzyjnie.",
           "analogy": "HP: 85. Złoto: 1200. Level: 14. Każda liczba opisuje coś konkretnego w grze.",
-          "programming": "Programy to operacje na liczbach. x = 10, score = score + 1, if health <= 0...",
+          "programming": "Programy ciągle liczą: x = 10, wynik = wynik + 1, if hp <= 0...",
           "question": "Czy istnieje coś, czego NIE da się opisać liczbą?",
           "task": "Karta postaci: duszek z 5 właściwościami liczbowymi (HP, atak, obrona, szybkość, szczęście)."
         },
@@ -564,7 +565,7 @@
           "name": "Wartość",
           "explain": "To, co kryje się za nazwą. Zmienna 'imię' ma wartość 'Ania'. Zmienna 'wiek' ma wartość 12.",
           "analogy": "Miecz ma atak = 25. '25' to wartość. Może się zmienić (ulepszenie → 30).",
-          "programming": "let score = 0. 'score' to nazwa, '0' to wartość. Wartość się zmienia: score += 10.",
+          "programming": "wynik = 0. 'wynik' to nazwa, a 0 to wartość. Wartość może się zmienić: wynik = wynik + 10.",
           "question": "Jakie 'wartości' opisują ciebie? (wzrost, wiek, kolor oczu...)",
           "task": "Sklep: 3 przedmioty z ceną. Gracz kupuje → złoto maleje, ekwipunek rośnie."
         },
@@ -573,7 +574,7 @@
           "name": "Zmienna",
           "explain": "Pudełko z etykietą, do którego wkładasz wartość. Możesz zmienić zawartość, etykieta zostaje.",
           "analogy": "Szafka z twoim nazwiskiem. Dziś kurtka, jutro plecak. Szafka ta sama, zawartość inna.",
-          "programming": "let temperatura = 22. Jutro: temperatura = 18. Nazwa ta sama, wartość inna. Dlatego 'zmienna'!",
+          "programming": "Dziś temperatura = 22, a jutro temperatura = 18. Nazwa ta sama, wartość inna. Dlatego 'zmienna'!",
           "question": "Jakie zmienne zmieniają się w ciągu dnia? (głód, temperatura, bateria telefonu...)",
           "task": "3 zmienne: głód, energia, radość. Co sekundę głód rośnie, energia maleje. 'Jedz' → głód -20, energia +10."
         },
@@ -582,7 +583,7 @@
           "name": "Kwantyzacja (porcje)",
           "explain": "Niektóre rzeczy istnieją tylko w paczkach — nie da się mieć pół paczki. Jest 1 grosz, ale nie pół grosza.",
           "analogy": "Ekwipunek w Minecrafcie ma 36 miejsc. Możesz zająć 1, 2 albo 3, ale nie 2.5 miejsca. Miejsca są 'skwantyzowane'.",
-          "programming": "Integer vs Float. int = porcje (1,2,3). Math.floor() zamienia ciągłą liczbę na porcję.",
+          "programming": "W Pythonie int to liczby całkowite (1, 2, 3), a float to liczby z ułamkiem (2.5). int(2.9) ucina resztę i zostaje 2.",
           "question": "Czy możesz kupić pół jajka? A pół litra mleka? Dlaczego jedno tak, a drugie nie?",
           "task": "Suwak 0-100 (ciągły). Obok wersja zaokrąglona do 10. Pokaż różnicę wizualnie."
         },
@@ -685,7 +686,7 @@
           "name": "Ładunek",
           "explain": "Własność, która sprawia, że coś przyciąga lub odpycha inne rzeczy. Jak etykieta: 'jestem + lub −'.",
           "analogy": "Jak w relacjach: niektórzy ludzie się przyciągają, inni odpychają. W grach: frakcja decyduje kto jest sojusznikiem.",
-          "programming": "W kodzie to jak flaga true/false. Ładunek = właściwość zmieniająca zachowanie obiektu wobec innych.",
+          "programming": "Jak zmienna, która mówi True albo False, np. jest_magnesem = True. Jedna właściwość zmienia to, jak obiekt działa na inne.",
           "question": "Potarłeś balon o włosy i przykleja się do ściany. Co się stało?",
           "task": "Dwa duszki: '+' i '−'. Blisko — przyciągają się. Dwa takie same — odpychają się."
         },
@@ -721,7 +722,7 @@
           "name": "Źródło",
           "explain": "Miejsce, z którego coś pochodzi lub się zaczyna. Każda energia, każdy sygnał ma swoje źródło.",
           "analogy": "Żarówka to źródło światła. Serwer to źródło danych gry. Bez źródła — nie ma efektu.",
-          "programming": "Źródło danych: input użytkownika, baza danych, API — to źródła informacji w programie.",
+          "programming": "Skąd program bierze dane? Z klawiatury (input()), z pliku albo z internetu. To źródła informacji.",
           "question": "Jakie jest źródło dźwięku, który teraz słyszysz? A źródło prądu w gniazdku?",
           "task": "'Emiter cząstek' — duszek co 0.5s tworzy klona lecącego w losowym kierunku."
         }
@@ -741,7 +742,7 @@
           "name": "Reguła",
           "explain": "Coś, co działa zawsze tak samo. 'Upuścisz piłkę — spadnie.' Nie trzeba sprawdzać za każdym razem.",
           "analogy": "W szachach wieża jeździ prosto. Zawsze. W Minecrafcie woda płynie w dół. To reguła tego świata.",
-          "programming": "if/then to reguła w kodzie. 'JEŚLI gracz dotknie lawy, TO traci HP.' Program to zbiór reguł!",
+          "programming": "if dotyka_lawy: hp = hp - 10. JEŚLI gracz dotknie lawy, TO traci życie. Program to zbiór reguł!",
           "question": "Wymień 3 reguły, których nikt cię nie uczył, ale znasz z doświadczenia.",
           "task": "5 reguł wymyślonej gry w formie: JEŚLI [warunek] TO [skutek]. Zaprogramuj jedną."
         },
@@ -768,7 +769,7 @@
           "name": "Przyczyna i skutek",
           "explain": "Coś się stało (przyczyna) → coś innego się stało z tego powodu (skutek). Jak kostki domina.",
           "analogy": "Kliknąłeś 'Kup' (przyczyna) → straciłeś złoto, dostałeś przedmiot (skutek).",
-          "programming": "Event → Handler. Kliknięcie (przyczyna) → funkcja się wykonuje (skutek). Program = łańcuch przyczyn i skutków.",
+          "programming": "W Scratch: 'kiedy klawisz spacja naciśnięty' (przyczyna), 'zmień y o 50' (skutek). Program to łańcuch przyczyn i skutków.",
           "question": "Padasz na rowerze. Jakie przyczyny? Jakie skutki? Czy skutek może być przyczyną kolejnej rzeczy?",
           "task": "Łańcuch domina: 5 duszków w rzędzie. Popchnij pierwszego → uderza drugiego → itd."
         }
@@ -788,7 +789,7 @@
           "name": "Przepływ",
           "explain": "Coś przemieszcza się z miejsca do miejsca. Woda płynie, prąd płynie, informacja płynie.",
           "analogy": "Linia produkcyjna: surowiec → obróbka → produkt → sklep. Quest flow: NPC → zadanie → walka → nagroda.",
-          "programming": "Data flow: input → przetwarzanie → output.",
+          "programming": "Dane płyną przez program: input() → obliczenia → print(). Wpływają, zmieniają się i wypływają.",
           "question": "Jak 'przepływa' paczka z internetu do twoich drzwi?",
           "task": "Fabryka: kółko wchodzi z lewej → zmienia kolor → zmienia kształt → wychodzi z prawej."
         },
@@ -797,7 +798,7 @@
           "name": "Sygnał",
           "explain": "Informacja wysłana z jednego miejsca do drugiego. 'Hej, coś się stało!'",
           "analogy": "Powiadomienie na telefonie = sygnał. Dzwonek w szkole = sygnał. Mówi: REAGUJ!",
-          "programming": "Event: kliknięcie myszy to sygnał. Event listener nasłuchuje i reaguje.",
+          "programming": "W Scratch blok 'nadaj wiadomość' wysyła sygnał, a 'kiedy otrzymam wiadomość' na niego czeka. Kliknięcie myszy to też sygnał.",
           "question": "Ile sygnałów odebrałeś w ciągu ostatniej godziny?",
           "task": "Spacja → duszek 1 wysyła komunikat → duszek 2 skacze → duszek 3 zmienia kolor. Łańcuch sygnałów!"
         },
@@ -806,7 +807,7 @@
           "name": "Reakcja",
           "explain": "Odpowiedź na sygnał lub zdarzenie. Coś się stało → coś innego się dzieje w odpowiedzi.",
           "analogy": "Piłka leci w twoją stronę → łapiesz ją. Wróg atakuje → blokujesz.",
-          "programming": "onClick → wykonaj funkcję. Cały interaktywny program to pary: sygnał → reakcja.",
+          "programming": "W Scratch pod blok 'kiedy ten duszek kliknięty' wkładasz to, co ma się stać. Gra to mnóstwo par: sygnał → reakcja.",
           "question": "Jaka jest twoja najszybsza reakcja? A najwolniejsza?",
           "task": "Gra na refleks: losowe kółko pojawia się — kliknij najszybciej! Mierz czas w ms."
         },
@@ -815,7 +816,7 @@
           "name": "Zmiana w czasie",
           "explain": "Prawie nic nie jest stałe. Rzeczy rosną, maleją, przyspieszają, zwalniają.",
           "analogy": "Timelapse: kwiat kwitnie w 10 sekund. Normalnie trwa to dni. Zmiana jest zawsze.",
-          "programming": "Animacja = zmiana w czasie. setInterval(fn, 100) — co 100ms zmień coś.",
+          "programming": "Animacja w Scratch: 'zawsze', a w środku 'następny kostium' i 'czekaj 0.1 sekundy'. Co chwilę zmienia się jedna mała rzecz.",
           "question": "Co zmienia się szybko (mrugnięcie: 0.3s)? Co wolno (góry: mm/rok)?",
           "task": "Wykres życia rośliny: ziarno → kiełek → roślina → kwiat → owoc. Animuj wzrost."
         },
@@ -927,7 +928,7 @@
           "name": "System",
           "explain": "Grupa rzeczy współpracujących razem. Jeden element sam niewiele może.",
           "analogy": "Drużyna: tank, healer, DPS — każdy robi co innego, razem pokonują bossa.",
-          "programming": "Aplikacja: frontend + backend + baza danych. Usuń jedno — przestaje działać.",
+          "programming": "Gra online: program na telefonie, serwer i zapisane wyniki. Usuń jedną część i całość przestaje działać.",
           "question": "Twoje ciało to system. Jakie podsystemy masz? Co jeśli jeden przestanie działać?",
           "task": "Ekosystem: trawa rośnie, króliki jedzą trawę, lisy jedzą króliki. Obserwuj równowagę!"
         },
@@ -936,7 +937,7 @@
           "name": "Stan",
           "explain": "Opis tego, jak coś wygląda TERAZ. Jak zdjęcie — zamrożony moment.",
           "analogy": "Save game = zapisany stan. Pozycja, HP, ekwipunek, pora dnia — wszystko w jednym 'zdjęciu'.",
-          "programming": "Stan programu = wartości wszystkich zmiennych teraz. useState() w React. Stan zmienia się → ekran się zmienia.",
+          "programming": "Stan programu to wartości wszystkich zmiennych w tej chwili: zycia = 2, poziom = 5, pauza = False. Zmień jedną i gra jest w innym stanie.",
           "question": "Jaki jest twój 'stan' teraz? Ile zmiennych potrzebujesz, żeby go opisać?",
           "task": "Sygnalizator: CZERWONY → CZERWONY + ŻÓŁTY → ZIELONY → ŻÓŁTY → CZERWONY. Zmiana co 3s. Maszyna stanów!"
         },
@@ -945,7 +946,7 @@
           "name": "Konfiguracja",
           "explain": "Konkretny układ elementów systemu. Zmiana konfiguracji = system działa inaczej, te same części.",
           "analogy": "Ustawienia gry: grafika niska/wysoka. Ta sama gra, inna konfiguracja — wygląda inaczej.",
-          "programming": "{ tryb: 'łatwy', dźwięk: true, język: 'PL' }. Zmiana jednej wartości zmienia zachowanie.",
+          "programming": "ustawienia = {'tryb': 'łatwy', 'dźwięk': True, 'język': 'PL'}. Zmieniasz jedną wartość i gra zachowuje się inaczej.",
           "question": "Jak zmieniłbyś konfigurację pokoju, żeby lepiej się uczyć? Nie dodając nic nowego!",
           "task": "Gra z 3 suwakami: prędkość, grawitacja, rozmiar postaci. Zmiana suwaków → gra się zmienia na żywo."
         },
@@ -974,7 +975,7 @@
           "name": "Relacja",
           "explain": "Powiązanie między dwiema rzeczami. 'Jan jest bratem Ani' — to relacja.",
           "analogy": "Lista znajomych w grze online. Jesteś 'przyjacielem' kogoś — to relacja.",
-          "programming": "if a > b — relacja. Tabela: uczeń NALEŻY_DO klasy. To relacja między danymi.",
+          "programming": "a > b to relacja: porównuje dwie liczby. 'Uczeń należy do klasy' to też relacja, tylko między danymi.",
           "question": "Ile typów relacji istnieje? (rodzina, przyjaźń, znajomość, rywalizacja...)",
           "task": "Mapa relacji 5 postaci z gry/filmu. Kto kogo zna? Kto z kim walczył? Kto komu pomógł?"
         },
@@ -983,7 +984,7 @@
           "name": "Sieć",
           "explain": "Wiele rzeczy połączonych wieloma relacjami. Jak pajęczyna — wszystko powiązane.",
           "analogy": "Internet = sieć komputerów. Instagram = sieć ludzi. Mózg = sieć neuronów.",
-          "programming": "Graf: punkty (nodes) + połączenia (edges). Google Maps to graf ulic.",
+          "programming": "znajomi = {'Ola': ['Kuba', 'Iga'], 'Kuba': ['Ola']}. Ludzie to punkty, a znajomości to połączenia. Taka sieć to graf. Mapa ulic też nim jest.",
           "question": "Gdyby 1 serwer się zepsuł — czy cały internet przestałby działać? Dlaczego nie?",
           "task": "6 'komputerów' połączonych liniami. Wyślij 'wiadomość' od jednego do drugiego — musi znaleźć drogę!"
         },
@@ -992,7 +993,7 @@
           "name": "Połączenie",
           "explain": "Most między elementami pozwalający wymieniać coś (informacje, energię, materiał).",
           "analogy": "USB łączy telefon z ładowarką (energia). WiFi łączy telefon z internetem (dane).",
-          "programming": "API to połączenie między programami. Twoja apka łączy się z serwerem pogody.",
+          "programming": "Aplikacja pogodowa pyta serwer o temperaturę. Robi to przez API, czyli ustalony sposób rozmowy między programami.",
           "question": "Jakie połączenia ma twój telefon teraz? (WiFi, Bluetooth, sieć...)",
           "task": "Nadawca wysyła liczbę, Odbiorca wyświetla. Stwórz połączenie. Co jeśli dodasz zakłócenia?"
         },
@@ -1001,7 +1002,7 @@
           "name": "Zależność (w sieci)",
           "explain": "Gdy jedna rzecz nie może działać bez drugiej. Aplikacja zależy od internetu.",
           "analogy": "Pochodnia w Minecrafcie ZALEŻY od bloku pod nią. Usuń blok → pochodnia spada.",
-          "programming": "Import: twój kod używa biblioteki. Biblioteka zniknie → kod nie ruszy. To zależność!",
+          "programming": "import random znaczy: mój kod używa gotowego modułu. Gdyby go zabrakło, program by nie ruszył. To zależność!",
           "question": "Od czego zależy to, że siedzisz w tym pokoju? Łańcuch zależności.",
           "task": "4 duszki: A zależy od B, B od C, C od D. Klik D → D znika → C → B → A. Efekt domina!"
         }
@@ -1030,7 +1031,7 @@
           "name": "Homeostaza",
           "explain": "Zdolność systemu do utrzymywania stabilnych warunków wewnątrz, mimo zmian na zewnątrz. Ciało to robi non-stop!",
           "analogy": "Termostat w domu: gdy jest zimno — włącza grzanie, gdy gorąco — wyłącza. Sam utrzymuje temperaturę. Twoje ciało działa tak samo — pot gdy gorąco, dreszcze gdy zimno.",
-          "programming": "Algorytm termostatu: if (temp < 20) wlaczOgrzewanie(); if (temp > 22) wylaczOgrzewanie(); Nieskończona pętla kontroli!",
+          "programming": "Termostat sprawdza w kółko: if temp < 20: grzanie = True, a if temp > 22: grzanie = False. Nieskończona pętla kontroli!",
           "question": "Dlaczego się pocisz gdy biegasz? Co by było, gdyby ciało nie umiało się chłodzić?",
           "task": "Zaprogramuj 'inteligentny termostat': cel = 21°C. Temperatura losowo się zmienia. Program włącza/wyłącza grzanie. Wyświetlaj wykres temperatury w czasie."
         },
@@ -1039,7 +1040,7 @@
           "name": "Sprzężenie zwrotne (feedback)",
           "explain": "Gdy wynik działania wraca i wpływa na to samo działanie. Jak echo — efekt wraca do przyczyny.",
           "analogy": "Mikrofon zbliżony do głośnika: dźwięk → głośnik → mikrofon → głośnik → jeszcze głośniej → PISZCZENIE! To sprzężenie zwrotne dodatnie. Termostat to sprzężenie ujemne — hamuje zmianę.",
-          "programming": "Pętla z warunkiem: while (score < 100) { score += bonus; if (score > 80) bonus = bonus * 0.5; } — im bliżej celu, tym wolniej rośnie.",
+          "programming": "W pętli: wynik = wynik + (100 - wynik) * 0.1. Im bliżej 100, tym mniejszy krok, więc wynik rośnie coraz wolniej.",
           "question": "Kula śnieżna tocząc się po śniegu rośnie — im większa, tym więcej śniegu zbiera, tym szybciej rośnie. Jakie to sprzężenie? Gdzie się kończy?",
           "task": "Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę ginie z głodu populacja × populacja / 1000, więc im większy tłok, tym większa część (ujemne — stabilizacja). Zacznij od 10 królików. Porównaj wykresy!"
         },
@@ -1048,7 +1049,7 @@
           "name": "Feedback ujemny (stabilizujący)",
           "explain": "Gdy system SAM SIĘ HAMUJE — zbyt duża zmiana w jedną stronę wywołuje przeciwdziałanie. To jest klucz do stabilności!",
           "analogy": "Jadąc rowerem: przechylasz się w lewo → automatycznie skręcasz kierownicę w lewo → prostujesz się. Nie myślisz o tym — ciało samo koryguje!",
-          "programming": "Autopilot: if (samolot_za_wysoko) silnik_mniej(); if (samolot_za_nisko) silnik_wiecej(); Ciągła korekta w obie strony.",
+          "programming": "Autopilot w pętli: if wysokosc > cel: moc = moc - 1, a if wysokosc < cel: moc = moc + 1. Ciągła korekta w obie strony.",
           "question": "W klasie jest za głośno → nauczyciel ucisza → jest cicho → uczniowie znów gadają → znów głośno... Czy to się kiedyś zatrzyma?",
           "task": "Duszek porusza się w stronę kursora myszy, ale im bliżej, tym wolniej (prędkość = odległość / 10). Nigdy nie 'przeskakuje' — gładko zwalnia. To feedback ujemny w akcji!"
         },
@@ -1057,7 +1058,7 @@
           "name": "Feedback dodatni (wzmacniający)",
           "explain": "Gdy zmiana WZMACNIA SAMĄ SIEBIE — coraz szybciej, coraz więcej, aż do eksplozji lub załamania. Brak hamulca!",
           "analogy": "Wirusowy filmik na TikToku: 10 osób udostępnia → 100 widzi → 50 udostępnia → 5000 widzi → VIRAL! Każde udostępnienie przyspiesza kolejne.",
-          "programming": "followers = followers * 1.1 co dzień. Zaczyna się od 100. Po 30 dniach? Po 100 dniach? Wzrost wykładniczy — zaskakująco szybki!",
+          "programming": "obserwujacy = obserwujacy * 1.1 raz dziennie. Zaczyna się od 100. Ile po 30 dniach? A po 100? Wzrost wykładniczy jest zaskakująco szybki!",
           "question": "Panika w tłumie: ktoś krzyczy → inni się boją → więcej krzyczy → więcej paniki. Jak przerwać takie sprzężenie?",
           "task": "Symulacja 'plotka': 1 duszek 'wie'. Co turę każdy 'wiedzący' mówi 2 losowym sąsiadom. Policz: ile tur do momentu gdy wiedzą wszyscy (z 50)?"
         },
@@ -1066,7 +1067,7 @@
           "name": "Punkt krytyczny (tipping point)",
           "explain": "Moment, w którym mała zmiana powoduje ogromny efekt. Jak ostatnia kropla, która przelewa szklankę.",
           "analogy": "W Jenga: wyciągasz klocek po klocku — wieża stoi. Aż jeden klocek — BUM! Ten jeden klocek to punkt krytyczny. System nie wraca do normy.",
-          "programming": "if (stres > 99) { system_crash(); } — system działa pod obciążeniem, ale jest granica. Jeden request za dużo i serwer pada.",
+          "programming": "if gracze > 100: print('Serwer padł!'). Przy 100 graczach wszystko jeszcze działa. Jeden więcej i koniec.",
           "question": "Lód topi się przy 0°C. Przy -1°C jest zamrożony, przy +1°C jest wodą. Mała zmiana (2 stopnie!) — ogromna różnica. Jakie inne 'tipping points' znasz?",
           "task": "Symulacja: stos klocków (liczba 0-100). Co sekundę losowo dodaje się 0-3. Gdy osiągnie 100 → 'zawalenie' (reset do 0 + animacja). Dodaj alarm przy 80!"
         },
@@ -1075,7 +1076,7 @@
           "name": "Oscylacja",
           "explain": "Wahanie w tę i z powrotem wokół punktu równowagi. Jak wahadło — nie stoi w miejscu, ale ciągle wraca do środka.",
           "analogy": "Huśtawka: leci w przód, potem w tył, potem znów w przód — waha się wokół środka. Dzień i noc, pory roku, oddychanie — wszystko oscyluje!",
-          "programming": "x = 50 + Math.sin(czas) * 30 — pozycja waha się między 20 a 80, zawsze wracając do 50. Sinusoida to królowa oscylacji!",
+          "programming": "x = 50 + math.sin(czas) * 30. Pozycja waha się między 20 a 80 i ciągle wraca do 50. Sinusoida to królowa oscylacji!",
           "question": "Twój głód oscyluje: rośnie → jesz → spada → znów rośnie. Czy kiedykolwiek jest dokładnie 'zero głodu'? Czy raczej zawsze się waha?",
           "task": "Duszek porusza się sinusoidalnie (x = sin(czas), y = cos(czas)). Zmień częstotliwość suwakiem. Szybko / wolno. Dodaj ślad — rysuje okrąg!"
         },
@@ -1084,7 +1085,7 @@
           "name": "Entropia (bałagan)",
           "explain": "Wszystko dąży do bałaganu, jeśli nic nie robisz. Pokój sam się nie posprząta. Lód sam się stopi. Porządek wymaga energii!",
           "analogy": "Pokój: zostawiasz na tydzień → bałagan. Nigdy odwrotnie — bałagan nie zamienia się sam w porządek. W Minecrafcie: creeper wybucha = entropia rośnie!",
-          "programming": "Tablica posortowana [1,2,3,4,5]. Losowo zamieniaj elementy — szybko staje się [3,1,5,2,4]. Sortowanie (porządek) wymaga algorytmu (energii). Bałagan jest za darmo.",
+          "programming": "Posortowana lista [1,2,3,4,5]. Losowo zamieniaj elementy — szybko staje się [3,1,5,2,4]. Sortowanie (porządek) wymaga algorytmu (energii). Bałagan jest za darmo.",
           "question": "Dlaczego trzeba CIĄGLE sprzątać pokój? Dlaczego nie wystarczy posprzątać raz na zawsze?",
           "task": "Stwórz 20 duszków ładnie ustawionych w siatce. Przycisk 'entropia' — każdy przesuwa się losowo o 1-10px. Przycisk 'porządkuj' — wracają na miejsce (ale to zajmuje 3 sekundy pętli!)."
         },
@@ -1122,7 +1123,7 @@
           "name": "Opis",
           "explain": "Powiedzenie, jakie coś jest, za pomocą słów lub liczb. Dokładny opis pozwala odtworzyć coś bez widzenia.",
           "analogy": "Opis postaci RPG: rasa, klasa, statystyki. Mając opis — odtworzysz postać na innym serwerze.",
-          "programming": "JSON: { imie: 'Ania', wiek: 13 }. Strukturalny opis zrozumiały dla komputera.",
+          "programming": "gracz = {'imię': 'Ania', 'wiek': 13}. Słownik w Pythonie to opis, który rozumie komputer.",
           "question": "Opisz jabłko tak dokładnie, żeby ktoś kto go nie widział mógł je rozpoznać.",
           "task": "Jeden opisuje duszka (kolor, rozmiar, pozycja). Drugi tworzy go wg opisu. Porównajcie!"
         },
@@ -1131,7 +1132,7 @@
           "name": "Wyjaśnienie",
           "explain": "Powiedzenie DLACZEGO coś się dzieje. Opis = JAK jest, wyjaśnienie = DLACZEGO tak jest.",
           "analogy": "Opis: 'piłka spadła'. Wyjaśnienie: 'bo działa grawitacja'. Wyjaśnienie łączy przyczynę ze skutkiem.",
-          "programming": "Komentarze w kodzie: // Dodajemy 10, bo gracz złapał monetę. Mówią DLACZEGO.",
+          "programming": "Komentarz w kodzie: # Dodajemy 10, bo gracz złapał monetę. Mówi DLACZEGO, a nie tylko co.",
           "question": "Dlaczego niebo jest niebieskie? Spróbuj WYJAŚNIĆ — nie opisać.",
           "task": "5 linii kodu. Do każdej komentarz wyjaśniający DLACZEGO jest potrzebna."
         },
@@ -1140,7 +1141,7 @@
           "name": "Obserwacja",
           "explain": "Celowe patrzenie, żeby się czegoś dowiedzieć. Obserwacja to początek nauki.",
           "analogy": "Replay w grze — oglądasz co poszło nie tak. Analizujesz, wyciągasz wnioski.",
-          "programming": "console.log() to obserwacja programu. Wyświetlasz wartości, żeby zobaczyć co się dzieje.",
+          "programming": "print(wynik) pozwala obserwować program. Wyświetlasz wartości, żeby zobaczyć, co się dzieje w środku.",
           "question": "Obserwuj 1 minutę za oknem. Co zauważyłeś, czego normalnie byś nie dostrzegł?",
           "task": "Co sekundę zapisuj pozycję myszy (x,y). Po 30s wyświetl ślad ruchu. Obserwacja w danych!"
         },
@@ -1196,7 +1197,7 @@
           "name": "Model standardowy",
           "explain": "Wielki zestaw reguł opisujący z czego składa się wszystko. Instrukcja do LEGO dla wszechświata.",
           "analogy": "Rulebook największej gry — wszystkie cząstki, siły, reguły. Działa świetnie, ale nie wyjaśnia wszystkiego.",
-          "programming": "Framework: React, Angular — 'model standardowy' budowania aplikacji.",
+          "programming": "Bloki w Scratch: kilka kategorii i jasne zasady łączenia. Z tego jednego zestawu powstaje każda gra.",
           "question": "Czy jeden zestaw reguł może opisać WSZYSTKO? Jakie ograniczenia?",
           "task": "Model Standardowy klasy: opiszcie WSZYSTKIE typy cząstek (uczniów, nauczycieli) i siły między nimi."
         },

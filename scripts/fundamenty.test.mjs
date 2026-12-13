@@ -55,6 +55,22 @@ test("old addresses redirect to /fundamenty/dzialy/ and keep the concept link", 
   }
 });
 
+test("a moved concept keeps its old link", () => {
+  const moved = content.sections.flatMap((s) => s.concepts.filter((c) => c.movedFrom).map((c) => [c.movedFrom, c.slug, s.slug]));
+  assert.ok(moved.length > 0);
+  for (const [from, slug, to] of moved) {
+    const old = pages[`fundamenty/dzialy/${from}/index.html`];
+    assert.ok(old.includes(`&quot;${slug}&quot;:&quot;${to}&quot;`), slug);
+    assert.ok(!old.includes(`id="${slug}"`), `${slug} is only in its new section`);
+  }
+});
+
+test("code examples are Python or Scratch, not JavaScript", () => {
+  for (const s of content.sections)
+    for (const c of s.concepts)
+      assert.doesNotMatch(c.programming, /\b(let|const|function|console|React|JSON|setInterval|onClick)\b|Math\.|===|&&|\/\/|;\s*\}|\) \{|\b(true|false)\b/, `${s.slug}#${c.slug}`);
+});
+
 test("every page has the four tabs, each with its own address", () => {
   const tabs = { "Strona główna": "", "Działy": "dzialy/", "Gry grupowe": "gry/", "Mini projekt": "projekt/" };
   for (const [path, html] of Object.entries(pages)) {

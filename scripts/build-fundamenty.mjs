@@ -97,6 +97,8 @@ ${sections.filter((s) => s.group === g.slug).map((s) => `    <a class="card" hre
 
 function sectionPage(sections, i) {
   const s = sections[i], prev = sections[i - 1], next = sections[i + 1];
+  // Pojęcia przeniesione stąd do innego działu: stary link #pojęcie prowadzi na nowe miejsce.
+  const moved = Object.fromEntries(sections.flatMap((t) => t.concepts.filter((c) => c.movedFrom === s.slug).map((c) => [c.slug, t.slug])));
   const box = (kind, icon, label, text) => `      <div class="box ${kind}"><h3><span aria-hidden="true">${icon}</span> ${label}</h3><p>${esc(text)}</p></div>`;
   return layout({
     base: "../../", tab: "dzialy", title: `${s.title} — Fundamenty myślenia`, heading: `${s.icon} ${s.title}`, intro: s.desc,
@@ -115,7 +117,7 @@ ${box("task", "🎯", "Mini zadanie", c.task)}
   ${prev ? `<a href="../${prev.slug}/">← ${esc(prev.title)}</a>` : "<span></span>"}
   ${next ? `<a href="../${next.slug}/">${esc(next.title)} →</a>` : "<span></span>"}
 </nav>
-<script src="../../skrypt.js"></script>`,
+<script src="../../skrypt.js"${Object.keys(moved).length ? ` data-moved="${esc(JSON.stringify(moved))}"` : ""}></script>`,
   });
 }
 
