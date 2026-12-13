@@ -12,8 +12,9 @@ function plural(n, one, few, many) {
 }
 const concepts = (n) => plural(n, "pojęcie", "pojęcia", "pojęć");
 
-// base: droga z tej strony do fundamenty/
-function layout({ base, title, heading, intro, tab, body }) {
+// base: droga z tej strony do fundamenty/; up: strony wyżej [nazwa, adres]; bar: pasek pod nagłówkiem
+function layout({ base, title, heading, intro, tab, body, up = [], bar = "" }) {
+  const crumbs = [["Coding Tree", `${base}../`], ...(tab === "start" ? [] : [["Fundamenty myślenia", base]]), ...up];
   const tabs = [["start", "Strona główna", base || "./"], ["dzialy", "Działy", `${base}dzialy/`], ["gry", "Gry grupowe", `${base}gry/`], ["projekt", "Mini projekt", `${base}projekt/`]];
   return `<!DOCTYPE html>
 <html lang="pl">
@@ -29,14 +30,14 @@ function layout({ base, title, heading, intro, tab, body }) {
 <body>
 <header>
   <div class="wrap">
-    <p class="brand">${tab === "start" ? `<a href="../">Coding Tree</a>` : `<a href="${base}">Fundamenty myślenia</a>`}</p>
+    <p class="brand">${crumbs.map(([label, href]) => `<a href="${href}">${label}</a>`).join(' <span aria-hidden="true">›</span> ')}</p>
     <h1>${esc(heading)}</h1>
     <p>${esc(intro)}</p>
     <nav aria-label="Fundamenty myślenia">
 ${tabs.map(([id, label, href]) => `      <a href="${href}"${id === tab ? ' class="active" aria-current="true"' : ""}>${label}</a>`).join("\n")}
     </nav>
   </div>
-</header>
+</header>${bar}
 <main class="wrap">
 ${body}
 </main>
@@ -100,7 +101,20 @@ function sectionPage(sections, i) {
   // Pojęcia przeniesione stąd do innego działu: stary link #pojęcie prowadzi na nowe miejsce.
   const moved = Object.fromEntries(sections.flatMap((t) => t.concepts.filter((c) => c.movedFrom === s.slug).map((c) => [c.slug, t.slug])));
   const box = (kind, icon, label, text) => `      <div class="box ${kind}"><h3><span aria-hidden="true">${icon}</span> ${label}</h3><p>${esc(text)}</p></div>`;
+  // Lista otwiera się na grupie tego działu. Na telefonie nazwy działów w górnym pasku są ukryte.
+  const list = `<a class="all" href="../#${s.group}">Wszystkie działy</a>`;
+  const step = (t, kind, label) => t
+    ? `<a class="${kind}" href="../${t.slug}/" aria-label="${label} dział: ${esc(t.title)}"><span aria-hidden="true">${kind === "prev" ? "←" : "→"}</span> <span class="name">${esc(t.title)}</span></a>`
+    : `<span class="${kind}"></span>`;
+  const links = `${step(prev, "prev", "Poprzedni")}
+  ${list}
+  ${step(next, "next", "Następny")}`;
   return layout({
+    up: [["Działy", "../"]],
+    bar: `
+<nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
+  ${links}
+</div></nav>`,
     base: "../../", tab: "dzialy", title: `${s.title} — Fundamenty myślenia`, heading: `${s.icon} ${s.title}`, intro: s.desc,
     body: `<div class="section" style="--c: ${s.color}; --dim: ${s.colorDim}">
 ${s.concepts.map((c) => `  <details id="${c.slug}">
@@ -113,9 +127,8 @@ ${box("task", "🎯", "Mini zadanie", c.task)}
     </div>
   </details>`).join("\n")}
 </div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  ${prev ? `<a href="../${prev.slug}/">← ${esc(prev.title)}</a>` : "<span></span>"}
-  ${next ? `<a href="../${next.slug}/">${esc(next.title)} →</a>` : "<span></span>"}
+<nav class="pager" aria-label="Przejścia na końcu działu">
+  ${links}
 </nav>
 <script src="../../skrypt.js"${Object.keys(moved).length ? ` data-moved="${esc(JSON.stringify(moved))}"` : ""}></script>`,
   });

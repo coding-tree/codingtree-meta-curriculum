@@ -12,7 +12,7 @@
 <body>
 <header>
   <div class="wrap">
-    <p class="brand"><a href="../../">Fundamenty myślenia</a></p>
+    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
     <h1>🧮 Myślenie komputacyjne</h1>
     <p>Jak myśli programista — rozbijanie problemów, szukanie wzorców, upraszczanie.</p>
     <nav aria-label="Fundamenty myślenia">
@@ -23,6 +23,11 @@
     </nav>
   </div>
 </header>
+<nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
+  <span class="prev"></span>
+  <a class="all" href="../#jak-myslec">Wszystkie działy</a>
+  <a class="next" href="../logika/" aria-label="Następny dział: Logika"><span aria-hidden="true">→</span> <span class="name">Logika</span></a>
+</div></nav>
 <main class="wrap">
 <div class="section" style="--c: #00897b; --dim: #e0f2f1">
   <details id="dekompozycja">
@@ -107,9 +112,10 @@
     </div>
   </details>
 </div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  <span></span>
-  <a href="../logika/">Logika →</a>
+<nav class="pager" aria-label="Przejścia na końcu działu">
+  <span class="prev"></span>
+  <a class="all" href="../#jak-myslec">Wszystkie działy</a>
+  <a class="next" href="../logika/" aria-label="Następny dział: Logika"><span aria-hidden="true">→</span> <span class="name">Logika</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>
