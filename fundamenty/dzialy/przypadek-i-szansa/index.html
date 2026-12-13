@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pl">
+<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Przypadek i szansa — Fundamenty myślenia</title>
+<meta name="description" content="Co da się przewidzieć, gdy nie wiesz, co wypadnie.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styl.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand"><a href="../../">Fundamenty myślenia</a></p>
+    <h1>🎲 Przypadek i szansa</h1>
+    <p>Co da się przewidzieć, gdy nie wiesz, co wypadnie.</p>
+    <nav aria-label="Fundamenty myślenia">
+      <a href="../../">Strona główna</a>
+      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
+      <a href="../../gry/">Gry grupowe</a>
+      <a href="../../projekt/">Mini projekt</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<div class="section" style="--c: #ad1457; --dim: #fce4ec">
+  <details id="losowosc">
+    <summary><h2>Losowość</h2><span>Gdy nie da się przewidzieć, co wypadnie tym razem. Znasz wszystkie możliwości, ale nie wiesz, która będzie następna.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Otwierasz skrzynię z łupem. Wiesz, co MOŻE w niej być, ale nie wiesz, co dostaniesz.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>random.randint(1, 6) w Pythonie działa jak rzut kostką. W Scratch to blok 'losuj liczbę od 1 do 6'.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Pięć razy z rzędu wypadł orzeł. Czy teraz 'musi' wypaść reszka? Skąd moneta miałaby o tym wiedzieć?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz na kartce 20 'losowych' rzutów monetą z głowy. Potem rzuć naprawdę 20 razy. Porównaj: gdzie są dłuższe serie?</p></div>
+    </div>
+  </details>
+  <details id="szansa">
+    <summary><h2>Szansa</h2><span>Liczba, która mówi, jak często coś się zdarza. 0 to nigdy, 1 to zawsze. Szansa 1 na 6 to około 17%.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Szansa na rzadki miecz to 1 na 100. Można go dostać za pierwszym razem, a można nie dostać nawet po 100 skrzyniach.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if random.randint(1, 100) &lt;= 20: trafienie_krytyczne(). Tak programuje się szansę 20%.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Prognoza mówi: 30% szans na deszcz. Spadł deszcz. Czy prognoza się pomyliła?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zrób w Scratch skrzynię: 70% moneta, 25% mikstura, 5% miecz. Otwórz ją 20 razy i zapisz, co wypadło.</p></div>
+    </div>
+  </details>
+  <details id="wiele-prob">
+    <summary><h2>Wiele prób</h2><span>Jednego rzutu nie przewidzisz, ale tysiąc rzutów już prawie tak. Im więcej prób, tym bliżej do prawdziwej szansy.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W jednym meczu słabsza drużyna może wygrać. W całym sezonie częściej wygrywa lepsza.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Pętla rzuca kostką 10 000 razy i liczy szóstki. Wyjdzie blisko 1667, czyli jedna szósta.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Kolega rzucił kostką 6 razy i nie miał szóstki. Mówi, że kostka jest zepsuta. Ma rację? A po 600 rzutach?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Każdy rzuca dwiema kostkami 20 razy i zapisuje sumy. Złóżcie wyniki całej grupy. Która suma wypada najczęściej i dlaczego?</p></div>
+    </div>
+  </details>
+  <details id="srednia">
+    <summary><h2>Średnia</h2><span>Jedna liczba zamiast wielu: dodajesz wszystko i dzielisz przez to, ile tego jest. Wygodna, ale coś ukrywa.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Gracz ma średnio 10 punktów na mecz. Może zawsze zdobywa 10, a może raz 0, raz 20. Średnia tego nie powie.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>srednia = sum(punkty) / len(punkty). Dodaj wszystkie, podziel przez liczbę elementów listy.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czterech kolegów ma po 10 zł, a piąty 1000 zł. Średnia to 208 zł. Czy to dobrze opisuje tę grupę?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zmierzcie, ile sekund każdy wytrzyma na jednej nodze. Policzcie średnią. Ile osób ma wynik naprawdę blisko średniej?</p></div>
+    </div>
+  </details>
+  <details id="probka">
+    <summary><h2>Próbka</h2><span>Mała część, po której wnioskujesz o całości. Działa tylko wtedy, gdy ta część jest podobna do reszty.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Próbujesz jednej łyżki zupy i wiesz, czy jest słona. Ale najpierw trzeba ją wymieszać!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Masz milion graczy. random.sample(gracze, 100) wybiera 100 losowych, żeby nie pytać wszystkich.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Pytasz o ulubiony sport tylko na treningu piłki nożnej. Co wyjdzie? Czy to odpowiedź całej szkoły?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Włóż do worka 30 klocków w 3 kolorach. Kolega wyciąga 10 bez patrzenia i zgaduje, ile jest których. Sprawdźcie. Powtórzcie z 3 klockami.</p></div>
+    </div>
+  </details>
+  <details id="pseudolosowosc">
+    <summary><h2>Pseudolosowość</h2><span>Komputer udaje los: liczy kolejne liczby według przepisu. Wyglądają na losowe, ale z tego samego startu wyjdą takie same.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Seed w Minecrafcie: wpisz ten sam i tę samą wersję gry, a dostaniesz ten sam świat. Choć wygląda na przypadkowy!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>random.seed(7) ustawia start. Po nim program za każdym razem wylosuje te same liczby. Przydaje się przy szukaniu błędów.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Gdyby ktoś znał przepis i start, mógłby przewidzieć każdy 'los'. Gdzie to byłby problem, a gdzie nie?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Uruchom w Pythonie 3 razy program z random.seed(7) i pięcioma losowaniami. Porównaj wyniki. Potem usuń seed i spróbuj znowu.</p></div>
+    </div>
+  </details>
+  <details id="zbieg-okolicznosci">
+    <summary><h2>Zbieg okoliczności</h2><span>Dwie rzeczy zdarzyły się razem, ale jedna nie spowodowała drugiej. 'Razem' nie znaczy 'z powodu'.</span></summary>
+    <div class="boxes">
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Masz 'szczęśliwą' bluzę, bo wygrywasz w niej mecze. A ile razy zdarzyło ci się w niej przegrać?</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Dane pokazują: gdy rośnie sprzedaż lodów, przybywa oparzeń słonecznych. Lody nie parzą. Jedno i drugie powoduje upał.</p></div>
+      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>W grupie 23 osób szansa, że dwie mają urodziny tego samego dnia, to ponad 50%. Dlaczego nas to dziwi?</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Znajdźcie w grupie 3 zbiegi okoliczności (to samo zwierzę, ten sam numer domu...). Przy każdym: przypadek czy wspólna przyczyna?</p></div>
+    </div>
+  </details>
+</div>
+<nav class="pager" aria-label="Sąsiednie działy">
+  <a href="../procesy-i-zmiany/">← Procesy i zmiany</a>
+  <a href="../struktury-i-systemy/">Struktury i systemy →</a>
+</nav>
+<script src="../../skrypt.js"></script>
+</main>
+</body>
+</html>

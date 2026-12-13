@@ -13,7 +13,7 @@
     {
       "slug": "co-sie-dzieje",
       "title": "Co się dzieje i dlaczego",
-      "desc": "Wpływ, reguły i zmiany w czasie."
+      "desc": "Wpływ, reguły, zmiany w czasie i przypadek."
     },
     {
       "slug": "jak-dzialaja-calosci",
@@ -24,6 +24,11 @@
       "slug": "jak-poznajemy-swiat",
       "title": "Jak poznajemy świat",
       "desc": "Skąd wiemy to, co wiemy."
+    },
+    {
+      "slug": "ludzie-i-komputery",
+      "title": "Ludzie i komputery",
+      "desc": "Jak mądrze i bezpiecznie korzystać z techniki."
     }
   ],
   "sections": [
@@ -826,6 +831,80 @@
       ]
     },
     {
+      "slug": "przypadek-i-szansa",
+      "group": "co-sie-dzieje",
+      "icon": "🎲",
+      "title": "Przypadek i szansa",
+      "color": "#ad1457",
+      "colorDim": "#fce4ec",
+      "desc": "Co da się przewidzieć, gdy nie wiesz, co wypadnie.",
+      "concepts": [
+        {
+          "slug": "losowosc",
+          "name": "Losowość",
+          "explain": "Gdy nie da się przewidzieć, co wypadnie tym razem. Znasz wszystkie możliwości, ale nie wiesz, która będzie następna.",
+          "analogy": "Otwierasz skrzynię z łupem. Wiesz, co MOŻE w niej być, ale nie wiesz, co dostaniesz.",
+          "programming": "random.randint(1, 6) w Pythonie działa jak rzut kostką. W Scratch to blok 'losuj liczbę od 1 do 6'.",
+          "question": "Pięć razy z rzędu wypadł orzeł. Czy teraz 'musi' wypaść reszka? Skąd moneta miałaby o tym wiedzieć?",
+          "task": "Napisz na kartce 20 'losowych' rzutów monetą z głowy. Potem rzuć naprawdę 20 razy. Porównaj: gdzie są dłuższe serie?"
+        },
+        {
+          "slug": "szansa",
+          "name": "Szansa",
+          "explain": "Liczba, która mówi, jak często coś się zdarza. 0 to nigdy, 1 to zawsze. Szansa 1 na 6 to około 17%.",
+          "analogy": "Szansa na rzadki miecz to 1 na 100. Można go dostać za pierwszym razem, a można nie dostać nawet po 100 skrzyniach.",
+          "programming": "if random.randint(1, 100) <= 20: trafienie_krytyczne(). Tak programuje się szansę 20%.",
+          "question": "Prognoza mówi: 30% szans na deszcz. Spadł deszcz. Czy prognoza się pomyliła?",
+          "task": "Zrób w Scratch skrzynię: 70% moneta, 25% mikstura, 5% miecz. Otwórz ją 20 razy i zapisz, co wypadło."
+        },
+        {
+          "slug": "wiele-prob",
+          "name": "Wiele prób",
+          "explain": "Jednego rzutu nie przewidzisz, ale tysiąc rzutów już prawie tak. Im więcej prób, tym bliżej do prawdziwej szansy.",
+          "analogy": "W jednym meczu słabsza drużyna może wygrać. W całym sezonie częściej wygrywa lepsza.",
+          "programming": "Pętla rzuca kostką 10 000 razy i liczy szóstki. Wyjdzie blisko 1667, czyli jedna szósta.",
+          "question": "Kolega rzucił kostką 6 razy i nie miał szóstki. Mówi, że kostka jest zepsuta. Ma rację? A po 600 rzutach?",
+          "task": "Każdy rzuca dwiema kostkami 20 razy i zapisuje sumy. Złóżcie wyniki całej grupy. Która suma wypada najczęściej i dlaczego?"
+        },
+        {
+          "slug": "srednia",
+          "name": "Średnia",
+          "explain": "Jedna liczba zamiast wielu: dodajesz wszystko i dzielisz przez to, ile tego jest. Wygodna, ale coś ukrywa.",
+          "analogy": "Gracz ma średnio 10 punktów na mecz. Może zawsze zdobywa 10, a może raz 0, raz 20. Średnia tego nie powie.",
+          "programming": "srednia = sum(punkty) / len(punkty). Dodaj wszystkie, podziel przez liczbę elementów listy.",
+          "question": "Czterech kolegów ma po 10 zł, a piąty 1000 zł. Średnia to 208 zł. Czy to dobrze opisuje tę grupę?",
+          "task": "Zmierzcie, ile sekund każdy wytrzyma na jednej nodze. Policzcie średnią. Ile osób ma wynik naprawdę blisko średniej?"
+        },
+        {
+          "slug": "probka",
+          "name": "Próbka",
+          "explain": "Mała część, po której wnioskujesz o całości. Działa tylko wtedy, gdy ta część jest podobna do reszty.",
+          "analogy": "Próbujesz jednej łyżki zupy i wiesz, czy jest słona. Ale najpierw trzeba ją wymieszać!",
+          "programming": "Masz milion graczy. random.sample(gracze, 100) wybiera 100 losowych, żeby nie pytać wszystkich.",
+          "question": "Pytasz o ulubiony sport tylko na treningu piłki nożnej. Co wyjdzie? Czy to odpowiedź całej szkoły?",
+          "task": "Włóż do worka 30 klocków w 3 kolorach. Kolega wyciąga 10 bez patrzenia i zgaduje, ile jest których. Sprawdźcie. Powtórzcie z 3 klockami."
+        },
+        {
+          "slug": "pseudolosowosc",
+          "name": "Pseudolosowość",
+          "explain": "Komputer udaje los: liczy kolejne liczby według przepisu. Wyglądają na losowe, ale z tego samego startu wyjdą takie same.",
+          "analogy": "Seed w Minecrafcie: wpisz ten sam i tę samą wersję gry, a dostaniesz ten sam świat. Choć wygląda na przypadkowy!",
+          "programming": "random.seed(7) ustawia start. Po nim program za każdym razem wylosuje te same liczby. Przydaje się przy szukaniu błędów.",
+          "question": "Gdyby ktoś znał przepis i start, mógłby przewidzieć każdy 'los'. Gdzie to byłby problem, a gdzie nie?",
+          "task": "Uruchom w Pythonie 3 razy program z random.seed(7) i pięcioma losowaniami. Porównaj wyniki. Potem usuń seed i spróbuj znowu."
+        },
+        {
+          "slug": "zbieg-okolicznosci",
+          "name": "Zbieg okoliczności",
+          "explain": "Dwie rzeczy zdarzyły się razem, ale jedna nie spowodowała drugiej. 'Razem' nie znaczy 'z powodu'.",
+          "analogy": "Masz 'szczęśliwą' bluzę, bo wygrywasz w niej mecze. A ile razy zdarzyło ci się w niej przegrać?",
+          "programming": "Dane pokazują: gdy rośnie sprzedaż lodów, przybywa oparzeń słonecznych. Lody nie parzą. Jedno i drugie powoduje upał.",
+          "question": "W grupie 23 osób szansa, że dwie mają urodziny tego samego dnia, to ponad 50%. Dlaczego nas to dziwi?",
+          "task": "Znajdźcie w grupie 3 zbiegi okoliczności (to samo zwierzę, ten sam numer domu...). Przy każdym: przypadek czy wspólna przyczyna?"
+        }
+      ]
+    },
+    {
       "slug": "struktury-i-systemy",
       "group": "jak-dzialaja-calosci",
       "icon": "🧩",
@@ -1129,6 +1208,154 @@
           "programming": "Bugs: nawet najlepszy program ma błędy. Testy pomagają, ale 100% pewności nie dają.",
           "question": "3 rzeczy, których ludzkość NIE wie. Czy kiedyś się dowiemy?",
           "task": "Lista: wiem / nie wiem / chcę wiedzieć. 3 w każdej kategorii. Dyskusja!"
+        }
+      ]
+    },
+    {
+      "slug": "sztuczna-inteligencja",
+      "group": "ludzie-i-komputery",
+      "icon": "🤖",
+      "title": "Sztuczna inteligencja",
+      "color": "#4527a0",
+      "colorDim": "#ede7f6",
+      "desc": "Jak maszyna uczy się z przykładów i dlaczego się myli.",
+      "concepts": [
+        {
+          "slug": "uczenie-z-przykladow",
+          "name": "Uczenie z przykładów",
+          "explain": "Zamiast pisać reguły, pokazujesz programowi mnóstwo przykładów. Sam szuka w nich wzorca. To uczenie maszynowe.",
+          "analogy": "Nikt nie podaje małemu dziecku definicji kota. Pokazujesz koty i po pewnym czasie samo mówi: 'kot!'.",
+          "programming": "Zwykły program: JEŚLI ma wąsy I ogon, TO kot. Uczenie maszynowe: 1000 zdjęć z podpisem 'kot' i 1000 z podpisem 'nie kot'.",
+          "question": "Spróbuj napisać regułę, po której komputer odróżni psa od kota na zdjęciu. Dlaczego to takie trudne?",
+          "task": "Wymyśl tajną regułę (np. 'rzeczy z metalu'). Pokazuj przykłady: pasuje / nie pasuje. Po ilu przykładach grupa ją odgadnie?"
+        },
+        {
+          "slug": "dane-treningowe",
+          "name": "Dane treningowe",
+          "explain": "Przykłady, na których uczy się program. Czego w nich nie było, tego zwykle nie umie.",
+          "analogy": "Trenujesz tylko rzuty wolne. W meczu trafia się rzut karny i nagle nie wiesz, co robić.",
+          "programming": "Program widział tylko psy na trawie. Pokazujesz psa na śniegu, a on się myli, bo nauczył się także trawy.",
+          "question": "Program ma rozpoznawać pismo dzieci, a uczył się na piśmie dorosłych. Co pójdzie nie tak?",
+          "task": "Z prowadzącym: nauczcie Teachable Machine odróżniać 2 przedmioty (nie twarze). Potem zmieńcie tło. Czy dalej działa?"
+        },
+        {
+          "slug": "przewidywanie",
+          "name": "Przewidywanie",
+          "explain": "AI nie wie na pewno. Wybiera odpowiedź, która najbardziej pasuje do tego, co widziała wcześniej.",
+          "analogy": "Klawiatura w telefonie podpowiada następne słowo. Po 'dzień' pokaże 'dobry', bo tak ludzie zwykle piszą.",
+          "programming": "Wynik to często liczby: kot 92%, lis 6%, pies 2%. Program pokazuje tę największą. 92% to wciąż nie 100%.",
+          "question": "Dokończ: 'Dawno, dawno...'. Skąd znasz następne słowo? Czy na pewno tak musiało być?",
+          "task": "Napisz 10 zdań i zakryj ostatnie słowa. Grupa zgaduje. Które było łatwe, a które niemożliwe? Dlaczego?"
+        },
+        {
+          "slug": "pewna-siebie-pomylka",
+          "name": "Pewna siebie pomyłka",
+          "explain": "AI potrafi podać zmyśloną odpowiedź tak samo gładko jak prawdziwą. Ładne zdanie to nie dowód.",
+          "analogy": "Kolega, który zawsze odpowiada od razu i bez wahania. Brzmi mądrze, ale czasem po prostu zmyśla.",
+          "programming": "AI może napisać kod z funkcją, która nie istnieje. Wygląda dobrze, dopóki go nie uruchomisz.",
+          "question": "Po czym poznajesz, że ktoś naprawdę coś wie, a nie tylko pewnie mówi?",
+          "task": "Zagrajcie: każdy mówi 3 ciekawostki tym samym pewnym tonem, jedna jest zmyślona. Jak sprawdzić, która?"
+        },
+        {
+          "slug": "stronniczosc-danych",
+          "name": "Stronniczość danych",
+          "explain": "Gdy przykłady są jednostronne, program też będzie. Nie ze złości: powtarza to, co zobaczył.",
+          "analogy": "Sędzia, który widział tylko jedną drużynę, uzna jej styl gry za jedyny dobry.",
+          "programming": "Program uczy się na zdjęciach lekarzy, prawie samych mężczyzn. Potem gorzej rozpoznaje lekarki.",
+          "question": "Kto powinien sprawdzać, czy program traktuje wszystkich tak samo? Jak można to sprawdzić?",
+          "task": "Narysujcie wszyscy 'naukowca', nie pokazując sobie kartek. Porównajcie rysunki. Czego nauczyłby się z nich program?"
+        },
+        {
+          "slug": "polecenie",
+          "name": "Polecenie (prompt)",
+          "explain": "To, co piszesz do AI. Im jaśniej powiesz, czego chcesz, dla kogo i w jakiej formie, tym lepsza odpowiedź.",
+          "analogy": "Zamawiasz pizzę. 'Poproszę coś dobrego' i 'dużą margheritę bez oliwek' to dwa różne zamówienia.",
+          "programming": "Zamiast 'napisz grę': 'Wyjaśnij krok po kroku, jak w Scratch zrobić skok. Nie podawaj gotowego projektu'.",
+          "question": "O czym nie warto pisać do AI? (Podpowiedź: hasła, adres, sekrety twoje i kolegów.)",
+          "task": "Jedna osoba ma prosty rysunek i pisze polecenie. Druga rysuje tylko z niego. Poprawcie polecenie i spróbujcie jeszcze raz."
+        },
+        {
+          "slug": "sprawdzanie-odpowiedzi",
+          "name": "Sprawdzanie odpowiedzi",
+          "explain": "AI pomaga, ale odpowiada człowiek. Zanim czegoś użyjesz, sprawdzasz: uruchamiasz, liczysz, szukasz drugiego źródła.",
+          "analogy": "Nawigacja mówi 'skręć w prawo', a tam jest jezioro. Kierowca patrzy na drogę, nie tylko na ekran.",
+          "programming": "Kod od AI: przeczytaj każdą linię, uruchom, przetestuj. Nie umiesz wyjaśnić, co robi? Jeszcze nie jest twój.",
+          "question": "AI odrobiła za ciebie zadanie i dostajesz piątkę. Co zyskujesz, a czego nie?",
+          "task": "Prowadzący rozdaje 5 odpowiedzi 'od AI', 2 z błędem. Znajdźcie błędy i zapiszcie, skąd wiecie, że to błędy."
+        }
+      ]
+    },
+    {
+      "slug": "bezpieczenstwo-i-prywatnosc",
+      "group": "ludzie-i-komputery",
+      "icon": "🔐",
+      "title": "Bezpieczeństwo i prywatność",
+      "color": "#2e7d32",
+      "colorDim": "#e8f5e9",
+      "desc": "Jak chronić swoje konta, dane i pliki.",
+      "concepts": [
+        {
+          "slug": "haslo",
+          "name": "Hasło",
+          "explain": "Sekret, który mówi komputerowi: to ja. Dobre hasło jest długie i używane tylko w jednym miejscu.",
+          "analogy": "Jeden klucz do domu, roweru i szafki. Zgubisz go raz i tracisz wszystko. Dlatego każde konto ma mieć własne hasło.",
+          "programming": "Każda dodatkowa mała litera (bez polskich znaków) daje 26 razy więcej możliwości. Cztery litery więcej to prawie 457 000 razy więcej.",
+          "question": "Co łatwiej zapamiętać, a trudniej zgadnąć: 'K0t!' czy cztery przypadkowe słowa połączone razem?",
+          "task": "Wymyśl PRZYKŁADOWE hasło z 4 przypadkowych słów i historyjkę, która je łączy. Nie używaj go nigdzie i nie mów prawdziwych haseł."
+        },
+        {
+          "slug": "dane-osobowe",
+          "name": "Dane osobowe",
+          "explain": "Informacje, po których można cię rozpoznać: imię i nazwisko, adres, szkoła, zdjęcie, numer telefonu.",
+          "analogy": "Puzzle: jeden kawałek nic nie mówi. Ale klub, szkoła i zdjęcie sprzed domu razem pokazują, kim jesteś i gdzie mieszkasz.",
+          "programming": "Dobra aplikacja prosi tylko o to, czego potrzebuje. Gra w węża nie musi znać twojego adresu.",
+          "question": "Które z tych rzeczy podasz nieznajomemu w grze: nick, szkołę, ulubioną grę, miasto? Dlaczego?",
+          "task": "Wymyślcie postać i jej profil w grze. Druga grupa szuka w nim wskazówek, kim jest i gdzie mieszka. Co trzeba usunąć?"
+        },
+        {
+          "slug": "szyfr",
+          "name": "Szyfr",
+          "explain": "Sposób zapisu, który odczyta tylko ten, kto ma klucz. Inni widzą bezsensowne znaki.",
+          "analogy": "Wysyłasz pudełko zamknięte na kłódkę. Listonosz je niesie, ale nie zajrzy do środka.",
+          "programming": "Szyfr Cezara przesuwa litery: przy kluczu 3 'A' staje się 'D'. Prawdziwe szyfry są dużo trudniejsze. Używa ich strona z 'https'.",
+          "question": "Szyfr Cezara ma tylko 25 użytecznych kluczy (dla 26 liter). Ile czasu zajmie komputerowi sprawdzenie wszystkich?",
+          "task": "Zaszyfruj wiadomość szyfrem Cezara i podaj ją bez klucza. Czy kolega ją złamie? Potem napiszcie program, który sprawdza wszystkie klucze."
+        },
+        {
+          "slug": "podszywanie-sie",
+          "name": "Podszywanie się",
+          "explain": "Ktoś udaje osobę lub firmę, której ufasz, żeby wyłudzić hasło albo pieniądze. W internecie to często phishing.",
+          "analogy": "Wilk w przebraniu babci. Wygląda znajomo, ale coś się nie zgadza: za duże oczy, dziwna prośba.",
+          "programming": "Adres 'super-gra.pl.darmowe-monety.example' NIE należy do 'super-gra.pl'. Liczy się to, co stoi na końcu nazwy, przed pierwszym '/'.",
+          "question": "'Wygrałeś 1000 monet! Masz 5 minut, podaj hasło!' Które 3 rzeczy w tej wiadomości są podejrzane?",
+          "task": "Zróbcie listę 5 sygnałów ostrzegawczych i plakat do sali. Dopiszcie: któremu dorosłemu powiem, gdy coś mnie zaniepokoi?"
+        },
+        {
+          "slug": "uprawnienia",
+          "name": "Uprawnienia",
+          "explain": "Kto co może zrobić. Dobra zasada: każdy dostaje tylko tyle, ile potrzebuje.",
+          "analogy": "Na serwerze gry gość ogląda, gracz buduje, a admin może wyrzucać. Gdyby każdy był adminem, długo by to nie trwało.",
+          "programming": "if rola == 'admin': usun_swiat(). Program sprawdza uprawnienia, ZANIM coś zrobi.",
+          "question": "Latarka w telefonie prosi o dostęp do kontaktów. Po co jej to? Co wybierzesz?",
+          "task": "Zaprojektuj role dla serwera waszej grupy: kto może budować, usuwać i zapraszać? Zapisz to w tabeli. Gdzie są spory?"
+        },
+        {
+          "slug": "slad-cyfrowy",
+          "name": "Ślad cyfrowy",
+          "explain": "Wszystko, co zostaje po tobie w internecie: posty, zdjęcia, komentarze, wyszukiwania. Trudno to całkiem usunąć.",
+          "analogy": "Ślady na mokrym betonie. Chwila zabawy, a odcisk zostaje na lata.",
+          "programming": "Usuwasz zdjęcie ze strony, ale ktoś mógł je zapisać, a serwer może mieć kopię. Przycisk 'usuń' nie działa na cudze kopie.",
+          "question": "Wrzucasz śmieszne zdjęcie kolegi. Kto powinien się na to zgodzić? Co, jeśli za 5 lat już go nie rozśmieszy?",
+          "task": "Wypisz 10 śladów, które zostawia wymyślona postać w ciągu dnia. Zaznacz: które zostawia celowo, a o których nie wie?"
+        },
+        {
+          "slug": "kopia-zapasowa",
+          "name": "Kopia zapasowa",
+          "explain": "Drugi egzemplarz ważnych plików, trzymany w innym miejscu. Przydaje się, gdy pierwszy zginie albo się zepsuje.",
+          "analogy": "Zapis gry przed walką z bossem. Przegrasz? Wczytujesz i próbujesz znowu.",
+          "programming": "Git pamięta kolejne wersje projektu, a kopia na GitHubie przetrwa awarię laptopa. W Scratch możesz zapisać projekt na komputerze.",
+          "question": "Zdjęcie jest w telefonie i w drugim folderze tego samego telefonu. Telefon wpada do jeziora. Czy to była kopia zapasowa?",
+          "task": "Zapisz swój projekt w drugim miejscu. Potem zrób najważniejsze: otwórz kopię i sprawdź, czy naprawdę działa."
         }
       ]
     }
