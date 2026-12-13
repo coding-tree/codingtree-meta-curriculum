@@ -12,6 +12,22 @@ opublikowane pod adresem **https://meta.codingtree.pl/**.
 
 `index.html` to strona główna z kartą dla każdej z nich.
 
+## Fundamenty: podstrony
+
+Każdy z 14 działów ma własny adres, np. `/fundamenty/logika/`, a każde
+pojęcie własny link, np. `/fundamenty/logika/#negacja`. Osobne strony mają
+też gry (`/fundamenty/gry/`) i projekt (`/fundamenty/projekt/`).
+
+Treść jest w `fundamenty/tresc.json`. Po każdej zmianie wygeneruj strony
+i dodaj je do commita razem z treścią:
+
+    node scripts/build-fundamenty.mjs
+
+Nie zmieniaj ręcznie plików `index.html` w `fundamenty/`, bo skrypt je
+nadpisze. Wygląd jest w `fundamenty/styl.css`. Pole `slug` to adres działu
+albo pojęcia; jego zmiana psuje linki, które ktoś już dostał. Test
+`scripts/fundamenty.test.mjs` sprawdza, czy strony są aktualne.
+
 ## Stopnie i moduły
 
 `meta-struktura/index.html` ma trzy listy danych:
@@ -47,8 +63,9 @@ przypisanie modułów, linki i kontrast tekstu:
 
 ## Użycie
 
-Otwórz https://meta.codingtree.pl/ albo dowolny `index.html` bezpośrednio w
-przeglądarce. To czysty HTML, bez zależności i bez kroku budowania.
+Otwórz https://meta.codingtree.pl/. Lokalnie uruchom w tym katalogu
+`python3 -m http.server` i otwórz http://localhost:8000/. Strony to
+statyczny HTML; publikacja nie wymaga budowania.
 
 ## Publikacja
 
