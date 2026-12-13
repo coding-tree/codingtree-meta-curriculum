@@ -48,9 +48,9 @@
           "slug": "sekwencja",
           "name": "Sekwencja",
           "explain": "Kolejność ma znaczenie! Instrukcje wykonywane krok po kroku, jedna po drugiej.",
-          "analogy": "Przepis: najpierw wbijesz jajka, potem smaży. Nie odwrotnie! W grze: najpierw logujesz się, potem grasz. Kolejność = sekwencja.",
+          "analogy": "Przepis: najpierw wbijesz jajka, potem smażysz. Nie odwrotnie! W grze: najpierw logujesz się, potem grasz. Kolejność = sekwencja.",
           "programming": "Kod wykonuje się linia po linii, od góry do dołu. Zamień dwie linie miejscami — program może się zepsuć!",
-          "question": "Co się stanie, jeśli najpierw wlejsz mleko, a potem włożysz kubek? Kolejność ma znaczenie!",
+          "question": "Co się stanie, jeśli najpierw wlejesz mleko, a potem włożysz kubek? Kolejność ma znaczenie!",
           "task": "Napisz algorytm 'mycie rąk' w 8 krokach. Wymieszaj je losowo. Kolega musi je ułożyć w poprawną sekwencję."
         },
         {
@@ -94,7 +94,7 @@
           "slug": "oraz",
           "name": "I / ORAZ (AND)",
           "explain": "Dwie rzeczy muszą być prawdziwe JEDNOCZEŚNIE. Jedziesz na wycieczkę JEŚLI masz zgodę rodziców I zapłaciłeś.",
-          "analogy": "Boss w grze jest nietykalny DOPÓKI tarcza jest aktywna I jest w trybie ataku. Musisz złamać OBA warunki.",
+          "analogy": "Boss w grze jest nietykalny DOPÓKI tarcza jest aktywna I jest w trybie ataku. Wystarczy, że wyłączysz JEDNO z nich, i już możesz go zranić!",
           "programming": "if (hasKey == true AND door == closed) → otwórz drzwi. Obie rzeczy muszą być true.",
           "question": "Żeby kupić bilet na film 16+: musisz mieć 16 lat I mieć pieniądze. Co jeśli masz jedno, ale nie drugie?",
           "task": "Stwórz 'zamek logiczny': drzwi otwierają się TYLKO gdy przycisk A jest wciśnięty I przycisk B jest wciśnięty jednocześnie."
@@ -131,7 +131,7 @@
           "name": "Implikacja (JEŚLI... TO...)",
           "explain": "Związek między dwiema rzeczami: JEŚLI A jest prawdą, TO B też. Ale uwaga: jeśli A jest fałszem — o B nic nie wiemy!",
           "analogy": "JEŚLI zdasz egzamin, TO dostaniesz rower. Ale jeśli NIE zdasz — może i tak dostaniesz (mama jest miła). Implikacja działa w jedną stronę!",
-          "programming": "JEŚLI użytkownik jest adminem, TO ma dostęp do panelu. Ale brak dostępu NIE znaczy, że nie jest adminem — może nie jest zalogowany.",
+          "programming": "JEŚLI użytkownik jest adminem, TO ma dostęp do panelu. Ale sam dostęp NIE znaczy, że ktoś jest adminem — może to moderator, który też go dostał.",
           "question": "'JEŚLI pada, TO trawa jest mokra.' Trawa jest mokra — czy na pewno padało? (Może ktoś podlewał ogród!)",
           "task": "Wymyśl 3 implikacje. Dla każdej sprawdźcie: czy działa w drugą stronę? (Zwykle nie!) To częsty błąd logiczny."
         }
@@ -436,7 +436,7 @@
           "analogy": "Save game = zapisany stan. Pozycja, HP, ekwipunek, pora dnia — wszystko w jednym 'zdjęciu'.",
           "programming": "Stan programu = wartości wszystkich zmiennych teraz. useState() w React. Stan zmienia się → ekran się zmienia.",
           "question": "Jaki jest twój 'stan' teraz? Ile zmiennych potrzebujesz, żeby go opisać?",
-          "task": "Sygnalizator: CZERWONY → ŻÓŁTY → ZIELONY → CZERWONY. Zmiana co 3s. Maszyna stanów!"
+          "task": "Sygnalizator: CZERWONY → CZERWONY + ŻÓŁTY → ZIELONY → ŻÓŁTY → CZERWONY. Zmiana co 3s. Maszyna stanów!"
         },
         {
           "slug": "konfiguracja",
@@ -571,7 +571,7 @@
           "slug": "rownowaga",
           "name": "Równowaga",
           "explain": "Stan, w którym nic się nie zmienia, bo wszystkie siły się znoszą. System jest spokojny — nie dlatego, że nic nie działa, ale dlatego, że wszystko się balansuje.",
-          "analogy": "Huśtawka z dwoma osobami o tej samej wadze — stoi prosto. W Minecrafcie: piston pcha blok, a drugi pcha z drugiej strony — blok stoi w miejscu.",
+          "analogy": "Huśtawka z dwiema osobami o tej samej wadze — stoi prosto. W Minecrafcie: piston pcha blok, a drugi pcha z drugiej strony — blok stoi w miejscu.",
           "programming": "Gra: HP bohatera = 100. Co sekundę traci 2 HP (trucizna), ale regeneruje 2 HP (mikstura). HP nie spada i nie rośnie — równowaga!",
           "question": "Temperatura twojego ciała to zawsze ok. 36.6°C. Na dworze jest -10°C albo +35°C — a ty masz ciągle tyle samo. Jak to możliwe?",
           "task": "Stwórz symulację: zmienna 'poziom wody' = 50. Co sekundę losowo dodaje lub odejmuje 1-5. Dodaj mechanizm, który ciągnie wartość z powrotem do 50. Obserwuj wykres!"
