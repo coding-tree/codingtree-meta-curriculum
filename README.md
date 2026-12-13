@@ -8,7 +8,7 @@ opublikowane pod adresem **https://meta.codingtree.pl/**.
 | Katalog | Tytuł | Co to jest |
 |---------|-------|------------|
 | `meta-struktura/` | Curriculum Map | Droga pasów Coding Tree: 13 stopni od Baby Bird do czarnego pasa w 4 poziomach wiekowych, 4 ścieżki boczne i 10 modułów z prerekwizytami i efektami kształcenia. |
-| `fundamenty/` | Fundamenty myślenia | 102 kluczowe pojęcia z nauki, matematyki i programowania dla dzieci 11-14 lat, w 17 działach: analogie z gier, zadania, 3 gry grupowe i mini projekt. |
+| `fundamenty/` | Fundamenty myślenia | 123 kluczowe pojęcia z nauki, matematyki i programowania dla dzieci 11-14 lat, w 20 działach: analogie z gier, zadania, 3 gry grupowe i mini projekt. |
 
 `index.html` to strona główna z kartą dla każdej z nich.
 
@@ -17,13 +17,13 @@ opublikowane pod adresem **https://meta.codingtree.pl/**.
 | Adres | Strona |
 |-------|--------|
 | `/fundamenty/` | strona główna |
-| `/fundamenty/dzialy/` | lista 17 działów |
+| `/fundamenty/dzialy/` | lista 20 działów |
 | `/fundamenty/dzialy/logika/` | jeden dział |
 | `/fundamenty/dzialy/logika/#negacja` | jedno pojęcie, od razu otwarte |
 | `/fundamenty/gry/` | gry grupowe |
 | `/fundamenty/projekt/` | mini projekt |
 
-Działy są w 5 grupach (`groups`). Pole `group` działu wskazuje jego grupę,
+Działy są w 6 grupach (`groups`). Pole `group` działu wskazuje jego grupę,
 a kolejność działów w `sections` to kolejność na stronie i w linkach
 „poprzedni / następny”; działy jednej grupy muszą stać obok siebie.
 
