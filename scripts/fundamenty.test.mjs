@@ -21,8 +21,8 @@ test("committed pages match tresc.json (run: node scripts/build-fundamenty.mjs)"
 });
 
 test("every section has its own page with all its concepts", () => {
-  assert.equal(content.sections.length, 14);
-  assert.equal(content.sections.flatMap((s) => s.concepts).length, 80);
+  assert.equal(content.sections.length, 15);
+  assert.equal(content.sections.flatMap((s) => s.concepts).length, 87);
   for (const s of content.sections) {
     const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
     assert.ok(html, s.slug);
@@ -71,4 +71,18 @@ test("every page has the four tabs, each with its own address", () => {
 test("the main page leads to sections, games and the project", () => {
   const main = pages["fundamenty/index.html"].split("<main")[1];
   for (const href of ["dzialy/", "gry/", "projekt/"]) assert.ok(main.includes(`href="${href}"`), href);
+});
+
+test("the section list shows every group with its sections, in page order", () => {
+  const html = pages["fundamenty/dzialy/index.html"];
+  const inGroups = content.groups.flatMap((g) => content.sections.filter((s) => s.group === g.slug));
+  assert.deepEqual(inGroups.map((s) => s.slug), content.sections.map((s) => s.slug), "sections follow the group order");
+  const parts = html.split('<section class="group"').slice(1);
+  assert.equal(parts.length, content.groups.length);
+  content.groups.forEach((g, i) => {
+    assert.ok(parts[i].includes(`id="${g.slug}"`) && parts[i].includes(g.title), g.slug);
+    const links = [...parts[i].matchAll(/class="card" href="([^"]+)\/"/g)].map((m) => m[1]);
+    assert.deepEqual(links, content.sections.filter((s) => s.group === g.slug).map((s) => s.slug), g.slug);
+    assert.ok(links.length > 0, g.slug);
+  });
 });

@@ -76,18 +76,22 @@ ${card("projekt/", "🚀", "Mini projekt", project.desc, plural(project.steps.le
   });
 }
 
-function sectionsPage({ sections }) {
+function sectionsPage({ groups, sections }) {
   return layout({
     base: "../", tab: "dzialy", title: "Działy — Fundamenty myślenia", heading: "Działy",
     intro: `${countSections(sections)}, ${countConcepts(sections)}`,
-    body: `<div class="grid">
-${sections.map((s) => `  <a class="card" href="${s.slug}/" style="--c: ${s.color}; --dim: ${s.colorDim}">
-    <span class="icon" aria-hidden="true">${s.icon}</span>
-    <h2>${esc(s.title)}</h2>
-    <p>${esc(s.desc)}</p>
-    <span class="count">${concepts(s.concepts.length)}</span>
-  </a>`).join("\n")}
-</div>`,
+    body: groups.map((g) => `<section class="group" id="${g.slug}">
+  <h2>${esc(g.title)}</h2>
+  <p>${esc(g.desc)}</p>
+  <div class="grid">
+${sections.filter((s) => s.group === g.slug).map((s) => `    <a class="card" href="${s.slug}/" style="--c: ${s.color}; --dim: ${s.colorDim}">
+      <span class="icon" aria-hidden="true">${s.icon}</span>
+      <h3>${esc(s.title)}</h3>
+      <p>${esc(s.desc)}</p>
+      <span class="count">${concepts(s.concepts.length)}</span>
+    </a>`).join("\n")}
+  </div>
+</section>`).join("\n"),
   });
 }
 
