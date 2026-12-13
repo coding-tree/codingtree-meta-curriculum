@@ -1,71 +1,14 @@
 <!DOCTYPE html>
 <html lang="pl">
-<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<!-- Plik generowany: node scripts/build-fundamenty.mjs -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Relacje i sieci — Fundamenty myślenia</title>
-<meta name="description" content="Jak rzeczy są ze sobą powiązane.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styl.css">
+<title>Relacje i sieci</title>
+<script>location.replace("../dzialy/relacje-i-sieci/" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../dzialy/relacje-i-sieci/"></noscript>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../">Fundamenty myślenia</a></p>
-    <h1>🕸️ Relacje i sieci</h1>
-    <p>Jak rzeczy są ze sobą powiązane.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../" class="active">Działy</a>
-      <a href="../gry/">Gry grupowe</a>
-      <a href="../projekt/">Mini projekt</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-<div class="section" style="--c: #e91e63; --dim: #fce4ec">
-  <details id="relacja">
-    <summary><h2>Relacja</h2><span>Powiązanie między dwiema rzeczami. 'Jan jest bratem Ani' — to relacja.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Lista znajomych w grze online. Jesteś 'przyjacielem' kogoś — to relacja.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if a &gt; b — relacja. Tabela: uczeń NALEŻY_DO klasy. To relacja między danymi.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Ile typów relacji istnieje? (rodzina, przyjaźń, znajomość, rywalizacja...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Mapa relacji 5 postaci z gry/filmu. Kto kogo zna? Kto z kim walczył? Kto komu pomógł?</p></div>
-    </div>
-  </details>
-  <details id="siec">
-    <summary><h2>Sieć</h2><span>Wiele rzeczy połączonych wieloma relacjami. Jak pajęczyna — wszystko powiązane.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Internet = sieć komputerów. Instagram = sieć ludzi. Mózg = sieć neuronów.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Graf: punkty (nodes) + połączenia (edges). Google Maps to graf ulic.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Gdyby 1 serwer się zepsuł — czy cały internet przestałby działać? Dlaczego nie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>6 'komputerów' połączonych liniami. Wyślij 'wiadomość' od jednego do drugiego — musi znaleźć drogę!</p></div>
-    </div>
-  </details>
-  <details id="polaczenie">
-    <summary><h2>Połączenie</h2><span>Most między elementami pozwalający wymieniać coś (informacje, energię, materiał).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>USB łączy telefon z ładowarką (energia). WiFi łączy telefon z internetem (dane).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>API to połączenie między programami. Twoja apka łączy się z serwerem pogody.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie połączenia ma twój telefon teraz? (WiFi, Bluetooth, sieć...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Nadawca wysyła liczbę, Odbiorca wyświetla. Stwórz połączenie. Co jeśli dodasz zakłócenia?</p></div>
-    </div>
-  </details>
-  <details id="zaleznosc">
-    <summary><h2>Zależność (w sieci)</h2><span>Gdy jedna rzecz nie może działać bez drugiej. Aplikacja zależy od internetu.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Pochodnia w Minecrafcie ZALEŻY od bloku pod nią. Usuń blok → pochodnia spada.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Import: twój kod używa biblioteki. Biblioteka zniknie → kod nie ruszy. To zależność!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Od czego zależy to, że siedzisz w tym pokoju? Łańcuch zależności.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>4 duszki: A zależy od B, B od C, C od D. Klik D → D znika → C → B → A. Efekt domina!</p></div>
-    </div>
-  </details>
-</div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  <a href="../struktury-i-systemy/">← Struktury i systemy</a>
-  <a href="../procesy-i-zmiany/">Procesy i zmiany →</a>
-</nav>
-<script src="../skrypt.js"></script>
-</main>
+<p>Ta strona ma nowy adres: <a href="../dzialy/relacje-i-sieci/">Relacje i sieci</a></p>
 </body>
 </html>

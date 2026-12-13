@@ -1,80 +1,14 @@
 <!DOCTYPE html>
 <html lang="pl">
-<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<!-- Plik generowany: node scripts/build-fundamenty.mjs -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oddziaływania i wpływ — Fundamenty myślenia</title>
-<meta name="description" content="Jak rzeczy wpływają na siebie — nawet na odległość.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styl.css">
+<title>Oddziaływania i wpływ</title>
+<script>location.replace("../dzialy/oddzialywania-i-wplyw/" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../dzialy/oddzialywania-i-wplyw/"></noscript>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../">Fundamenty myślenia</a></p>
-    <h1>🔌 Oddziaływania i wpływ</h1>
-    <p>Jak rzeczy wpływają na siebie — nawet na odległość.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../" class="active">Działy</a>
-      <a href="../gry/">Gry grupowe</a>
-      <a href="../projekt/">Mini projekt</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-<div class="section" style="--c: #e67e22; --dim: #fef0e0">
-  <details id="ladunek">
-    <summary><h2>Ładunek</h2><span>Własność, która sprawia, że coś przyciąga lub odpycha inne rzeczy. Jak etykieta: 'jestem + lub −'.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Jak w relacjach: niektórzy ludzie się przyciągają, inni odpychają. W grach: frakcja decyduje kto jest sojusznikiem.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W kodzie to jak flaga true/false. Ładunek = właściwość zmieniająca zachowanie obiektu wobec innych.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Potarłeś balon o włosy i przykleja się do ściany. Co się stało?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Dwa duszki: '+' i '−'. Blisko — przyciągają się. Dwa takie same — odpychają się.</p></div>
-    </div>
-  </details>
-  <details id="pole">
-    <summary><h2>Pole (obszar wpływu)</h2><span>Niewidoczny obszar wokół czegoś, gdzie ten 'ktoś' ma wpływ. Jak WiFi — nie widzisz go, ale działa w zasięgu.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Zasięg WiFi routera to pole. Im dalej — tym słabszy sygnał. Magnes przyciąga spinacze, ale nie z drugiego pokoju.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W grze: 'jeśli odległość A-B &lt; 100 pikseli, to A wpływa na B'. To programujesz pole!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie niewidzialne 'pola' działają wokół ciebie teraz? (WiFi, grawitacja, ciepło...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>'Magnes' — duszek przyciąga inne obiekty, gdy bliżej niż 150px. Im bliżej, tym mocniej.</p></div>
-    </div>
-  </details>
-  <details id="sila">
-    <summary><h2>Siła</h2><span>Coś, co zmienia ruch obiektu — przyspiesza go, zwalnia, albo zmienia kierunek.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Kopnięcie piłki = siła. Hamulec = siła. W grach: boost, gravity, knockback — to siły.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Siła to zmiana prędkości: prędkość = prędkość + siła. Gravity to siła ciągnąca w dół co klatkę.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego kopnięta piłka w końcu się zatrzymuje? Jakie siły na nią działają?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Platformówka z grawitacją: co klatkę prędkośćY -= 1. Spacja = skok (prędkośćY = +15).</p></div>
-    </div>
-  </details>
-  <details id="oddzialywanie">
-    <summary><h2>Oddziaływanie</h2><span>Gdy rzeczy wpływają na siebie nawzajem. Piłka uderza w ścianę — ściana zmienia ruch piłki, piłka naciska na ścianę.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Handel w grze: dajesz złoto, dostajesz miecz. Oba obiekty się zmieniły. Oddziaływanie jest dwustronne!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Kolizja duszków: oba reagują. Jeden traci HP, drugi się odbija. Zaprogramowane oddziaływanie.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Gdy siadasz na krześle — czy tylko ty działasz na krzesło, czy ono też na ciebie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Dwa duszki poruszają się losowo. Zderzenie → oba zmieniają kierunek i kolor. Wzajemne oddziaływanie.</p></div>
-    </div>
-  </details>
-  <details id="zrodlo">
-    <summary><h2>Źródło</h2><span>Miejsce, z którego coś pochodzi lub się zaczyna. Każda energia, każdy sygnał ma swoje źródło.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Żarówka to źródło światła. Serwer to źródło danych gry. Bez źródła — nie ma efektu.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Źródło danych: input użytkownika, baza danych, API — to źródła informacji w programie.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie jest źródło dźwięku, który teraz słyszysz? A źródło prądu w gniazdku?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>'Emiter cząstek' — duszek co 0.5s tworzy klona lecącego w losowym kierunku.</p></div>
-    </div>
-  </details>
-</div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  <a href="../swiat-i-rzeczy/">← Świat i rzeczy</a>
-  <a href="../zasady-i-reguly/">Zasady i reguły →</a>
-</nav>
-<script src="../skrypt.js"></script>
-</main>
+<p>Ta strona ma nowy adres: <a href="../dzialy/oddzialywania-i-wplyw/">Oddziaływania i wpływ</a></p>
 </body>
 </html>

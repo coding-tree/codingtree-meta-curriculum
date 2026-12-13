@@ -2,7 +2,7 @@
 // Podstrony fundamentów są generowane z fundamenty/tresc.json.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { buildPages } from "./build-fundamenty.mjs";
 
@@ -15,17 +15,16 @@ test("committed pages match tresc.json (run: node scripts/build-fundamenty.mjs)"
     assert.ok(existsSync(new URL(path, root)), `${path} is missing`);
     assert.equal(readFileSync(new URL(path, root), "utf8"), html, `${path} is out of date`);
   }
-  const dir = new URL("fundamenty/", root);
-  const folders = readdirSync(dir).filter((f) => statSync(new URL(f, dir)).isDirectory());
-  const expected = Object.keys(pages).map((p) => p.split("/")).filter((p) => p.length === 3).map((p) => p[1]);
-  assert.deepEqual(folders.sort(), expected.sort(), "folder without a page in tresc.json");
+  const found = readdirSync(new URL("fundamenty/", root), { recursive: true })
+    .filter((f) => f.endsWith("index.html")).map((f) => `fundamenty/${f}`);
+  assert.deepEqual(found.sort(), Object.keys(pages).sort(), "page without content in tresc.json");
 });
 
 test("every section has its own page with all its concepts", () => {
   assert.equal(content.sections.length, 14);
   assert.equal(content.sections.flatMap((s) => s.concepts).length, 80);
   for (const s of content.sections) {
-    const html = pages[`fundamenty/${s.slug}/index.html`];
+    const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
     assert.ok(html, s.slug);
     assert.match(html, new RegExp(`<title>${s.title} — Fundamenty myślenia`));
     for (const c of s.concepts) assert.equal(html.split(`id="${c.slug}"`).length, 2, `${s.slug}#${c.slug}`);
@@ -46,4 +45,30 @@ test("every local link leads to a file", () => {
       assert.ok(existsSync(fileURLToPath(target)), `${path}: ${href}`);
     }
   }
+});
+
+test("old addresses redirect to /fundamenty/dzialy/ and keep the concept link", () => {
+  for (const s of content.sections) {
+    const html = pages[`fundamenty/${s.slug}/index.html`];
+    assert.ok(html.includes(`location.replace("../dzialy/${s.slug}/" + location.hash)`), s.slug);
+    assert.ok(html.includes(`href="../dzialy/${s.slug}/"`), s.slug);
+  }
+});
+
+test("every page has the four tabs, each with its own address", () => {
+  const tabs = { "Strona główna": "", "Działy": "dzialy/", "Gry grupowe": "gry/", "Mini projekt": "projekt/" };
+  for (const [path, html] of Object.entries(pages)) {
+    if (html.includes("location.replace(")) continue;
+    for (const [label, address] of Object.entries(tabs)) {
+      const tab = html.match(new RegExp(`<a href="([^"]+)"[^>]*>${label}</a>`));
+      assert.ok(tab, `${path}: ${label}`);
+      assert.equal(new URL(tab[1], new URL(path, root)).href, new URL(`fundamenty/${address}`, root).href, path);
+    }
+    assert.equal(html.split('aria-current="true"').length, 2, `${path}: one active tab`);
+  }
+});
+
+test("the main page leads to sections, games and the project", () => {
+  const main = pages["fundamenty/index.html"].split("<main")[1];
+  for (const href of ["dzialy/", "gry/", "projekt/"]) assert.ok(main.includes(`href="${href}"`), href);
 });

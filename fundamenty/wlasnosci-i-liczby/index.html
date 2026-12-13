@@ -1,80 +1,14 @@
 <!DOCTYPE html>
 <html lang="pl">
-<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<!-- Plik generowany: node scripts/build-fundamenty.mjs -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Własności i liczby — Fundamenty myślenia</title>
-<meta name="description" content="Jak opisujemy rzeczy za pomocą liczb i wartości.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styl.css">
+<title>Własności i liczby</title>
+<script>location.replace("../dzialy/wlasnosci-i-liczby/" + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=../dzialy/wlasnosci-i-liczby/"></noscript>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../">Fundamenty myślenia</a></p>
-    <h1>🔢 Własności i liczby</h1>
-    <p>Jak opisujemy rzeczy za pomocą liczb i wartości.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../" class="active">Działy</a>
-      <a href="../gry/">Gry grupowe</a>
-      <a href="../projekt/">Mini projekt</a>
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-<div class="section" style="--c: #3498db; --dim: #e4f0fb">
-  <details id="liczba">
-    <summary><h2>Liczba</h2><span>Sposób na opisanie 'ile' czegoś jest. Bez liczb nie opiszesz świata precyzyjnie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>HP: 85. Złoto: 1200. Level: 14. Każda liczba opisuje coś konkretnego w grze.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Programy to operacje na liczbach. x = 10, score = score + 1, if health &lt;= 0...</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy istnieje coś, czego NIE da się opisać liczbą?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Karta postaci: duszek z 5 właściwościami liczbowymi (HP, atak, obrona, szybkość, szczęście).</p></div>
-    </div>
-  </details>
-  <details id="wartosc">
-    <summary><h2>Wartość</h2><span>To, co kryje się za nazwą. Zmienna 'imię' ma wartość 'Ania'. Zmienna 'wiek' ma wartość 12.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Miecz ma atak = 25. '25' to wartość. Może się zmienić (ulepszenie → 30).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>let score = 0. 'score' to nazwa, '0' to wartość. Wartość się zmienia: score += 10.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie 'wartości' opisują ciebie? (wzrost, wiek, kolor oczu...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Sklep: 3 przedmioty z ceną. Gracz kupuje → złoto maleje, ekwipunek rośnie.</p></div>
-    </div>
-  </details>
-  <details id="zmienna">
-    <summary><h2>Zmienna</h2><span>Pudełko z etykietą, do którego wkładasz wartość. Możesz zmienić zawartość, etykieta zostaje.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Szafka z twoim nazwiskiem. Dziś kurtka, jutro plecak. Szafka ta sama, zawartość inna.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>let temperatura = 22. Jutro: temperatura = 18. Nazwa ta sama, wartość inna. Dlatego 'zmienna'!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie zmienne zmieniają się w ciągu dnia? (głód, temperatura, bateria telefonu...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>3 zmienne: głód, energia, radość. Co sekundę głód rośnie, energia maleje. 'Jedz' → głód -20, energia +10.</p></div>
-    </div>
-  </details>
-  <details id="kwantyzacja">
-    <summary><h2>Kwantyzacja (porcje)</h2><span>Niektóre rzeczy istnieją tylko w paczkach — nie da się mieć pół paczki. Jest 1 grosz, ale nie pół grosza.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Minecrafcie: 1, 2, 3 bloki — nie 2.5 bloku. Bloki są 'skwantyzowane'.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Integer vs Float. int = porcje (1,2,3). Math.floor() zamienia ciągłą liczbę na porcję.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy możesz kupić pół jajka? A pół litra mleka? Dlaczego jedno tak, a drugie nie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Suwak 0-100 (ciągły). Obok wersja zaokrąglona do 10. Pokaż różnicę wizualnie.</p></div>
-    </div>
-  </details>
-  <details id="ciaglosc-vs-porcje">
-    <summary><h2>Ciągłość vs porcje</h2><span>Niektóre rzeczy zmieniają się płynnie (temperatura), inne skokowo (piętro w budynku).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Rampa vs schody. Rampa = ciągłość. Schody = porcje (tylko konkretne poziomy).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Animacja 60fps = wygląda ciągle, ale to 60 osobnych klatek! Komputer udaje ciągłość porcjami.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czas płynie ciągle czy w porcjach? A film? (24 klatki/s!)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Dwa duszki z A do B. Jeden płynnie (+1px/klatkę). Drugi skacze co 0.5s o 30px. Który naturalniejszy?</p></div>
-    </div>
-  </details>
-</div>
-<nav class="pager" aria-label="Sąsiednie działy">
-  <a href="../budulec-swiata/">← Budulec świata</a>
-  <a href="../struktury-i-systemy/">Struktury i systemy →</a>
-</nav>
-<script src="../skrypt.js"></script>
-</main>
+<p>Ta strona ma nowy adres: <a href="../dzialy/wlasnosci-i-liczby/">Własności i liczby</a></p>
 </body>
 </html>
