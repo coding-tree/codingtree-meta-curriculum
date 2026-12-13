@@ -6,98 +6,131 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dane i kodowanie — Fundamenty myślenia</title>
 <meta name="description" content="Jak komputer zapisuje liczby, tekst i obraz.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>💾 Dane i kodowanie</h1>
+<body style="--deep: #b22c57; --dim: #fde8ee">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">💾</span>
+  <div>
+    <h1>Dane i kodowanie</h1>
     <p>Jak komputer zapisuje liczby, tekst i obraz.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">4 prezentacje</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../wlasnosci-i-liczby/" aria-label="Poprzedni dział: Własności i liczby"><span aria-hidden="true">←</span> <span class="name">Własności i liczby</span></a>
+  <a class="prev" href="../wlasnosci-i-liczby/" aria-label="Poprzedni dział: Własności i liczby"><span class="arrow" aria-hidden="true">←</span> <span class="name">Własności i liczby</span></a>
   <a class="all" href="../#z-czego-jest-swiat">Wszystkie działy</a>
-  <a class="next" href="../oddzialywania-i-wplyw/" aria-label="Następny dział: Oddziaływania i wpływ"><span aria-hidden="true">→</span> <span class="name">Oddziaływania i wpływ</span></a>
+  <a class="next" href="../oddzialywania-i-wplyw/" aria-label="Następny dział: Oddziaływania i wpływ"><span class="arrow" aria-hidden="true">→</span> <span class="name">Oddziaływania i wpływ</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #455a64; --dim: #eceff1">
+<div class="columns">
+<div class="concepts">
   <details id="bit">
     <summary><h2>Bit</h2><span>Najmniejsza porcja informacji: 0 albo 1. Tak lub nie. Wszystko w komputerze składa się z bitów.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Włącznik światła ma dwa stany. Jeden włącznik to jeden bit. Osiem włączników daje już 256 układów!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Osiem bitów to bajt. Zmienna pauza = True potrzebuje tylko jednej odpowiedzi: tak albo nie. Tyle mieści jeden bit.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Ile różnych wiadomości wyślesz jedną latarką (świeci / nie świeci)? A dwiema? A trzema?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Ustalcie w parach kod z 3 bitów (ręka w górze = 1, w dole = 0) dla 8 słów. Przekażcie sobie trzy słowa bez mówienia.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Włącznik światła ma dwa stany. Jeden włącznik to jeden bit. Osiem włączników daje już 256 układów!</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Osiem bitów to bajt. Zmienna pauza = True potrzebuje tylko jednej odpowiedzi: tak albo nie. Tyle mieści jeden bit.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Ile różnych wiadomości wyślesz jedną latarką (świeci / nie świeci)? A dwiema? A trzema?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Ustalcie w parach kod z 3 bitów (ręka w górze = 1, w dole = 0) dla 8 słów. Przekażcie sobie trzy słowa bez mówienia.</p></div>
     </div>
   </details>
   <details id="kod-binarny">
     <summary><h2>Kod binarny</h2><span>Zapis liczb samymi zerami i jedynkami. Każde miejsce jest warte dwa razy więcej niż to po jego prawej: 8, 4, 2, 1.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Masz po jednym odważniku 8, 4, 2 i 1 kg. Żeby odważyć 5 kg, bierzesz 4 i 1. Zapis: 0101.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>bin(13) w Pythonie daje '0b1101', bo 13 = 8 + 4 + 1. Początek '0b' znaczy: to jest zapis binarny.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Do ilu policzysz na palcach jednej ręki? A jeśli każdy palec to bit? (Do 31!)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zrób 5 kartek: 16, 8, 4, 2, 1. Odkrywaj je tak, żeby suma dała twój wiek. Zapisz wynik zerami i jedynkami.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Masz po jednym odważniku 8, 4, 2 i 1 kg. Żeby odważyć 5 kg, bierzesz 4 i 1. Zapis: 0101.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>bin(13) w Pythonie daje '0b1101', bo 13 = 8 + 4 + 1. Początek '0b' znaczy: to jest zapis binarny.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Do ilu policzysz na palcach jednej ręki? A jeśli każdy palec to bit? (Do 31!)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zrób 5 kartek: 16, 8, 4, 2, 1. Odkrywaj je tak, żeby suma dała twój wiek. Zapisz wynik zerami i jedynkami.</p></div>
     </div>
   </details>
   <details id="tekst-jako-liczby">
     <summary><h2>Tekst jako liczby</h2><span>Komputer nie zna liter. Każda litera, cyfra i emoji ma swój numer, a komputer zapisuje numery.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Szyfr z numerami: A=1, B=2, C=3. Kto zna tabelę, ten odczyta wiadomość. Komputery mają jedną wspólną tabelę: Unicode.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>ord('A') w Pythonie daje 65, a chr(66) daje 'B'. Polskie 'Ż' ma numer 379, a emoji numery powyżej stu tysięcy.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czasem zamiast 'ż' widać krzaczki. Co mogło pójść nie tak, skoro litery to numery z tabeli?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zapisz swoje imię numerami z ord(). Daj je koledze, niech odczyta je przez chr().</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Szyfr z numerami: A=1, B=2, C=3. Kto zna tabelę, ten odczyta wiadomość. Komputery mają jedną wspólną tabelę: Unicode.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>ord('A') w Pythonie daje 65, a chr(66) daje 'B'. Polskie 'Ż' ma numer 379, a emoji numery powyżej stu tysięcy.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czasem zamiast 'ż' widać krzaczki. Co mogło pójść nie tak, skoro litery to numery z tabeli?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zapisz swoje imię numerami z ord(). Daj je koledze, niech odczyta je przez chr().</p></div>
     </div>
   </details>
   <details id="piksel">
     <summary><h2>Piksel</h2><span>Jeden mały punkt obrazu. Obraz to siatka pikseli, a każdy piksel to liczby, które mówią, jaki ma kolor.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Budujesz obrazek z kolorowych bloków w Minecrafcie. Z bliska widać kwadraty, z daleka widać smoka.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Kolor piksela to trzy liczby od 0 do 255: czerwony, zielony, niebieski. (255, 0, 0) to czerwony, (0, 0, 0) to czarny.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego mocno powiększone zdjęcie robi się kwadratowe? Czy da się dołożyć szczegóły, których nie było?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Na kartce w kratkę narysuj obrazek 8x8, tylko czarne i białe pola. Zapisz go zerami i jedynkami. Kolega rysuje go z samych liczb.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Budujesz obrazek z kolorowych bloków w Minecrafcie. Z bliska widać kwadraty, z daleka widać smoka.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Kolor piksela to trzy liczby od 0 do 255: czerwony, zielony, niebieski. (255, 0, 0) to czerwony, (0, 0, 0) to czarny.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Dlaczego mocno powiększone zdjęcie robi się kwadratowe? Czy da się dołożyć szczegóły, których nie było?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Na kartce w kratkę narysuj obrazek 8x8, tylko czarne i białe pola. Zapisz go zerami i jedynkami. Kolega rysuje go z samych liczb.</p></div>
     </div>
   </details>
   <details id="typ-danych">
     <summary><h2>Typ danych</h2><span>Rodzaj wartości: liczba, tekst, prawda/fałsz. Od typu zależy, co można z nią zrobić.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Zupę wlewasz do miski, a nie do koperty. Liczby się dodaje, a litery skleja.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Pythonie 2 + 3 daje 5, ale '2' + '3' daje '23'. Cudzysłów zmienia liczbę w tekst!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Numer telefonu składa się z cyfr. Czy to liczba? Czy ma sens dodać do siebie dwa numery telefonu?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz program, który pyta o dwie liczby i je dodaje. Najpierw bez int(), potem z int(input()). Porównaj wyniki.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Zupę wlewasz do miski, a nie do koperty. Liczby się dodaje, a litery skleja.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W Pythonie 2 + 3 daje 5, ale '2' + '3' daje '23'. Cudzysłów zmienia liczbę w tekst!</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Numer telefonu składa się z cyfr. Czy to liczba? Czy ma sens dodać do siebie dwa numery telefonu?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Napisz program, który pyta o dwie liczby i je dodaje. Najpierw bez int(), potem z int(input()). Porównaj wyniki.</p></div>
     </div>
   </details>
   <details id="lista">
     <summary><h2>Lista</h2><span>Wiele wartości pod jedną nazwą, ułożonych po kolei. Każda ma swój numer miejsca.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Kolejka do zjeżdżalni: wiadomo, kto jest pierwszy, a kto ostatni. Ktoś może dojść na koniec albo zrezygnować.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>gracze = ['Ola', 'Kuba', 'Iga']. W Pythonie liczymy od zera, więc gracze[0] to Ola. W Scratch pierwsze miejsce ma numer 1.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Masz 100 wyników z gry. Dlaczego jedna lista jest lepsza niż 100 osobnych zmiennych?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zrób w Scratch listę 'najlepsze wyniki'. Po każdej grze dodaj wynik. Wyświetl, ile jest wyników i który jest największy.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Kolejka do zjeżdżalni: wiadomo, kto jest pierwszy, a kto ostatni. Ktoś może dojść na koniec albo zrezygnować.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>gracze = ['Ola', 'Kuba', 'Iga']. W Pythonie liczymy od zera, więc gracze[0] to Ola. W Scratch pierwsze miejsce ma numer 1.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Masz 100 wyników z gry. Dlaczego jedna lista jest lepsza niż 100 osobnych zmiennych?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zrób w Scratch listę 'najlepsze wyniki'. Po każdej grze dodaj wynik. Wyświetl, ile jest wyników i który jest największy.</p></div>
     </div>
   </details>
   <details id="tabela">
     <summary><h2>Tabela</h2><span>Dane w wierszach i kolumnach. Wiersz to jedna rzecz, kolumna to jedna cecha. Tak łatwo coś znaleźć i porównać.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Plan lekcji: kolumny to dni, wiersze to godziny. Patrzysz na przecięcie i wiesz, gdzie masz być.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Tabela 'gracze' ma kolumny: imię, poziom, punkty. Tak zapisują dane arkusze i wiele baz danych.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Gdzie widzisz tabele poza szkołą? Co byłoby w wierszach, a co w kolumnach tabeli o twoich ulubionych grach?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zbierzcie w grupie dane: imię, ulubiona gra, godziny grania w tygodniu. Zróbcie tabelę. Wymyślcie 3 pytania, na które odpowiada.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Plan lekcji: kolumny to dni, wiersze to godziny. Patrzysz na przecięcie i wiesz, gdzie masz być.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Tabela 'gracze' ma kolumny: imię, poziom, punkty. Tak zapisują dane arkusze i wiele baz danych.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Gdzie widzisz tabele poza szkołą? Co byłoby w wierszach, a co w kolumnach tabeli o twoich ulubionych grach?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zbierzcie w grupie dane: imię, ulubiona gra, godziny grania w tygodniu. Zróbcie tabelę. Wymyślcie 3 pytania, na które odpowiada.</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacje</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/binary-code-pl.html" target="_blank" rel="noopener">Kod Binarny<span class="hidden"> (nowa karta)</span></a>
+      <p>Bity jak żarówki, liczenie zerami i jedynkami.</p>
+      <span class="level">9-12 lat</span></li>
+    <li><a href="https://prez.codingtree.pl/ascii-text-pl.html" target="_blank" rel="noopener">Jak Komputer Przechowuje Tekst<span class="hidden"> (nowa karta)</span></a>
+      <p>Każda litera ma swój numer. Zakoduj i odczytaj wiadomość.</p>
+      <span class="level">9-12 lat</span></li>
+    <li><a href="https://prez.codingtree.pl/pixels-rgb-pl.html" target="_blank" rel="noopener">Od Bitów do Pikseli<span class="hidden"> (nowa karta)</span></a>
+      <p>Jak z liczb powstają kolory i obrazy.</p>
+      <span class="level">9-12 lat</span></li>
+    <li><a href="https://prez.codingtree.pl/pikselki-pl.html" target="_blank" rel="noopener">Pikselki<span class="hidden"> (nowa karta)</span></a>
+      <p>Rysowanie z małych kwadratów, dla najmłodszych.</p>
+      <span class="level">6-9 lat</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Z czego jest świat</h2>
+  <ul>
+    <li><a href="../swiat-i-rzeczy/"><span aria-hidden="true">🌍</span> Świat i rzeczy</a></li>
+    <li><a href="../budulec-swiata/"><span aria-hidden="true">⚛️</span> Budulec świata</a></li>
+    <li><a href="../wlasnosci-i-liczby/"><span aria-hidden="true">🔢</span> Własności i liczby</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../wlasnosci-i-liczby/" aria-label="Poprzedni dział: Własności i liczby"><span aria-hidden="true">←</span> <span class="name">Własności i liczby</span></a>
+  <a class="prev" href="../wlasnosci-i-liczby/" aria-label="Poprzedni dział: Własności i liczby"><span class="arrow" aria-hidden="true">←</span> <span class="name">Własności i liczby</span></a>
   <a class="all" href="../#z-czego-jest-swiat">Wszystkie działy</a>
-  <a class="next" href="../oddzialywania-i-wplyw/" aria-label="Następny dział: Oddziaływania i wpływ"><span aria-hidden="true">→</span> <span class="name">Oddziaływania i wpływ</span></a>
+  <a class="next" href="../oddzialywania-i-wplyw/" aria-label="Następny dział: Oddziaływania i wpływ"><span class="arrow" aria-hidden="true">→</span> <span class="name">Oddziaływania i wpływ</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

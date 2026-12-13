@@ -6,98 +6,126 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Abstrakcja — Fundamenty myślenia</title>
 <meta name="description" content="Jak pomijać szczegóły, żeby zobaczyć to, co ważne.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🗺️ Abstrakcja</h1>
+<body style="--deep: #006973; --dim: #e0f7fa">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🗺️</span>
+  <div>
+    <h1>Abstrakcja</h1>
     <p>Jak pomijać szczegóły, żeby zobaczyć to, co ważne.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">2 prezentacje</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../logika/" aria-label="Poprzedni dział: Logika"><span aria-hidden="true">←</span> <span class="name">Logika</span></a>
+  <a class="prev" href="../logika/" aria-label="Poprzedni dział: Logika"><span class="arrow" aria-hidden="true">←</span> <span class="name">Logika</span></a>
   <a class="all" href="../#jak-myslec">Wszystkie działy</a>
-  <a class="next" href="../bledy-i-debugowanie/" aria-label="Następny dział: Błędy i debugowanie"><span aria-hidden="true">→</span> <span class="name">Błędy i debugowanie</span></a>
+  <a class="next" href="../bledy-i-debugowanie/" aria-label="Następny dział: Błędy i debugowanie"><span class="arrow" aria-hidden="true">→</span> <span class="name">Błędy i debugowanie</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #00838f; --dim: #e0f7fa">
+<div class="columns">
+<div class="concepts">
   <details id="wazne-i-niewazne">
     <summary><h2>Ważne i nieważne</h2><span>Abstrakcja zaczyna się od pytania: co jest mi TERAZ potrzebne? Resztę świadomie pomijasz. To, co ważne, zależy od celu.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Ten sam bohater na dwóch ekranach: w walce widzisz HP i atak, w sklepie złoto i ekwipunek. Postać ta sama, ważne są inne rzeczy.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Program szkolny zapisuje imię, klasę i oceny ucznia. Ulubionego koloru nie, bo do niczego go nie używa. Wybierasz tylko potrzebne dane.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Opisz swój rower: raz dla kupującego, raz dla policjanta, który szuka skradzionego roweru. Co się zmieniło w opisie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wybierz jedną rzecz w sali. Opisz ją 3 cechami dla malarza i 3 cechami dla kogoś, kto ma ją przenieść. Porównajcie listy.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Ten sam bohater na dwóch ekranach: w walce widzisz HP i atak, w sklepie złoto i ekwipunek. Postać ta sama, ważne są inne rzeczy.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Program szkolny zapisuje imię, klasę i oceny ucznia. Ulubionego koloru nie, bo do niczego go nie używa. Wybierasz tylko potrzebne dane.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Opisz swój rower: raz dla kupującego, raz dla policjanta, który szuka skradzionego roweru. Co się zmieniło w opisie?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Wybierz jedną rzecz w sali. Opisz ją 3 cechami dla malarza i 3 cechami dla kogoś, kto ma ją przenieść. Porównajcie listy.</p></div>
     </div>
   </details>
   <details id="symbol">
     <summary><h2>Symbol</h2><span>Znak, który zastępuje coś innego. Nie musi tego przypominać. Wystarczy, że wszyscy umówili się, co znaczy.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Serduszko w grze to życie. Nikt nie myśli, że postać nosi w kieszeni serca. Prosty znak zastępuje skomplikowaną rzecz.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Nazwa zmiennej to symbol: 'wynik' zastępuje liczbę w pamięci. Kolor też można zapisać symbolem: #ff0000 to czerwony.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Skąd wiesz, że trójkąt na przycisku znaczy 'odtwórz'? Czy ktoś, kto nigdy nie widział odtwarzacza, też by to wiedział?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wymyśl 5 symboli, które zastąpią polecenia: idź, skręć w lewo, skręć w prawo, podnieś, stop. Zapisz nimi trasę po sali. Kolega ją przechodzi.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Serduszko w grze to życie. Nikt nie myśli, że postać nosi w kieszeni serca. Prosty znak zastępuje skomplikowaną rzecz.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Nazwa zmiennej to symbol: 'wynik' zastępuje liczbę w pamięci. Kolor też można zapisać symbolem: #ff0000 to czerwony.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Skąd wiesz, że trójkąt na przycisku znaczy 'odtwórz'? Czy ktoś, kto nigdy nie widział odtwarzacza, też by to wiedział?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Wymyśl 5 symboli, które zastąpią polecenia: idź, skręć w lewo, skręć w prawo, podnieś, stop. Zapisz nimi trasę po sali. Kolega ją przechodzi.</p></div>
     </div>
   </details>
   <details id="kategoria-i-przyklad">
     <summary><h2>Kategoria i przykład</h2><span>Kategoria zbiera to, co wspólne dla wielu rzeczy. 'Pies' to kategoria, a Burek to konkretny przykład. Kategorii nie pogłaszczesz, Burka tak.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Minecrafcie 'creeper' to rodzaj moba: zielony, wybucha. Ten creeper za twoimi plecami to konkretny przykład, z własną pozycją i HP.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Klasa to kategoria, obiekt to przykład. Klasa Pies mówi: każdy pies ma imię i wiek. Obiekt burek ma imię 'Burek' i wiek 4.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Pies, zwierzę, Burek, istota żywa. Ułóż od najbardziej konkretnego do najbardziej ogólnego. Co tracisz z każdym krokiem?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>W Scratch stwórz duszka 'wróg' i 5 klonów. Każdy klon ma własną szybkość i miejsce startu. Co jest wspólne, a co inne?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>W Minecrafcie 'creeper' to rodzaj moba: zielony, wybucha. Ten creeper za twoimi plecami to konkretny przykład, z własną pozycją i HP.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Klasa to kategoria, obiekt to przykład. Klasa Pies mówi: każdy pies ma imię i wiek. Obiekt burek ma imię 'Burek' i wiek 4.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Pies, zwierzę, Burek, istota żywa. Ułóż od najbardziej konkretnego do najbardziej ogólnego. Co tracisz z każdym krokiem?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>W Scratch stwórz duszka 'wróg' i 5 klonów. Każdy klon ma własną szybkość i miejsce startu. Co jest wspólne, a co inne?</p></div>
     </div>
   </details>
   <details id="czarna-skrzynka">
     <summary><h2>Czarna skrzynka</h2><span>Coś, czego używasz, nie wiedząc, co dzieje się w środku. Wiesz tylko, co wkładasz i co dostajesz.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Automat z napojami: wrzucasz monetę, wciskasz numer, wypada puszka. Nie musisz znać mechanizmu, żeby się napić.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Funkcja random() daje losową liczbę. Nie wiesz, jak ją wybiera, a i tak robisz z niej kostkę do gry. W Scratch tak działa własny blok.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Których urządzeń używasz codziennie, choć nie wiesz, jak działają? Czy to ci przeszkadza? Kiedy zaczyna przeszkadzać?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>W Scratch zrób własny blok 'narysuj kwadrat' z parametrem 'bok'. Daj go koledze. Niech narysuje nim 3 kwadraty bez zaglądania do środka.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Automat z napojami: wrzucasz monetę, wciskasz numer, wypada puszka. Nie musisz znać mechanizmu, żeby się napić.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Funkcja random() daje losową liczbę. Nie wiesz, jak ją wybiera, a i tak robisz z niej kostkę do gry. W Scratch tak działa własny blok.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Których urządzeń używasz codziennie, choć nie wiesz, jak działają? Czy to ci przeszkadza? Kiedy zaczyna przeszkadzać?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>W Scratch zrób własny blok 'narysuj kwadrat' z parametrem 'bok'. Daj go koledze. Niech narysuje nim 3 kwadraty bez zaglądania do środka.</p></div>
     </div>
   </details>
   <details id="interfejs">
     <summary><h2>Interfejs</h2><span>To, przez co używasz jakiejś rzeczy: przyciski, pokrętła, polecenia. Pokazuje, co możesz zrobić, a ukrywa, jak to się dzieje.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Pad do konsoli: te same przyciski działają w wielu grach. Uczysz się pada, a nie elektroniki w środku.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Polecenie lista.sort() to interfejs. Programiści mogą zmienić sposób sortowania w środku, a twój kod dalej działa, bo polecenie jest to samo.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego po przesiadce do innego samochodu kierowca dalej umie jechać? Co by było, gdyby każdy samochód miał inne pedały?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zaprojektuj pilota do robota: najwyżej 5 przycisków. Kolega gra robota i reaguje tylko na nie. Czego nie da się zrobić? Popraw pilota.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Pad do konsoli: te same przyciski działają w wielu grach. Uczysz się pada, a nie elektroniki w środku.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Polecenie lista.sort() to interfejs. Programiści mogą zmienić sposób sortowania w środku, a twój kod dalej działa, bo polecenie jest to samo.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Dlaczego po przesiadce do innego samochodu kierowca dalej umie jechać? Co by było, gdyby każdy samochód miał inne pedały?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zaprojektuj pilota do robota: najwyżej 5 przycisków. Kolega gra robota i reaguje tylko na nie. Czego nie da się zrobić? Popraw pilota.</p></div>
     </div>
   </details>
   <details id="poziomy-abstrakcji">
     <summary><h2>Poziomy abstrakcji</h2><span>Na tę samą rzecz możesz patrzeć z daleka albo z bliska. Im wyżej, tym mniej szczegółów i tym szerszy widok.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Mapa w grze: oddalasz i widzisz cały świat, przybliżasz i widzisz jedną ulicę. Nie ma lepszego poziomu. Jest ten, którego teraz potrzebujesz.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Blok 'idź 10 kroków' → polecenia programu → instrukcje procesora → zera i jedynki. Każdy poziom ukrywa ten pod spodem.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>'Idę do szkoły', 'idę prosto i skręcam', 'podnoszę prawą nogę'. Kiedy przydaje się każdy z tych opisów?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Opisz zrobienie herbaty na 3 poziomach: jednym zdaniem, w 5 krokach i w 15 krokach. Który opis dasz tacie, a który robotowi?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Mapa w grze: oddalasz i widzisz cały świat, przybliżasz i widzisz jedną ulicę. Nie ma lepszego poziomu. Jest ten, którego teraz potrzebujesz.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Blok 'idź 10 kroków' → polecenia programu → instrukcje procesora → zera i jedynki. Każdy poziom ukrywa ten pod spodem.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>'Idę do szkoły', 'idę prosto i skręcam', 'podnoszę prawą nogę'. Kiedy przydaje się każdy z tych opisów?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Opisz zrobienie herbaty na 3 poziomach: jednym zdaniem, w 5 krokach i w 15 krokach. Który opis dasz tacie, a który robotowi?</p></div>
     </div>
   </details>
   <details id="nieszczelna-abstrakcja">
     <summary><h2>Nieszczelna abstrakcja</h2><span>Czasem ukryte szczegóły wychodzą na wierzch i musisz je poznać, żeby zrozumieć, co się stało. Żadne uproszczenie nie działa zawsze.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Gra online wygląda tak, jakby wszyscy byli w jednym miejscu. Gdy masz lagi, przypominasz sobie, że dane lecą przez sieć do serwera.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>0.1 + 0.2 daje w Pythonie 0.30000000000000004. Zwykle nie myślisz o tym, jak komputer zapisuje ułamki. Tu nagle to widać!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Nawigacja prowadzi cię na zamkniętą drogę. Którego szczegółu zabrakło na mapie? Czy da się zrobić mapę bez takich wpadek?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>W Scratch dodawaj do zmiennej 0.1 dziesięć razy i za każdym razem ją wyświetlaj. Czy na końcu 'zmienna = 1' jest prawdą? Sprawdź!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Gra online wygląda tak, jakby wszyscy byli w jednym miejscu. Gdy masz lagi, przypominasz sobie, że dane lecą przez sieć do serwera.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>0.1 + 0.2 daje w Pythonie 0.30000000000000004. Zwykle nie myślisz o tym, jak komputer zapisuje ułamki. Tu nagle to widać!</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Nawigacja prowadzi cię na zamkniętą drogę. Którego szczegółu zabrakło na mapie? Czy da się zrobić mapę bez takich wpadek?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>W Scratch dodawaj do zmiennej 0.1 dziesięć razy i za każdym razem ją wyświetlaj. Czy na końcu 'zmienna = 1' jest prawdą? Sprawdź!</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacje</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/java-03-silnik-pl.html" target="_blank" rel="noopener">Silnik Gry<span class="hidden"> (nowa karta)</span></a>
+      <p>Interfejs jak port USB: wiesz, co robi, a nie musisz wiedzieć jak.</p>
+      <span class="level">Java</span></li>
+    <li><a href="https://prez.codingtree.pl/jezyki-programowania-pl.html" target="_blank" rel="noopener">Języki Programowania<span class="hidden"> (nowa karta)</span></a>
+      <p>Od asemblera, w którym wszystko robisz ręcznie, do języków, które ukrywają szczegóły.</p>
+      <span class="level">15-19 lat</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Jak myśleć</h2>
+  <ul>
+    <li><a href="../myslenie-komputacyjne/"><span aria-hidden="true">🧮</span> Myślenie komputacyjne</a></li>
+    <li><a href="../logika/"><span aria-hidden="true">🔮</span> Logika</a></li>
+    <li><a href="../bledy-i-debugowanie/"><span aria-hidden="true">🐞</span> Błędy i debugowanie</a></li>
+    <li><a href="../myslenie-matematyczne/"><span aria-hidden="true">📊</span> Myślenie matematyczne</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../logika/" aria-label="Poprzedni dział: Logika"><span aria-hidden="true">←</span> <span class="name">Logika</span></a>
+  <a class="prev" href="../logika/" aria-label="Poprzedni dział: Logika"><span class="arrow" aria-hidden="true">←</span> <span class="name">Logika</span></a>
   <a class="all" href="../#jak-myslec">Wszystkie działy</a>
-  <a class="next" href="../bledy-i-debugowanie/" aria-label="Następny dział: Błędy i debugowanie"><span aria-hidden="true">→</span> <span class="name">Błędy i debugowanie</span></a>
+  <a class="next" href="../bledy-i-debugowanie/" aria-label="Następny dział: Błędy i debugowanie"><span class="arrow" aria-hidden="true">→</span> <span class="name">Błędy i debugowanie</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

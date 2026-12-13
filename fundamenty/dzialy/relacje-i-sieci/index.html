@@ -6,71 +6,94 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Relacje i sieci — Fundamenty myślenia</title>
 <meta name="description" content="Jak rzeczy są ze sobą powiązane.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🕸️ Relacje i sieci</h1>
+<body style="--deep: #bc164f; --dim: #fce4ec">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🕸️</span>
+  <div>
+    <h1>Relacje i sieci</h1>
     <p>Jak rzeczy są ze sobą powiązane.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../struktury-i-systemy/" aria-label="Poprzedni dział: Struktury i systemy"><span aria-hidden="true">←</span> <span class="name">Struktury i systemy</span></a>
+  <a class="prev" href="../struktury-i-systemy/" aria-label="Poprzedni dział: Struktury i systemy"><span class="arrow" aria-hidden="true">←</span> <span class="name">Struktury i systemy</span></a>
   <a class="all" href="../#jak-dzialaja-calosci">Wszystkie działy</a>
-  <a class="next" href="../rownowaga-i-stabilnosc/" aria-label="Następny dział: Równowaga i stabilność"><span aria-hidden="true">→</span> <span class="name">Równowaga i stabilność</span></a>
+  <a class="next" href="../rownowaga-i-stabilnosc/" aria-label="Następny dział: Równowaga i stabilność"><span class="arrow" aria-hidden="true">→</span> <span class="name">Równowaga i stabilność</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #e91e63; --dim: #fce4ec">
+<div class="columns">
+<div class="concepts">
   <details id="relacja">
     <summary><h2>Relacja</h2><span>Powiązanie między dwiema rzeczami. 'Jan jest bratem Ani' — to relacja.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Lista znajomych w grze online. Jesteś 'przyjacielem' kogoś — to relacja.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>a &gt; b to relacja: porównuje dwie liczby. 'Uczeń należy do klasy' to też relacja, tylko między danymi.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Ile typów relacji istnieje? (rodzina, przyjaźń, znajomość, rywalizacja...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Mapa relacji 5 postaci z gry/filmu. Kto kogo zna? Kto z kim walczył? Kto komu pomógł?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Lista znajomych w grze online. Jesteś 'przyjacielem' kogoś — to relacja.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>a &gt; b to relacja: porównuje dwie liczby. 'Uczeń należy do klasy' to też relacja, tylko między danymi.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Ile typów relacji istnieje? (rodzina, przyjaźń, znajomość, rywalizacja...)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Mapa relacji 5 postaci z gry/filmu. Kto kogo zna? Kto z kim walczył? Kto komu pomógł?</p></div>
     </div>
   </details>
   <details id="siec">
     <summary><h2>Sieć</h2><span>Wiele rzeczy połączonych wieloma relacjami. Jak pajęczyna — wszystko powiązane.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Internet = sieć komputerów. Instagram = sieć ludzi. Mózg = sieć neuronów.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>znajomi = {'Ola': ['Kuba', 'Iga'], 'Kuba': ['Ola']}. Ludzie to punkty, a znajomości to połączenia. Taka sieć to graf. Mapa ulic też nim jest.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Gdyby 1 serwer się zepsuł — czy cały internet przestałby działać? Dlaczego nie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>6 'komputerów' połączonych liniami. Wyślij 'wiadomość' od jednego do drugiego — musi znaleźć drogę!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Internet = sieć komputerów. Instagram = sieć ludzi. Mózg = sieć neuronów.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>znajomi = {'Ola': ['Kuba', 'Iga'], 'Kuba': ['Ola']}. Ludzie to punkty, a znajomości to połączenia. Taka sieć to graf. Mapa ulic też nim jest.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Gdyby 1 serwer się zepsuł — czy cały internet przestałby działać? Dlaczego nie?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>6 'komputerów' połączonych liniami. Wyślij 'wiadomość' od jednego do drugiego — musi znaleźć drogę!</p></div>
     </div>
   </details>
   <details id="polaczenie">
     <summary><h2>Połączenie</h2><span>Most między elementami pozwalający wymieniać coś (informacje, energię, materiał).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>USB łączy telefon z ładowarką (energia). WiFi łączy telefon z internetem (dane).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Aplikacja pogodowa pyta serwer o temperaturę. Robi to przez API, czyli ustalony sposób rozmowy między programami.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie połączenia ma twój telefon teraz? (WiFi, Bluetooth, sieć...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Nadawca wysyła liczbę, Odbiorca wyświetla. Stwórz połączenie. Co jeśli dodasz zakłócenia?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>USB łączy telefon z ładowarką (energia). WiFi łączy telefon z internetem (dane).</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Aplikacja pogodowa pyta serwer o temperaturę. Robi to przez API, czyli ustalony sposób rozmowy między programami.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jakie połączenia ma twój telefon teraz? (WiFi, Bluetooth, sieć...)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Nadawca wysyła liczbę, Odbiorca wyświetla. Stwórz połączenie. Co jeśli dodasz zakłócenia?</p></div>
     </div>
   </details>
   <details id="zaleznosc">
     <summary><h2>Zależność (w sieci)</h2><span>Gdy jedna rzecz nie może działać bez drugiej. Aplikacja zależy od internetu.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Pochodnia w Minecrafcie ZALEŻY od bloku pod nią. Usuń blok → pochodnia spada.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>import random znaczy: mój kod używa gotowego modułu. Gdyby go zabrakło, program by nie ruszył. To zależność!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Od czego zależy to, że siedzisz w tym pokoju? Łańcuch zależności.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>4 duszki: A zależy od B, B od C, C od D. Klik D → D znika → C → B → A. Efekt domina!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Pochodnia w Minecrafcie ZALEŻY od bloku pod nią. Usuń blok → pochodnia spada.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>import random znaczy: mój kod używa gotowego modułu. Gdyby go zabrakło, program by nie ruszył. To zależność!</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Od czego zależy to, że siedzisz w tym pokoju? Łańcuch zależności.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>4 duszki: A zależy od B, B od C, C od D. Klik D → D znika → C → B → A. Efekt domina!</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/jezyki-programowania-pl.html" target="_blank" rel="noopener">Języki Programowania<span class="hidden"> (nowa karta)</span></a>
+      <p>Sekcja „Chronologia”: który język wpłynął na który.</p>
+      <span class="level">15-19 lat</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Jak działają całości</h2>
+  <ul>
+    <li><a href="../struktury-i-systemy/"><span aria-hidden="true">🧩</span> Struktury i systemy</a></li>
+    <li><a href="../rownowaga-i-stabilnosc/"><span aria-hidden="true">⚖️</span> Równowaga i stabilność</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../struktury-i-systemy/" aria-label="Poprzedni dział: Struktury i systemy"><span aria-hidden="true">←</span> <span class="name">Struktury i systemy</span></a>
+  <a class="prev" href="../struktury-i-systemy/" aria-label="Poprzedni dział: Struktury i systemy"><span class="arrow" aria-hidden="true">←</span> <span class="name">Struktury i systemy</span></a>
   <a class="all" href="../#jak-dzialaja-calosci">Wszystkie działy</a>
-  <a class="next" href="../rownowaga-i-stabilnosc/" aria-label="Następny dział: Równowaga i stabilność"><span aria-hidden="true">→</span> <span class="name">Równowaga i stabilność</span></a>
+  <a class="next" href="../rownowaga-i-stabilnosc/" aria-label="Następny dział: Równowaga i stabilność"><span class="arrow" aria-hidden="true">→</span> <span class="name">Równowaga i stabilność</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

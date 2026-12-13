@@ -6,98 +6,123 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Błędy i debugowanie — Fundamenty myślenia</title>
 <meta name="description" content="Jak znaleźć i naprawić to, co nie działa.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🐞 Błędy i debugowanie</h1>
+<body style="--deep: #b03327; --dim: #fdecea">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🐞</span>
+  <div>
+    <h1>Błędy i debugowanie</h1>
     <p>Jak znaleźć i naprawić to, co nie działa.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../abstrakcja/" aria-label="Poprzedni dział: Abstrakcja"><span aria-hidden="true">←</span> <span class="name">Abstrakcja</span></a>
+  <a class="prev" href="../abstrakcja/" aria-label="Poprzedni dział: Abstrakcja"><span class="arrow" aria-hidden="true">←</span> <span class="name">Abstrakcja</span></a>
   <a class="all" href="../#jak-myslec">Wszystkie działy</a>
-  <a class="next" href="../myslenie-matematyczne/" aria-label="Następny dział: Myślenie matematyczne"><span aria-hidden="true">→</span> <span class="name">Myślenie matematyczne</span></a>
+  <a class="next" href="../myslenie-matematyczne/" aria-label="Następny dział: Myślenie matematyczne"><span class="arrow" aria-hidden="true">→</span> <span class="name">Myślenie matematyczne</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #c0392b; --dim: #fdecea">
+<div class="columns">
+<div class="concepts">
   <details id="blad">
     <summary><h2>Błąd (bug)</h2><span>Program robi co innego, niż chcesz. Komputer nie jest złośliwy: wykonuje dokładnie to, co zostało napisane.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Postać w grze wpada pod podłogę albo utyka w ścianie. Twórcy tego nie chcieli. To bug!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Słowo 'bug' znaczy 'robak'. W 1947 roku w komputerze Mark II naprawdę znaleziono ćmę i wklejono ją do dziennika.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jaki najśmieszniejszy bug udało ci się zobaczyć w grze? Co program zrobił, a co miał zrobić?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>W parach: jedna osoba psuje jedną rzecz w projekcie w Scratch. Druga opisuje: co miało się dziać i co się dzieje. Potem naprawia.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Postać w grze wpada pod podłogę albo utyka w ścianie. Twórcy tego nie chcieli. To bug!</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Słowo 'bug' znaczy 'robak'. W 1947 roku w komputerze Mark II naprawdę znaleziono ćmę i wklejono ją do dziennika.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jaki najśmieszniejszy bug udało ci się zobaczyć w grze? Co program zrobił, a co miał zrobić?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>W parach: jedna osoba psuje jedną rzecz w projekcie w Scratch. Druga opisuje: co miało się dziać i co się dzieje. Potem naprawia.</p></div>
     </div>
   </details>
   <details id="komunikat-o-bledzie">
     <summary><h2>Komunikat o błędzie</h2><span>Wiadomość od komputera, że coś nie działa. To wskazówka, a nie wyrok. Zwykle mówi, GDZIE szukać i CO jest nie tak.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Kontrolka w samochodzie nie naprawi silnika, ale powie kierowcy, gdzie zajrzeć.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>NameError: name 'wynk' is not defined. Python mówi: nie znam nazwy 'wynk'. Literówka! Miało być 'wynik'. Obok podaje numer linii.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego komunikat 'Błąd w linii 7' jest lepszy niż 'Coś poszło nie tak'? Jak brzmi najlepszy komunikat, jaki potrafisz wymyślić?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz w Pythonie 3 linie z literówką w nazwie zmiennej. Uruchom. Znajdź w komunikacie numer linii i nazwę błędu, a potem go popraw.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Kontrolka w samochodzie nie naprawi silnika, ale powie kierowcy, gdzie zajrzeć.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>NameError: name 'wynk' is not defined. Python mówi: nie znam nazwy 'wynk'. Literówka! Miało być 'wynik'. Obok podaje numer linii.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Dlaczego komunikat 'Błąd w linii 7' jest lepszy niż 'Coś poszło nie tak'? Jak brzmi najlepszy komunikat, jaki potrafisz wymyślić?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Napisz w Pythonie 3 linie z literówką w nazwie zmiennej. Uruchom. Znajdź w komunikacie numer linii i nazwę błędu, a potem go popraw.</p></div>
     </div>
   </details>
   <details id="odtworzenie-bledu">
     <summary><h2>Odtworzenie błędu</h2><span>Znalezienie kroków, po których błąd pojawia się za każdym razem. Gdy umiesz go wywołać, możesz go zbadać.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Rower stuka. Zawsze? Tylko pod górkę? Tylko na trzecim biegu? Gdy wiesz kiedy, mechanik szybko znajdzie przyczynę.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Dobre zgłoszenie błędu: 1) włącz grę, 2) skocz przy ścianie, 3) postać znika. Każdy może powtórzyć te kroki i to zobaczyć.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>'Gra czasem się psuje.' O co zapytasz, żeby móc pomóc osobie, która to napisała?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Znajdź błąd w projekcie kolegi i zapisz kroki, które do niego prowadzą. Daj kartkę trzeciej osobie. Czy udało jej się go wywołać?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Rower stuka. Zawsze? Tylko pod górkę? Tylko na trzecim biegu? Gdy wiesz kiedy, mechanik szybko znajdzie przyczynę.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Dobre zgłoszenie błędu: 1) włącz grę, 2) skocz przy ścianie, 3) postać znika. Każdy może powtórzyć te kroki i to zobaczyć.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>'Gra czasem się psuje.' O co zapytasz, żeby móc pomóc osobie, która to napisała?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Znajdź błąd w projekcie kolegi i zapisz kroki, które do niego prowadzą. Daj kartkę trzeciej osobie. Czy udało jej się go wywołać?</p></div>
     </div>
   </details>
   <details id="zawezanie">
     <summary><h2>Zawężanie</h2><span>Szukanie błędu przez dzielenie: sprawdzasz, w której połowie siedzi, i odrzucasz resztę. Powtarzasz, aż zostanie jedno miejsce.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Zgadujesz liczbę od 1 do 100. Pytasz 'większa niż 50?' i od razu znika połowa możliwości. Wystarczy 7 pytań!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Wstaw print() w środku programu. Wartość jest jeszcze dobra? Błąd jest niżej. Już zła? Błąd jest wyżej.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Lampka na biurku nie świeci. Co sprawdzisz najpierw, żeby jednym ruchem wykluczyć jak najwięcej przyczyn?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Kolega ukrywa jeden błędny krok w instrukcji z 16 kroków. Pytasz tylko: 'Czy do kroku X wszystko jest dobrze?'. Znajdź go w 4 pytaniach.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Zgadujesz liczbę od 1 do 100. Pytasz 'większa niż 50?' i od razu znika połowa możliwości. Wystarczy 7 pytań!</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Wstaw print() w środku programu. Wartość jest jeszcze dobra? Błąd jest niżej. Już zła? Błąd jest wyżej.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Lampka na biurku nie świeci. Co sprawdzisz najpierw, żeby jednym ruchem wykluczyć jak najwięcej przyczyn?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Kolega ukrywa jeden błędny krok w instrukcji z 16 kroków. Pytasz tylko: 'Czy do kroku X wszystko jest dobrze?'. Znajdź go w 4 pytaniach.</p></div>
     </div>
   </details>
   <details id="przypadek-brzegowy">
     <summary><h2>Przypadek brzegowy</h2><span>Nietypowa sytuacja na granicy: zero, pusto, najwięcej, najmniej. Właśnie tam najczęściej chowają się błędy.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Pełny ekwipunek i podnosisz kolejny miecz. Co ma się stać? Ktoś musiał o tym pomyśleć.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Średnia to sum(oceny) / len(oceny). Działa, dopóki lista nie jest pusta. Wtedy dzielisz przez zero i program się zatrzymuje.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Automat sprzedaje bilety dla 1-10 osób. Jakie liczby wpiszesz, żeby go sprawdzić? Dlaczego nie tylko 5?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz program, który pyta o wiek i mówi, ile lat brakuje do 18. Wpisz 0, 18, 19, -3 i 'kot'. Co trzeba poprawić?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Pełny ekwipunek i podnosisz kolejny miecz. Co ma się stać? Ktoś musiał o tym pomyśleć.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Średnia to sum(oceny) / len(oceny). Działa, dopóki lista nie jest pusta. Wtedy dzielisz przez zero i program się zatrzymuje.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Automat sprzedaje bilety dla 1-10 osób. Jakie liczby wpiszesz, żeby go sprawdzić? Dlaczego nie tylko 5?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Napisz program, który pyta o wiek i mówi, ile lat brakuje do 18. Wpisz 0, 18, 19, -3 i 'kot'. Co trzeba poprawić?</p></div>
     </div>
   </details>
   <details id="test">
     <summary><h2>Test</h2><span>Sprawdzenie zapisane tak, żeby dało się je powtórzyć: co wkładam i co powinno wyjść. Robisz je po każdej zmianie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Przed lotem pilot zawsze przechodzi tę samą listę kontrolną. Nawet jeśli wczoraj wszystko działało.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>assert podwoj(5) == 10. Jeśli wyjdzie co innego, Python od razu to zgłosi. Test pilnuje, żeby poprawka nie zepsuła czegoś innego.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Naprawiasz skok postaci, a psuje się bieganie. Jak zauważyć to od razu, a nie po tygodniu?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zrób listę 5 testów swojej gry: 'robię X, powinno stać się Y'. Zmień coś w grze i przejdź całą listę jeszcze raz.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Przed lotem pilot zawsze przechodzi tę samą listę kontrolną. Nawet jeśli wczoraj wszystko działało.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>assert podwoj(5) == 10. Jeśli wyjdzie co innego, Python od razu to zgłosi. Test pilnuje, żeby poprawka nie zepsuła czegoś innego.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Naprawiasz skok postaci, a psuje się bieganie. Jak zauważyć to od razu, a nie po tygodniu?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zrób listę 5 testów swojej gry: 'robię X, powinno stać się Y'. Zmień coś w grze i przejdź całą listę jeszcze raz.</p></div>
     </div>
   </details>
   <details id="gumowa-kaczka">
     <summary><h2>Gumowa kaczka</h2><span>Tłumaczysz swój program na głos, linia po linii, komuś albo... gumowej kaczce. W połowie zdania często widzisz błąd.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Opowiadasz koledze, jak szukasz kluczy, i nagle: 'Czekaj, przecież mam je w kurtce!'. Samo mówienie pomogło.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Programiści naprawdę stawiają kaczkę na biurku. Mówisz, co każda linia MA robić, i porównujesz z tym, co robi.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego tłumaczenie na głos działa lepiej niż czytanie po cichu?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wybierz przedmiot, który będzie twoją kaczką. Wytłumacz mu swój projekt blok po bloku. Zapisz jedną rzecz, którą udało ci się zauważyć.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Opowiadasz koledze, jak szukasz kluczy, i nagle: 'Czekaj, przecież mam je w kurtce!'. Samo mówienie pomogło.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Programiści naprawdę stawiają kaczkę na biurku. Mówisz, co każda linia MA robić, i porównujesz z tym, co robi.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Dlaczego tłumaczenie na głos działa lepiej niż czytanie po cichu?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Wybierz przedmiot, który będzie twoją kaczką. Wytłumacz mu swój projekt blok po bloku. Zapisz jedną rzecz, którą udało ci się zauważyć.</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/java-04-supermoc-pl.html" target="_blank" rel="noopener">Supermoc Javy<span class="hidden"> (nowa karta)</span></a>
+      <p>Pierwsza część: komunikaty DEBUG, INFO, WARN i ERROR, które pomagają znaleźć błąd.</p>
+      <span class="level">Java</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Jak myśleć</h2>
+  <ul>
+    <li><a href="../myslenie-komputacyjne/"><span aria-hidden="true">🧮</span> Myślenie komputacyjne</a></li>
+    <li><a href="../logika/"><span aria-hidden="true">🔮</span> Logika</a></li>
+    <li><a href="../abstrakcja/"><span aria-hidden="true">🗺️</span> Abstrakcja</a></li>
+    <li><a href="../myslenie-matematyczne/"><span aria-hidden="true">📊</span> Myślenie matematyczne</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../abstrakcja/" aria-label="Poprzedni dział: Abstrakcja"><span aria-hidden="true">←</span> <span class="name">Abstrakcja</span></a>
+  <a class="prev" href="../abstrakcja/" aria-label="Poprzedni dział: Abstrakcja"><span class="arrow" aria-hidden="true">←</span> <span class="name">Abstrakcja</span></a>
   <a class="all" href="../#jak-myslec">Wszystkie działy</a>
-  <a class="next" href="../myslenie-matematyczne/" aria-label="Następny dział: Myślenie matematyczne"><span aria-hidden="true">→</span> <span class="name">Myślenie matematyczne</span></a>
+  <a class="next" href="../myslenie-matematyczne/" aria-label="Następny dział: Myślenie matematyczne"><span class="arrow" aria-hidden="true">→</span> <span class="name">Myślenie matematyczne</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

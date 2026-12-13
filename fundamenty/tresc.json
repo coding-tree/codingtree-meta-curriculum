@@ -40,6 +40,16 @@
       "color": "#00897b",
       "colorDim": "#e0f2f1",
       "desc": "Jak myśli programista — rozbijanie problemów, szukanie wzorców, upraszczanie.",
+      "presentations": [
+        {
+          "slug": "algorytmy-pl",
+          "why": "Układanie kroków: kanapka, mycie zębów i labirynt z robotem."
+        },
+        {
+          "slug": "wzorce-pl",
+          "why": "Co będzie następne? Wzory z kolorów, kształtów i rytmu."
+        }
+      ],
       "concepts": [
         {
           "slug": "dekompozycja",
@@ -133,6 +143,16 @@
       "color": "#5c6bc0",
       "colorDim": "#e8eaf6",
       "desc": "Jak myśleć precyzyjnie — prawda, fałsz, warunki i wnioskowanie.",
+      "presentations": [
+        {
+          "slug": "logic-gates-pl",
+          "why": "AND, OR i NOT do klikania oraz budowanie własnego obwodu."
+        },
+        {
+          "slug": "wlacz-wylacz-pl",
+          "why": "Pierwszy krok: wszystko jest włączone albo wyłączone."
+        }
+      ],
       "concepts": [
         {
           "slug": "prawda-falsz",
@@ -198,6 +218,16 @@
       "color": "#00838f",
       "colorDim": "#e0f7fa",
       "desc": "Jak pomijać szczegóły, żeby zobaczyć to, co ważne.",
+      "presentations": [
+        {
+          "slug": "java-03-silnik-pl",
+          "why": "Interfejs jak port USB: wiesz, co robi, a nie musisz wiedzieć jak."
+        },
+        {
+          "slug": "jezyki-programowania-pl",
+          "why": "Od asemblera, w którym wszystko robisz ręcznie, do języków, które ukrywają szczegóły."
+        }
+      ],
       "concepts": [
         {
           "slug": "wazne-i-niewazne",
@@ -272,6 +302,12 @@
       "color": "#c0392b",
       "colorDim": "#fdecea",
       "desc": "Jak znaleźć i naprawić to, co nie działa.",
+      "presentations": [
+        {
+          "slug": "java-04-supermoc-pl",
+          "why": "Pierwsza część: komunikaty DEBUG, INFO, WARN i ERROR, które pomagają znaleźć błąd."
+        }
+      ],
       "concepts": [
         {
           "slug": "blad",
@@ -346,6 +382,12 @@
       "color": "#673ab7",
       "colorDim": "#ede7f6",
       "desc": "Narzędzia myślenia łączące matematykę z programowaniem.",
+      "presentations": [
+        {
+          "slug": "binary-arithmetic-pl",
+          "why": "Dodawanie i odejmowanie według zasad, gdy masz tylko 0 i 1."
+        }
+      ],
       "concepts": [
         {
           "slug": "aksjomat",
@@ -438,6 +480,12 @@
       "color": "#2ecc71",
       "colorDim": "#e8f8f0",
       "desc": "Wszystko, co istnieje wokół nas — z czego się składa i co się z tym dzieje.",
+      "presentations": [
+        {
+          "slug": "java-01-swiat-pl",
+          "why": "Obiekty w grze: rycerz, goblin i smok mają cechy i coś potrafią."
+        }
+      ],
       "concepts": [
         {
           "slug": "obiekt",
@@ -547,9 +595,15 @@
       "group": "z-czego-jest-swiat",
       "icon": "🔢",
       "title": "Własności i liczby",
-      "color": "#3498db",
+      "color": "#1f78c1",
       "colorDim": "#e4f0fb",
       "desc": "Jak opisujemy rzeczy za pomocą liczb i wartości.",
+      "presentations": [
+        {
+          "slug": "pixels-rgb-pl",
+          "why": "Kolor jako liczby od 0 do 255, czyli przykład zmiany w porcjach."
+        }
+      ],
       "concepts": [
         {
           "slug": "liczba",
@@ -603,9 +657,27 @@
       "group": "z-czego-jest-swiat",
       "icon": "💾",
       "title": "Dane i kodowanie",
-      "color": "#455a64",
-      "colorDim": "#eceff1",
+      "color": "#c2305f",
+      "colorDim": "#fde8ee",
       "desc": "Jak komputer zapisuje liczby, tekst i obraz.",
+      "presentations": [
+        {
+          "slug": "binary-code-pl",
+          "why": "Bity jak żarówki, liczenie zerami i jedynkami."
+        },
+        {
+          "slug": "ascii-text-pl",
+          "why": "Każda litera ma swój numer. Zakoduj i odczytaj wiadomość."
+        },
+        {
+          "slug": "pixels-rgb-pl",
+          "why": "Jak z liczb powstają kolory i obrazy."
+        },
+        {
+          "slug": "pikselki-pl",
+          "why": "Rysowanie z małych kwadratów, dla najmłodszych."
+        }
+      ],
       "concepts": [
         {
           "slug": "bit",
@@ -677,8 +749,8 @@
       "group": "co-sie-dzieje",
       "icon": "🔌",
       "title": "Oddziaływania i wpływ",
-      "color": "#e67e22",
-      "colorDim": "#fef0e0",
+      "color": "#c8480c",
+      "colorDim": "#fdeee3",
       "desc": "Jak rzeczy wpływają na siebie — nawet na odległość.",
       "concepts": [
         {
@@ -736,6 +808,12 @@
       "color": "#e74c3c",
       "colorDim": "#fde8e8",
       "desc": "Świat działa według zasad. Jak je rozpoznać?",
+      "presentations": [
+        {
+          "slug": "mini-szachy-bloki-pl",
+          "why": "Zasady gry zamienione na bloki: kto, kiedy i jak może się ruszyć."
+        }
+      ],
       "concepts": [
         {
           "slug": "regula",
@@ -783,6 +861,12 @@
       "color": "#00bcd4",
       "colorDim": "#e0f7fa",
       "desc": "Jak rzeczy się zmieniają w czasie.",
+      "presentations": [
+        {
+          "slug": "java-03-silnik-pl",
+          "why": "Pętla gry: wejście, zmiana, rysowanie. I tak 60 razy na sekundę."
+        }
+      ],
       "concepts": [
         {
           "slug": "przeplyw",
@@ -913,6 +997,16 @@
       "color": "#1abc9c",
       "colorDim": "#e0f7f0",
       "desc": "Jak rzeczy się organizują w większe całości.",
+      "presentations": [
+        {
+          "slug": "czesci-komputera-pl",
+          "why": "Komputer jako system: co robi każda część."
+        },
+        {
+          "slug": "java-02-ekwipunek-pl",
+          "why": "Ekwipunek, przedmioty i crafting działają razem jako jeden system."
+        }
+      ],
       "concepts": [
         {
           "slug": "struktura",
@@ -969,6 +1063,12 @@
       "color": "#e91e63",
       "colorDim": "#fce4ec",
       "desc": "Jak rzeczy są ze sobą powiązane.",
+      "presentations": [
+        {
+          "slug": "jezyki-programowania-pl",
+          "why": "Sekcja „Chronologia”: który język wpłynął na który."
+        }
+      ],
       "concepts": [
         {
           "slug": "relacja",
@@ -1105,9 +1205,15 @@
       "group": "jak-poznajemy-swiat",
       "icon": "🧠",
       "title": "Modele i opisy",
-      "color": "#ff9800",
-      "colorDim": "#fff3e0",
+      "color": "#0277bd",
+      "colorDim": "#e1f3fc",
       "desc": "Jak opisujemy i rozumiemy świat.",
+      "presentations": [
+        {
+          "slug": "java-01-swiat-pl",
+          "why": "Klasa jako plan: opisuje tylko te cechy postaci, które są ważne w grze."
+        }
+      ],
       "concepts": [
         {
           "slug": "model",
@@ -1406,5 +1512,71 @@
       "I/O",
       "system"
     ]
+  },
+  "presentations": {
+    "algorytmy-pl": {
+      "title": "Krok po Kroku",
+      "level": "6-9 lat"
+    },
+    "wzorce-pl": {
+      "title": "Wzorce i Sekwencje",
+      "level": "6-9 lat"
+    },
+    "wlacz-wylacz-pl": {
+      "title": "Włącz / Wyłącz",
+      "level": "6-9 lat"
+    },
+    "pikselki-pl": {
+      "title": "Pikselki",
+      "level": "6-9 lat"
+    },
+    "czesci-komputera-pl": {
+      "title": "Części Komputera",
+      "level": "6-9 lat"
+    },
+    "logic-gates-pl": {
+      "title": "Bramki Logiczne",
+      "level": "9-12 lat"
+    },
+    "binary-code-pl": {
+      "title": "Kod Binarny",
+      "level": "9-12 lat"
+    },
+    "binary-arithmetic-pl": {
+      "title": "Arytmetyka Binarna",
+      "level": "9-12 lat"
+    },
+    "ascii-text-pl": {
+      "title": "Jak Komputer Przechowuje Tekst",
+      "level": "9-12 lat"
+    },
+    "pixels-rgb-pl": {
+      "title": "Od Bitów do Pikseli",
+      "level": "9-12 lat"
+    },
+    "mini-szachy-bloki-pl": {
+      "title": "Mini Szachy",
+      "level": "Scratch"
+    },
+    "java-01-swiat-pl": {
+      "title": "Stwórz Swój Świat",
+      "level": "Java"
+    },
+    "java-02-ekwipunek-pl": {
+      "title": "Ekwipunek Bohatera",
+      "level": "Java"
+    },
+    "java-03-silnik-pl": {
+      "title": "Silnik Gry",
+      "level": "Java"
+    },
+    "java-04-supermoc-pl": {
+      "title": "Supermoc Javy",
+      "level": "Java"
+    },
+    "jezyki-programowania-pl": {
+      "title": "Języki Programowania",
+      "level": "15-19 lat"
+    }
   }
 }

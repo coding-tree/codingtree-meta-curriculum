@@ -58,7 +58,6 @@ test("old addresses redirect to /fundamenty/dzialy/ and keep the concept link", 
 test("every section leads up to the list and to its neighbours, at the top and at the end", () => {
   content.sections.forEach((s, i) => {
     const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
-    assert.ok(html.includes('<a href="../">Działy</a>'), `${s.slug}: link up`);
     for (const kind of ["bar", "pager"]) {
       const nav = html.split(`<nav class="${kind}"`)[1].split("</nav>")[0];
       const links = [...nav.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
@@ -66,6 +65,21 @@ test("every section leads up to the list and to its neighbours, at the top and a
       assert.deepEqual(links, around.flatMap((t, n) => n === 1 ? [`../#${s.group}`] : t ? [`../${t.slug}/`] : []), `${s.slug}: ${kind}`);
     }
   });
+});
+
+test("sections link to their presentations", () => {
+  const used = new Set();
+  for (const s of content.sections) {
+    const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
+    const links = [...html.matchAll(/href="https:\/\/prez\.codingtree\.pl\/([^"]+)\.html"/g)].map((m) => m[1]);
+    assert.deepEqual(links, (s.presentations ?? []).map((p) => p.slug), s.slug);
+    assert.equal(html.includes('class="slides"'), links.length > 0, s.slug);
+    for (const { slug, why } of s.presentations ?? []) {
+      assert.ok(content.presentations[slug]?.title && content.presentations[slug].level && why, `${s.slug}: ${slug}`);
+      used.add(slug);
+    }
+  }
+  assert.deepEqual([...used].sort(), Object.keys(content.presentations).sort(), "every listed presentation is used");
 });
 
 test("a moved concept keeps its old link", () => {
@@ -85,7 +99,7 @@ test("code examples are Python or Scratch, not JavaScript", () => {
 });
 
 test("every page has the four tabs, each with its own address", () => {
-  const tabs = { "Strona główna": "", "Działy": "dzialy/", "Gry grupowe": "gry/", "Mini projekt": "projekt/" };
+  const tabs = { "Start": "", "Działy": "dzialy/", "Gry": "gry/", "Projekt": "projekt/" };
   for (const [path, html] of Object.entries(pages)) {
     if (html.includes("location.replace(")) continue;
     for (const [label, address] of Object.entries(tabs)) {

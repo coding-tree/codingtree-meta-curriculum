@@ -6,80 +6,104 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Procesy i zmiany — Fundamenty myślenia</title>
 <meta name="description" content="Jak rzeczy się zmieniają w czasie.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🔄 Procesy i zmiany</h1>
+<body style="--deep: #006978; --dim: #e0f7fa">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🔄</span>
+  <div>
+    <h1>Procesy i zmiany</h1>
     <p>Jak rzeczy się zmieniają w czasie.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../zasady-i-reguly/" aria-label="Poprzedni dział: Zasady i reguły"><span aria-hidden="true">←</span> <span class="name">Zasady i reguły</span></a>
+  <a class="prev" href="../zasady-i-reguly/" aria-label="Poprzedni dział: Zasady i reguły"><span class="arrow" aria-hidden="true">←</span> <span class="name">Zasady i reguły</span></a>
   <a class="all" href="../#co-sie-dzieje">Wszystkie działy</a>
-  <a class="next" href="../przypadek-i-szansa/" aria-label="Następny dział: Przypadek i szansa"><span aria-hidden="true">→</span> <span class="name">Przypadek i szansa</span></a>
+  <a class="next" href="../przypadek-i-szansa/" aria-label="Następny dział: Przypadek i szansa"><span class="arrow" aria-hidden="true">→</span> <span class="name">Przypadek i szansa</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #00bcd4; --dim: #e0f7fa">
+<div class="columns">
+<div class="concepts">
   <details id="przeplyw">
     <summary><h2>Przepływ</h2><span>Coś przemieszcza się z miejsca do miejsca. Woda płynie, prąd płynie, informacja płynie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Linia produkcyjna: surowiec → obróbka → produkt → sklep. Quest flow: NPC → zadanie → walka → nagroda.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Dane płyną przez program: input() → obliczenia → print(). Wpływają, zmieniają się i wypływają.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak 'przepływa' paczka z internetu do twoich drzwi?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Fabryka: kółko wchodzi z lewej → zmienia kolor → zmienia kształt → wychodzi z prawej.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Linia produkcyjna: surowiec → obróbka → produkt → sklep. Quest flow: NPC → zadanie → walka → nagroda.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Dane płyną przez program: input() → obliczenia → print(). Wpływają, zmieniają się i wypływają.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jak 'przepływa' paczka z internetu do twoich drzwi?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Fabryka: kółko wchodzi z lewej → zmienia kolor → zmienia kształt → wychodzi z prawej.</p></div>
     </div>
   </details>
   <details id="sygnal">
     <summary><h2>Sygnał</h2><span>Informacja wysłana z jednego miejsca do drugiego. 'Hej, coś się stało!'</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Powiadomienie na telefonie = sygnał. Dzwonek w szkole = sygnał. Mówi: REAGUJ!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Scratch blok 'nadaj wiadomość' wysyła sygnał, a 'kiedy otrzymam wiadomość' na niego czeka. Kliknięcie myszy to też sygnał.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Ile sygnałów odebrałeś w ciągu ostatniej godziny?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Spacja → duszek 1 wysyła komunikat → duszek 2 skacze → duszek 3 zmienia kolor. Łańcuch sygnałów!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Powiadomienie na telefonie = sygnał. Dzwonek w szkole = sygnał. Mówi: REAGUJ!</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W Scratch blok 'nadaj wiadomość' wysyła sygnał, a 'kiedy otrzymam wiadomość' na niego czeka. Kliknięcie myszy to też sygnał.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Ile sygnałów odebrałeś w ciągu ostatniej godziny?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Spacja → duszek 1 wysyła komunikat → duszek 2 skacze → duszek 3 zmienia kolor. Łańcuch sygnałów!</p></div>
     </div>
   </details>
   <details id="reakcja">
     <summary><h2>Reakcja</h2><span>Odpowiedź na sygnał lub zdarzenie. Coś się stało → coś innego się dzieje w odpowiedzi.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Piłka leci w twoją stronę → łapiesz ją. Wróg atakuje → blokujesz.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Scratch pod blok 'kiedy ten duszek kliknięty' wkładasz to, co ma się stać. Gra to mnóstwo par: sygnał → reakcja.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jaka jest twoja najszybsza reakcja? A najwolniejsza?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Gra na refleks: losowe kółko pojawia się — kliknij najszybciej! Mierz czas w ms.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Piłka leci w twoją stronę → łapiesz ją. Wróg atakuje → blokujesz.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W Scratch pod blok 'kiedy ten duszek kliknięty' wkładasz to, co ma się stać. Gra to mnóstwo par: sygnał → reakcja.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jaka jest twoja najszybsza reakcja? A najwolniejsza?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Gra na refleks: losowe kółko pojawia się — kliknij najszybciej! Mierz czas w ms.</p></div>
     </div>
   </details>
   <details id="zmiana-w-czasie">
     <summary><h2>Zmiana w czasie</h2><span>Tu liczy się TEMPO: jak szybko coś się zmienia. Rzeczy rosną, maleją, przyspieszają i zwalniają. Eksplozja trwa chwilę, rdzewienie lata.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Timelapse: kwiat kwitnie w 10 sekund, a normalnie trwa to dni. Zmiana jest ta sama, inne jest tempo.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Animacja w Scratch: 'zawsze', a w środku 'następny kostium' i 'czekaj 0.1 sekundy'. Co chwilę zmienia się jedna mała rzecz.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Co zmienia się szybko (mrugnięcie: 0.3s)? Co wolno (góry: mm/rok)?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wykres życia rośliny: ziarno → kiełek → roślina → kwiat → owoc. Animuj wzrost.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Timelapse: kwiat kwitnie w 10 sekund, a normalnie trwa to dni. Zmiana jest ta sama, inne jest tempo.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Animacja w Scratch: 'zawsze', a w środku 'następny kostium' i 'czekaj 0.1 sekundy'. Co chwilę zmienia się jedna mała rzecz.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Co zmienia się szybko (mrugnięcie: 0.3s)? Co wolno (góry: mm/rok)?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Wykres życia rośliny: ziarno → kiełek → roślina → kwiat → owoc. Animuj wzrost.</p></div>
     </div>
   </details>
   <details id="wejscie-wyjscie">
     <summary><h2>Wejście / Wyjście (I/O)</h2><span>Wejście to co wpada do systemu. Wyjście to co wychodzi. Każdy system ma oba.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Ty: wejście = jedzenie, powietrze, informacje. Wyjście = energia, ruchy, słowa.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Input: klawiatura, mysz. Output: ekran, głośnik. input() → przetwarzanie → print().</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie wejścia i wyjścia ma pralka? A szkoła?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Czarna skrzynka: program przyjmuje liczbę, zwraca wynik. Kolega zgaduje CO robi twój program!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Ty: wejście = jedzenie, powietrze, informacje. Wyjście = energia, ruchy, słowa.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Input: klawiatura, mysz. Output: ekran, głośnik. input() → przetwarzanie → print().</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jakie wejścia i wyjścia ma pralka? A szkoła?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Czarna skrzynka: program przyjmuje liczbę, zwraca wynik. Kolega zgaduje CO robi twój program!</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/java-03-silnik-pl.html" target="_blank" rel="noopener">Silnik Gry<span class="hidden"> (nowa karta)</span></a>
+      <p>Pętla gry: wejście, zmiana, rysowanie. I tak 60 razy na sekundę.</p>
+      <span class="level">Java</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Co się dzieje i dlaczego</h2>
+  <ul>
+    <li><a href="../oddzialywania-i-wplyw/"><span aria-hidden="true">🔌</span> Oddziaływania i wpływ</a></li>
+    <li><a href="../zasady-i-reguly/"><span aria-hidden="true">📐</span> Zasady i reguły</a></li>
+    <li><a href="../przypadek-i-szansa/"><span aria-hidden="true">🎲</span> Przypadek i szansa</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../zasady-i-reguly/" aria-label="Poprzedni dział: Zasady i reguły"><span aria-hidden="true">←</span> <span class="name">Zasady i reguły</span></a>
+  <a class="prev" href="../zasady-i-reguly/" aria-label="Poprzedni dział: Zasady i reguły"><span class="arrow" aria-hidden="true">←</span> <span class="name">Zasady i reguły</span></a>
   <a class="all" href="../#co-sie-dzieje">Wszystkie działy</a>
-  <a class="next" href="../przypadek-i-szansa/" aria-label="Następny dział: Przypadek i szansa"><span aria-hidden="true">→</span> <span class="name">Przypadek i szansa</span></a>
+  <a class="next" href="../przypadek-i-szansa/" aria-label="Następny dział: Przypadek i szansa"><span class="arrow" aria-hidden="true">→</span> <span class="name">Przypadek i szansa</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

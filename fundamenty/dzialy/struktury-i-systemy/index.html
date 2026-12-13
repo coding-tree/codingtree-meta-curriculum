@@ -6,80 +6,106 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Struktury i systemy — Fundamenty myślenia</title>
 <meta name="description" content="Jak rzeczy się organizują w większe całości.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🧩 Struktury i systemy</h1>
+<body style="--deep: #0d6e5c; --dim: #e0f7f0">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🧩</span>
+  <div>
+    <h1>Struktury i systemy</h1>
     <p>Jak rzeczy się organizują w większe całości.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">2 prezentacje</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../przypadek-i-szansa/" aria-label="Poprzedni dział: Przypadek i szansa"><span aria-hidden="true">←</span> <span class="name">Przypadek i szansa</span></a>
+  <a class="prev" href="../przypadek-i-szansa/" aria-label="Poprzedni dział: Przypadek i szansa"><span class="arrow" aria-hidden="true">←</span> <span class="name">Przypadek i szansa</span></a>
   <a class="all" href="../#jak-dzialaja-calosci">Wszystkie działy</a>
-  <a class="next" href="../relacje-i-sieci/" aria-label="Następny dział: Relacje i sieci"><span aria-hidden="true">→</span> <span class="name">Relacje i sieci</span></a>
+  <a class="next" href="../relacje-i-sieci/" aria-label="Następny dział: Relacje i sieci"><span class="arrow" aria-hidden="true">→</span> <span class="name">Relacje i sieci</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #1abc9c; --dim: #e0f7f0">
+<div class="columns">
+<div class="concepts">
   <details id="struktura">
     <summary><h2>Struktura</h2><span>Sposób, w jaki części są ułożone. Ten sam materiał w różnej strukturze = zupełnie inna rzecz.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Te same klocki LEGO ułożone inaczej = dom lub samochód. Struktura to instrukcja budowy.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Lista ['Jan', 12] i słownik {'imię': 'Jan', 'wiek': 12} — te same dane, inna struktura.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Grafit z ołówka i diament są z tych samych atomów węgla! Dlaczego są tak różne? (Struktura!)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>2 budowle z tych samych 10 kwadratów: wieżę i most. Ta sama ilość — inna funkcja.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Te same klocki LEGO ułożone inaczej = dom lub samochód. Struktura to instrukcja budowy.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Lista ['Jan', 12] i słownik {'imię': 'Jan', 'wiek': 12} — te same dane, inna struktura.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Grafit z ołówka i diament są z tych samych atomów węgla! Dlaczego są tak różne? (Struktura!)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>2 budowle z tych samych 10 kwadratów: wieżę i most. Ta sama ilość — inna funkcja.</p></div>
     </div>
   </details>
   <details id="system">
     <summary><h2>System</h2><span>Grupa rzeczy współpracujących razem. Jeden element sam niewiele może.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Drużyna: tank, healer, DPS — każdy robi co innego, razem pokonują bossa.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Gra online: program na telefonie, serwer i zapisane wyniki. Usuń jedną część i całość przestaje działać.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Twoje ciało to system. Jakie podsystemy masz? Co jeśli jeden przestanie działać?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Ekosystem: trawa rośnie, króliki jedzą trawę, lisy jedzą króliki. Obserwuj równowagę!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Drużyna: tank, healer, DPS — każdy robi co innego, razem pokonują bossa.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Gra online: program na telefonie, serwer i zapisane wyniki. Usuń jedną część i całość przestaje działać.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Twoje ciało to system. Jakie podsystemy masz? Co jeśli jeden przestanie działać?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Ekosystem: trawa rośnie, króliki jedzą trawę, lisy jedzą króliki. Obserwuj równowagę!</p></div>
     </div>
   </details>
   <details id="stan">
     <summary><h2>Stan</h2><span>Opis tego, jak coś wygląda TERAZ. Jak zdjęcie — zamrożony moment.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Save game = zapisany stan. Pozycja, HP, ekwipunek, pora dnia — wszystko w jednym 'zdjęciu'.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Stan programu to wartości wszystkich zmiennych w tej chwili: zycia = 2, poziom = 5, pauza = False. Zmień jedną i gra jest w innym stanie.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jaki jest twój 'stan' teraz? Ile zmiennych potrzebujesz, żeby go opisać?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Sygnalizator: CZERWONY → CZERWONY + ŻÓŁTY → ZIELONY → ŻÓŁTY → CZERWONY. Zmiana co 3s. Maszyna stanów!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Save game = zapisany stan. Pozycja, HP, ekwipunek, pora dnia — wszystko w jednym 'zdjęciu'.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Stan programu to wartości wszystkich zmiennych w tej chwili: zycia = 2, poziom = 5, pauza = False. Zmień jedną i gra jest w innym stanie.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jaki jest twój 'stan' teraz? Ile zmiennych potrzebujesz, żeby go opisać?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Sygnalizator: CZERWONY → CZERWONY + ŻÓŁTY → ZIELONY → ŻÓŁTY → CZERWONY. Zmiana co 3s. Maszyna stanów!</p></div>
     </div>
   </details>
   <details id="konfiguracja">
     <summary><h2>Konfiguracja</h2><span>Konkretny układ elementów systemu. Zmiana konfiguracji = system działa inaczej, te same części.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Ustawienia gry: grafika niska/wysoka. Ta sama gra, inna konfiguracja — wygląda inaczej.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>ustawienia = {'tryb': 'łatwy', 'dźwięk': True, 'język': 'PL'}. Zmieniasz jedną wartość i gra zachowuje się inaczej.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak zmieniłbyś konfigurację pokoju, żeby lepiej się uczyć? Nie dodając nic nowego!</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Gra z 3 suwakami: prędkość, grawitacja, rozmiar postaci. Zmiana suwaków → gra się zmienia na żywo.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Ustawienia gry: grafika niska/wysoka. Ta sama gra, inna konfiguracja — wygląda inaczej.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>ustawienia = {'tryb': 'łatwy', 'dźwięk': True, 'język': 'PL'}. Zmieniasz jedną wartość i gra zachowuje się inaczej.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jak zmieniłbyś konfigurację pokoju, żeby lepiej się uczyć? Nie dodając nic nowego!</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Gra z 3 suwakami: prędkość, grawitacja, rozmiar postaci. Zmiana suwaków → gra się zmienia na żywo.</p></div>
     </div>
   </details>
   <details id="organizacja">
     <summary><h2>Organizacja</h2><span>Sposób porządkowania elementów, żeby system działał sprawnie. Dobra organizacja = mniej chaosu.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Inventory posortowane wg typu vs wszystko w stosie. Łatwiej znaleźć, co potrzebujesz.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Pliki w folderach vs 100 plików na pulpicie. Organizacja kodu = czytelność.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak jest zorganizowana szkoła? Co by się stało bez tej organizacji?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>20 losowych słów → posortuj na 4 kategorie (stwórz je sam!). Ćwiczenie organizacji danych.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Inventory posortowane wg typu vs wszystko w stosie. Łatwiej znaleźć, co potrzebujesz.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Pliki w folderach vs 100 plików na pulpicie. Organizacja kodu = czytelność.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jak jest zorganizowana szkoła? Co by się stało bez tej organizacji?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>20 losowych słów → posortuj na 4 kategorie (stwórz je sam!). Ćwiczenie organizacji danych.</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacje</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/czesci-komputera-pl.html" target="_blank" rel="noopener">Części Komputera<span class="hidden"> (nowa karta)</span></a>
+      <p>Komputer jako system: co robi każda część.</p>
+      <span class="level">6-9 lat</span></li>
+    <li><a href="https://prez.codingtree.pl/java-02-ekwipunek-pl.html" target="_blank" rel="noopener">Ekwipunek Bohatera<span class="hidden"> (nowa karta)</span></a>
+      <p>Ekwipunek, przedmioty i crafting działają razem jako jeden system.</p>
+      <span class="level">Java</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Jak działają całości</h2>
+  <ul>
+    <li><a href="../relacje-i-sieci/"><span aria-hidden="true">🕸️</span> Relacje i sieci</a></li>
+    <li><a href="../rownowaga-i-stabilnosc/"><span aria-hidden="true">⚖️</span> Równowaga i stabilność</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../przypadek-i-szansa/" aria-label="Poprzedni dział: Przypadek i szansa"><span aria-hidden="true">←</span> <span class="name">Przypadek i szansa</span></a>
+  <a class="prev" href="../przypadek-i-szansa/" aria-label="Poprzedni dział: Przypadek i szansa"><span class="arrow" aria-hidden="true">←</span> <span class="name">Przypadek i szansa</span></a>
   <a class="all" href="../#jak-dzialaja-calosci">Wszystkie działy</a>
-  <a class="next" href="../relacje-i-sieci/" aria-label="Następny dział: Relacje i sieci"><span aria-hidden="true">→</span> <span class="name">Relacje i sieci</span></a>
+  <a class="next" href="../relacje-i-sieci/" aria-label="Następny dział: Relacje i sieci"><span class="arrow" aria-hidden="true">→</span> <span class="name">Relacje i sieci</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

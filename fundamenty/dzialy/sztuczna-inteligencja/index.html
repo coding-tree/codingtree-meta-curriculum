@@ -6,98 +6,111 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sztuczna inteligencja — Fundamenty myślenia</title>
 <meta name="description" content="Jak maszyna uczy się z przykładów i dlaczego się myli.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🤖 Sztuczna inteligencja</h1>
+<body style="--deep: #4527a0; --dim: #ede7f6">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🤖</span>
+  <div>
+    <h1>Sztuczna inteligencja</h1>
     <p>Jak maszyna uczy się z przykładów i dlaczego się myli.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../jak-dziala-nauka/" aria-label="Poprzedni dział: Jak działa nauka"><span aria-hidden="true">←</span> <span class="name">Jak działa nauka</span></a>
+  <a class="prev" href="../jak-dziala-nauka/" aria-label="Poprzedni dział: Jak działa nauka"><span class="arrow" aria-hidden="true">←</span> <span class="name">Jak działa nauka</span></a>
   <a class="all" href="../#ludzie-i-komputery">Wszystkie działy</a>
-  <a class="next" href="../bezpieczenstwo-i-prywatnosc/" aria-label="Następny dział: Bezpieczeństwo i prywatność"><span aria-hidden="true">→</span> <span class="name">Bezpieczeństwo i prywatność</span></a>
+  <a class="next" href="../bezpieczenstwo-i-prywatnosc/" aria-label="Następny dział: Bezpieczeństwo i prywatność"><span class="arrow" aria-hidden="true">→</span> <span class="name">Bezpieczeństwo i prywatność</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #4527a0; --dim: #ede7f6">
+<div class="columns">
+<div class="concepts">
   <details id="uczenie-z-przykladow">
     <summary><h2>Uczenie z przykładów</h2><span>Zamiast pisać reguły, pokazujesz programowi mnóstwo przykładów. Sam szuka w nich wzorca. To uczenie maszynowe.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Nikt nie podaje małemu dziecku definicji kota. Pokazujesz koty i po pewnym czasie samo mówi: 'kot!'.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Zwykły program: JEŚLI ma wąsy I ogon, TO kot. Uczenie maszynowe: 1000 zdjęć z podpisem 'kot' i 1000 z podpisem 'nie kot'.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Spróbuj napisać regułę, po której komputer odróżni psa od kota na zdjęciu. Dlaczego to takie trudne?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wymyśl tajną regułę (np. 'rzeczy z metalu'). Pokazuj przykłady: pasuje / nie pasuje. Po ilu przykładach grupa ją odgadnie?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Nikt nie podaje małemu dziecku definicji kota. Pokazujesz koty i po pewnym czasie samo mówi: 'kot!'.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Zwykły program: JEŚLI ma wąsy I ogon, TO kot. Uczenie maszynowe: 1000 zdjęć z podpisem 'kot' i 1000 z podpisem 'nie kot'.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Spróbuj napisać regułę, po której komputer odróżni psa od kota na zdjęciu. Dlaczego to takie trudne?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Wymyśl tajną regułę (np. 'rzeczy z metalu'). Pokazuj przykłady: pasuje / nie pasuje. Po ilu przykładach grupa ją odgadnie?</p></div>
     </div>
   </details>
   <details id="dane-treningowe">
     <summary><h2>Dane treningowe</h2><span>Przykłady, na których uczy się program. Czego w nich nie było, tego zwykle nie umie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Trenujesz tylko rzuty wolne. W meczu trafia się rzut karny i nagle nie wiesz, co robić.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Program widział tylko psy na trawie. Pokazujesz psa na śniegu, a on się myli, bo nauczył się także trawy.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Program ma rozpoznawać pismo dzieci, a uczył się na piśmie dorosłych. Co pójdzie nie tak?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Z prowadzącym: nauczcie Teachable Machine odróżniać 2 przedmioty (nie twarze). Potem zmieńcie tło. Czy dalej działa?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Trenujesz tylko rzuty wolne. W meczu trafia się rzut karny i nagle nie wiesz, co robić.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Program widział tylko psy na trawie. Pokazujesz psa na śniegu, a on się myli, bo nauczył się także trawy.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Program ma rozpoznawać pismo dzieci, a uczył się na piśmie dorosłych. Co pójdzie nie tak?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Z prowadzącym: nauczcie Teachable Machine odróżniać 2 przedmioty (nie twarze). Potem zmieńcie tło. Czy dalej działa?</p></div>
     </div>
   </details>
   <details id="przewidywanie">
     <summary><h2>Przewidywanie</h2><span>AI nie wie na pewno. Wybiera odpowiedź, która najbardziej pasuje do tego, co widziała wcześniej.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Klawiatura w telefonie podpowiada następne słowo. Po 'dzień' pokaże 'dobry', bo tak ludzie zwykle piszą.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Wynik to często liczby: kot 92%, lis 6%, pies 2%. Program pokazuje tę największą. 92% to wciąż nie 100%.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dokończ: 'Dawno, dawno...'. Skąd znasz następne słowo? Czy na pewno tak musiało być?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz 10 zdań i zakryj ostatnie słowa. Grupa zgaduje. Które było łatwe, a które niemożliwe? Dlaczego?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Klawiatura w telefonie podpowiada następne słowo. Po 'dzień' pokaże 'dobry', bo tak ludzie zwykle piszą.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Wynik to często liczby: kot 92%, lis 6%, pies 2%. Program pokazuje tę największą. 92% to wciąż nie 100%.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Dokończ: 'Dawno, dawno...'. Skąd znasz następne słowo? Czy na pewno tak musiało być?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Napisz 10 zdań i zakryj ostatnie słowa. Grupa zgaduje. Które było łatwe, a które niemożliwe? Dlaczego?</p></div>
     </div>
   </details>
   <details id="pewna-siebie-pomylka">
     <summary><h2>Pewna siebie pomyłka</h2><span>AI potrafi podać zmyśloną odpowiedź tak samo gładko jak prawdziwą. Ładne zdanie to nie dowód.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Kolega, który zawsze odpowiada od razu i bez wahania. Brzmi mądrze, ale czasem po prostu zmyśla.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>AI może napisać kod z funkcją, która nie istnieje. Wygląda dobrze, dopóki go nie uruchomisz.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Po czym poznajesz, że ktoś naprawdę coś wie, a nie tylko pewnie mówi?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zagrajcie: każdy mówi 3 ciekawostki tym samym pewnym tonem, jedna jest zmyślona. Jak sprawdzić, która?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Kolega, który zawsze odpowiada od razu i bez wahania. Brzmi mądrze, ale czasem po prostu zmyśla.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>AI może napisać kod z funkcją, która nie istnieje. Wygląda dobrze, dopóki go nie uruchomisz.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Po czym poznajesz, że ktoś naprawdę coś wie, a nie tylko pewnie mówi?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zagrajcie: każdy mówi 3 ciekawostki tym samym pewnym tonem, jedna jest zmyślona. Jak sprawdzić, która?</p></div>
     </div>
   </details>
   <details id="stronniczosc-danych">
     <summary><h2>Stronniczość danych</h2><span>Gdy przykłady są jednostronne, program też będzie. Nie ze złości: powtarza to, co zobaczył.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Sędzia, który widział tylko jedną drużynę, uzna jej styl gry za jedyny dobry.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Program uczy się na zdjęciach lekarzy, prawie samych mężczyzn. Potem gorzej rozpoznaje lekarki.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Kto powinien sprawdzać, czy program traktuje wszystkich tak samo? Jak można to sprawdzić?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Narysujcie wszyscy 'naukowca', nie pokazując sobie kartek. Porównajcie rysunki. Czego nauczyłby się z nich program?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Sędzia, który widział tylko jedną drużynę, uzna jej styl gry za jedyny dobry.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Program uczy się na zdjęciach lekarzy, prawie samych mężczyzn. Potem gorzej rozpoznaje lekarki.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Kto powinien sprawdzać, czy program traktuje wszystkich tak samo? Jak można to sprawdzić?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Narysujcie wszyscy 'naukowca', nie pokazując sobie kartek. Porównajcie rysunki. Czego nauczyłby się z nich program?</p></div>
     </div>
   </details>
   <details id="polecenie">
     <summary><h2>Polecenie (prompt)</h2><span>To, co piszesz do AI. Im jaśniej powiesz, czego chcesz, dla kogo i w jakiej formie, tym lepsza odpowiedź.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Zamawiasz pizzę. 'Poproszę coś dobrego' i 'dużą margheritę bez oliwek' to dwa różne zamówienia.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Zamiast 'napisz grę': 'Wyjaśnij krok po kroku, jak w Scratch zrobić skok. Nie podawaj gotowego projektu'.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>O czym nie warto pisać do AI? (Podpowiedź: hasła, adres, sekrety twoje i kolegów.)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Jedna osoba ma prosty rysunek i pisze polecenie. Druga rysuje tylko z niego. Poprawcie polecenie i spróbujcie jeszcze raz.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Zamawiasz pizzę. 'Poproszę coś dobrego' i 'dużą margheritę bez oliwek' to dwa różne zamówienia.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Zamiast 'napisz grę': 'Wyjaśnij krok po kroku, jak w Scratch zrobić skok. Nie podawaj gotowego projektu'.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>O czym nie warto pisać do AI? (Podpowiedź: hasła, adres, sekrety twoje i kolegów.)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Jedna osoba ma prosty rysunek i pisze polecenie. Druga rysuje tylko z niego. Poprawcie polecenie i spróbujcie jeszcze raz.</p></div>
     </div>
   </details>
   <details id="sprawdzanie-odpowiedzi">
     <summary><h2>Sprawdzanie odpowiedzi</h2><span>AI pomaga, ale odpowiada człowiek. Zanim czegoś użyjesz, sprawdzasz: uruchamiasz, liczysz, szukasz drugiego źródła.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Nawigacja mówi 'skręć w prawo', a tam jest jezioro. Kierowca patrzy na drogę, nie tylko na ekran.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Kod od AI: przeczytaj każdą linię, uruchom, przetestuj. Nie umiesz wyjaśnić, co robi? Jeszcze nie jest twój.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>AI odrobiła za ciebie zadanie i dostajesz piątkę. Co zyskujesz, a czego nie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Prowadzący rozdaje 5 odpowiedzi 'od AI', 2 z błędem. Znajdźcie błędy i zapiszcie, skąd wiecie, że to błędy.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Nawigacja mówi 'skręć w prawo', a tam jest jezioro. Kierowca patrzy na drogę, nie tylko na ekran.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Kod od AI: przeczytaj każdą linię, uruchom, przetestuj. Nie umiesz wyjaśnić, co robi? Jeszcze nie jest twój.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>AI odrobiła za ciebie zadanie i dostajesz piątkę. Co zyskujesz, a czego nie?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Prowadzący rozdaje 5 odpowiedzi 'od AI', 2 z błędem. Znajdźcie błędy i zapiszcie, skąd wiecie, że to błędy.</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="siblings">
+  <h2>Ludzie i komputery</h2>
+  <ul>
+    <li><a href="../bezpieczenstwo-i-prywatnosc/"><span aria-hidden="true">🔐</span> Bezpieczeństwo i prywatność</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../jak-dziala-nauka/" aria-label="Poprzedni dział: Jak działa nauka"><span aria-hidden="true">←</span> <span class="name">Jak działa nauka</span></a>
+  <a class="prev" href="../jak-dziala-nauka/" aria-label="Poprzedni dział: Jak działa nauka"><span class="arrow" aria-hidden="true">←</span> <span class="name">Jak działa nauka</span></a>
   <a class="all" href="../#ludzie-i-komputery">Wszystkie działy</a>
-  <a class="next" href="../bezpieczenstwo-i-prywatnosc/" aria-label="Następny dział: Bezpieczeństwo i prywatność"><span aria-hidden="true">→</span> <span class="name">Bezpieczeństwo i prywatność</span></a>
+  <a class="next" href="../bezpieczenstwo-i-prywatnosc/" aria-label="Następny dział: Bezpieczeństwo i prywatność"><span class="arrow" aria-hidden="true">→</span> <span class="name">Bezpieczeństwo i prywatność</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

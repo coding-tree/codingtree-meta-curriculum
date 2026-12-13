@@ -40,6 +40,9 @@ albo pojęcia; jego zmiana psuje linki, które ktoś już dostał. Test
 Gdy przenosisz pojęcie do innego działu, dopisz mu `"movedFrom": "<stary dział>"`. Wtedy stary link do pojęcia dalej działa.
 Przykłady kodu piszemy w Pythonie albo w Scratchu.
 
+Prezentacje są na https://prez.codingtree.pl/. Ich tytuły i poziomy są w polu `presentations` pliku
+`tresc.json`, a każdy dział ma własną listę `presentations` z jednym zdaniem, co w prezentacji dotyczy tego działu.
+
 Starsze adresy działów (np. `/fundamenty/logika/`) przekierowują na nowe. Nie usuwaj ich, bo ktoś mógł już dostać taki link.
 
 ## Stopnie i moduły

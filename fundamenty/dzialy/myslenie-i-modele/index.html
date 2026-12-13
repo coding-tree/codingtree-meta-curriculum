@@ -6,80 +6,102 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Modele i opisy — Fundamenty myślenia</title>
 <meta name="description" content="Jak opisujemy i rozumiemy świat.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🧠 Modele i opisy</h1>
+<body style="--deep: #00639f; --dim: #e1f3fc">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🧠</span>
+  <div>
+    <h1>Modele i opisy</h1>
     <p>Jak opisujemy i rozumiemy świat.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../rownowaga-i-stabilnosc/" aria-label="Poprzedni dział: Równowaga i stabilność"><span aria-hidden="true">←</span> <span class="name">Równowaga i stabilność</span></a>
+  <a class="prev" href="../rownowaga-i-stabilnosc/" aria-label="Poprzedni dział: Równowaga i stabilność"><span class="arrow" aria-hidden="true">←</span> <span class="name">Równowaga i stabilność</span></a>
   <a class="all" href="../#jak-poznajemy-swiat">Wszystkie działy</a>
-  <a class="next" href="../jak-dziala-nauka/" aria-label="Następny dział: Jak działa nauka"><span aria-hidden="true">→</span> <span class="name">Jak działa nauka</span></a>
+  <a class="next" href="../jak-dziala-nauka/" aria-label="Następny dział: Jak działa nauka"><span class="arrow" aria-hidden="true">→</span> <span class="name">Jak działa nauka</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #ff9800; --dim: #fff3e0">
+<div class="columns">
+<div class="concepts">
   <details id="model">
     <summary><h2>Model</h2><span>Uproszczony opis czegoś. Mapa to model terenu — nie pokazuje każdego kamyka, ale pokazuje drogi.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Mapa w grze to model świata. Nie ma każdego drzewa — ma ważne punkty.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Klasa to model obiektu. Klasa 'Gracz' opisuje tylko cechy ważne w grze (HP, pozycja).</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Globus to model Ziemi. Co pomija? Czy istnieje idealny model?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Model pogody: 3 zmienne (temperatura, wiatr, chmury). Na ich podstawie duszek mówi prognozę.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Mapa w grze to model świata. Nie ma każdego drzewa — ma ważne punkty.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Klasa to model obiektu. Klasa 'Gracz' opisuje tylko cechy ważne w grze (HP, pozycja).</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Globus to model Ziemi. Co pomija? Czy istnieje idealny model?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Model pogody: 3 zmienne (temperatura, wiatr, chmury). Na ich podstawie duszek mówi prognozę.</p></div>
     </div>
   </details>
   <details id="opis">
     <summary><h2>Opis</h2><span>Powiedzenie, jakie coś jest, za pomocą słów lub liczb. Dokładny opis pozwala odtworzyć coś bez widzenia.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Opis postaci RPG: rasa, klasa, statystyki. Mając opis — odtworzysz postać na innym serwerze.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>gracz = {'imię': 'Ania', 'wiek': 13}. Słownik w Pythonie to opis, który rozumie komputer.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Opisz jabłko tak dokładnie, żeby ktoś kto go nie widział mógł je rozpoznać.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Jeden opisuje duszka (kolor, rozmiar, pozycja). Drugi tworzy go wg opisu. Porównajcie!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Opis postaci RPG: rasa, klasa, statystyki. Mając opis — odtworzysz postać na innym serwerze.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>gracz = {'imię': 'Ania', 'wiek': 13}. Słownik w Pythonie to opis, który rozumie komputer.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Opisz jabłko tak dokładnie, żeby ktoś kto go nie widział mógł je rozpoznać.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Jeden opisuje duszka (kolor, rozmiar, pozycja). Drugi tworzy go wg opisu. Porównajcie!</p></div>
     </div>
   </details>
   <details id="wyjasnienie">
     <summary><h2>Wyjaśnienie</h2><span>Powiedzenie DLACZEGO coś się dzieje. Opis = JAK jest, wyjaśnienie = DLACZEGO tak jest.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Opis: 'piłka spadła'. Wyjaśnienie: 'bo działa grawitacja'. Wyjaśnienie łączy przyczynę ze skutkiem.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Komentarz w kodzie: # Dodajemy 10, bo gracz złapał monetę. Mówi DLACZEGO, a nie tylko co.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego niebo jest niebieskie? Spróbuj WYJAŚNIĆ — nie opisać.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>5 linii kodu. Do każdej komentarz wyjaśniający DLACZEGO jest potrzebna.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Opis: 'piłka spadła'. Wyjaśnienie: 'bo działa grawitacja'. Wyjaśnienie łączy przyczynę ze skutkiem.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Komentarz w kodzie: # Dodajemy 10, bo gracz złapał monetę. Mówi DLACZEGO, a nie tylko co.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Dlaczego niebo jest niebieskie? Spróbuj WYJAŚNIĆ — nie opisać.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>5 linii kodu. Do każdej komentarz wyjaśniający DLACZEGO jest potrzebna.</p></div>
     </div>
   </details>
   <details id="obserwacja">
     <summary><h2>Obserwacja</h2><span>Celowe patrzenie, żeby się czegoś dowiedzieć. Obserwacja to początek nauki.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Replay w grze — oglądasz co poszło nie tak. Analizujesz, wyciągasz wnioski.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>print(wynik) pozwala obserwować program. Wyświetlasz wartości, żeby zobaczyć, co się dzieje w środku.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Obserwuj 1 minutę za oknem. Co zauważyłeś, czego normalnie byś nie dostrzegł?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Co sekundę zapisuj pozycję myszy (x,y). Po 30s wyświetl ślad ruchu. Obserwacja w danych!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Replay w grze — oglądasz co poszło nie tak. Analizujesz, wyciągasz wnioski.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>print(wynik) pozwala obserwować program. Wyświetlasz wartości, żeby zobaczyć, co się dzieje w środku.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Obserwuj 1 minutę za oknem. Co zauważyłeś, czego normalnie byś nie dostrzegł?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Co sekundę zapisuj pozycję myszy (x,y). Po 30s wyświetl ślad ruchu. Obserwacja w danych!</p></div>
     </div>
   </details>
   <details id="informacja">
     <summary><h2>Informacja</h2><span>Coś, co zmniejsza niepewność. 'Autobus o 15:30' — teraz WIESZ. Wcześniej nie wiedziałeś.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Fog of War: niezbadany teren = brak informacji. Zwiadowca odkrywa mapę = zdobywasz informację.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Dane = surowe fakty (42). Informacja = dane z kontekstem (Ania ma 42 pkt — najlepszy wynik!).</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy '1234' to informacja? A 'hasło to 1234'? Jaka różnica?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>10 pudełek, w jednym skarb. Pytania TAK/NIE. Ile pytań potrzeba, żeby znaleźć?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Fog of War: niezbadany teren = brak informacji. Zwiadowca odkrywa mapę = zdobywasz informację.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Dane = surowe fakty (42). Informacja = dane z kontekstem (Ania ma 42 pkt — najlepszy wynik!).</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy '1234' to informacja? A 'hasło to 1234'? Jaka różnica?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>10 pudełek, w jednym skarb. Pytania TAK/NIE. Ile pytań potrzeba, żeby znaleźć?</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/java-01-swiat-pl.html" target="_blank" rel="noopener">Stwórz Swój Świat<span class="hidden"> (nowa karta)</span></a>
+      <p>Klasa jako plan: opisuje tylko te cechy postaci, które są ważne w grze.</p>
+      <span class="level">Java</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Jak poznajemy świat</h2>
+  <ul>
+    <li><a href="../jak-dziala-nauka/"><span aria-hidden="true">🧭</span> Jak działa nauka</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../rownowaga-i-stabilnosc/" aria-label="Poprzedni dział: Równowaga i stabilność"><span aria-hidden="true">←</span> <span class="name">Równowaga i stabilność</span></a>
+  <a class="prev" href="../rownowaga-i-stabilnosc/" aria-label="Poprzedni dział: Równowaga i stabilność"><span class="arrow" aria-hidden="true">←</span> <span class="name">Równowaga i stabilność</span></a>
   <a class="all" href="../#jak-poznajemy-swiat">Wszystkie działy</a>
-  <a class="next" href="../jak-dziala-nauka/" aria-label="Następny dział: Jak działa nauka"><span aria-hidden="true">→</span> <span class="name">Jak działa nauka</span></a>
+  <a class="next" href="../jak-dziala-nauka/" aria-label="Następny dział: Jak działa nauka"><span class="arrow" aria-hidden="true">→</span> <span class="name">Jak działa nauka</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

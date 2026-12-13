@@ -6,35 +6,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mini projekt — Fundamenty myślenia</title>
 <meta name="description" content="Interaktywna symulacja — obiekty wpływają na siebie w zależności od odległości.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../">Fundamenty myślenia</a></p>
-    <h1>🚀 Symulacja 'Pole wpływu'</h1>
+<body style="--deep: #006e62; --dim: #e0f2f1">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../">Start</a>
+    <a href="../dzialy/">Działy</a>
+    <a href="../gry/">Gry</a>
+    <a href="../projekt/" aria-current="true">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🚀</span>
+  <div>
+    <h1>Symulacja 'Pole wpływu'</h1>
     <p>Interaktywna symulacja — obiekty wpływają na siebie w zależności od odległości.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../">Strona główna</a>
-      <a href="../dzialy/">Działy</a>
-      <a href="../gry/">Gry grupowe</a>
-      <a href="../projekt/" class="active" aria-current="true">Mini projekt</a>
-    </nav>
   </div>
-</header>
+</div></header>
 <main class="wrap">
-<section class="panel">
-  <ol>
-    <li>Stwórz 'Źródło' — nieruchomy duszek w centrum</li>
-    <li>10 'cząstek' (klonów) poruszających się losowo</li>
-    <li>POLE: bliżej niż 150px → przyciąganie</li>
-    <li>Suwak 'siła pola' (1-10) — im wyższa, tym mocniej ciągnie</li>
-    <li>Drugie Źródło, które ODPYCHA</li>
-    <li>Bonus: kolor cząstek zależny od odległości (zielony → żółty → czerwony)</li>
-  </ol>
+<ol class="steps">
+  <li>Stwórz 'Źródło' — nieruchomy duszek w centrum</li>
+  <li>10 'cząstek' (klonów) poruszających się losowo</li>
+  <li>POLE: bliżej niż 150px → przyciąganie</li>
+  <li>Suwak 'siła pola' (1-10) — im wyższa, tym mocniej ciągnie</li>
+  <li>Drugie Źródło, które ODPYCHA</li>
+  <li>Bonus: kolor cząstek zależny od odległości (zielony → żółty → czerwony)</li>
+</ol>
+<section class="used">
   <h2>Wykorzystane pojęcia</h2>
-  <p class="tags"><span>obiekt</span> <span>pole</span> <span>siła</span> <span>oddziaływanie</span> <span>źródło</span> <span>zmienna</span> <span>zależność</span> <span>I/O</span> <span>system</span></p>
+  <p>obiekt, pole, siła, oddziaływanie, źródło, zmienna, zależność, I/O, system</p>
 </section>
 </main>
 </body>
