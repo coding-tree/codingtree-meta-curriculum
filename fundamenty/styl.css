@@ -56,6 +56,15 @@ summary span { font-size: 15px; color: #5a5a7a; }
   .pager .all { grid-row: 2; grid-column: 1 / -1; justify-self: center; }
 }
 
+.slides { background: #fff; border: 2px solid #e8e4de; border-radius: 14px; padding: 12px 16px; margin-bottom: 14px; }
+.slides h2 { font-size: 16px; font-weight: 800; }
+.slides ul { list-style: none; }
+.slides li { padding: 8px 0 2px; }
+.slides a { color: #1a5fa8; font-size: 16px; font-weight: 700; }
+.slides .new { font-size: 13px; font-weight: 600; }
+.slides .level { display: inline-block; background: #eceff1; border-radius: 20px; padding: 1px 10px; font-size: 13px; font-weight: 700; }
+.slides p { font-size: 14px; color: #5a5a7a; line-height: 1.4; }
+
 .stack { display: flex; flex-direction: column; gap: 12px; }
 .panel { background: #fff; border: 1px solid #e8e4de; border-radius: 14px; padding: 16px 18px; font-size: 15px; }
 .panel h2 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }

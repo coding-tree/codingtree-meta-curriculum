@@ -68,6 +68,21 @@ test("every section leads up to the list and to its neighbours, at the top and a
   });
 });
 
+test("sections link to their presentations", () => {
+  const used = new Set();
+  for (const s of content.sections) {
+    const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
+    const links = [...html.matchAll(/href="https:\/\/prez\.codingtree\.pl\/([^"]+)\.html"/g)].map((m) => m[1]);
+    assert.deepEqual(links, (s.presentations ?? []).map((p) => p.slug), s.slug);
+    assert.equal(html.includes('class="slides"'), links.length > 0, s.slug);
+    for (const { slug, why } of s.presentations ?? []) {
+      assert.ok(content.presentations[slug]?.title && content.presentations[slug].level && why, `${s.slug}: ${slug}`);
+      used.add(slug);
+    }
+  }
+  assert.deepEqual([...used].sort(), Object.keys(content.presentations).sort(), "every listed presentation is used");
+});
+
 test("a moved concept keeps its old link", () => {
   const moved = content.sections.flatMap((s) => s.concepts.filter((c) => c.movedFrom).map((c) => [c.movedFrom, c.slug, s.slug]));
   assert.ok(moved.length > 0);

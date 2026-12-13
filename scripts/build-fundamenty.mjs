@@ -96,7 +96,7 @@ ${sections.filter((s) => s.group === g.slug).map((s) => `    <a class="card" hre
   });
 }
 
-function sectionPage(sections, i) {
+function sectionPage({ sections, presentations }, i) {
   const s = sections[i], prev = sections[i - 1], next = sections[i + 1];
   // Pojęcia przeniesione stąd do innego działu: stary link #pojęcie prowadzi na nowe miejsce.
   const moved = Object.fromEntries(sections.flatMap((t) => t.concepts.filter((c) => c.movedFrom === s.slug).map((c) => [c.slug, t.slug])));
@@ -109,6 +109,7 @@ function sectionPage(sections, i) {
   const links = `${step(prev, "prev", "Poprzedni")}
   ${list}
   ${step(next, "next", "Następny")}`;
+  const slides = s.presentations ?? [];
   return layout({
     up: [["Działy", "../"]],
     bar: `
@@ -116,7 +117,14 @@ function sectionPage(sections, i) {
   ${links}
 </div></nav>`,
     base: "../../", tab: "dzialy", title: `${s.title} — Fundamenty myślenia`, heading: `${s.icon} ${s.title}`, intro: s.desc,
-    body: `<div class="section" style="--c: ${s.color}; --dim: ${s.colorDim}">
+    body: `${slides.length ? `<section class="slides">
+  <h2>${slides.length > 1 ? "Prezentacje" : "Prezentacja"} do tego działu</h2>
+  <ul>
+${slides.map(({ slug, why }) => `    <li><a href="https://prez.codingtree.pl/${slug}.html" target="_blank" rel="noopener">${esc(presentations[slug].title)} <span class="new">(nowa karta)</span></a> <span class="level">${esc(presentations[slug].level)}</span>
+      <p>${esc(why)}</p></li>`).join("\n")}
+  </ul>
+</section>
+` : ""}<div class="section" style="--c: ${s.color}; --dim: ${s.colorDim}">
 ${s.concepts.map((c) => `  <details id="${c.slug}">
     <summary><h2>${esc(c.name)}</h2><span>${esc(c.explain)}</span></summary>
     <div class="boxes">
@@ -185,7 +193,7 @@ export function buildPages(content) {
     "fundamenty/index.html": mainPage(content),
     "fundamenty/dzialy/index.html": sectionsPage(content),
     ...Object.fromEntries(content.sections.flatMap((s, i) => [
-      [`fundamenty/dzialy/${s.slug}/index.html`, sectionPage(content.sections, i)],
+      [`fundamenty/dzialy/${s.slug}/index.html`, sectionPage(content, i)],
       [`fundamenty/${s.slug}/index.html`, redirectPage(`../dzialy/${s.slug}/`, s.title)],
     ])),
     "fundamenty/gry/index.html": gamesPage(content),
