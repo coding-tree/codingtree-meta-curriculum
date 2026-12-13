@@ -1,9 +1,13 @@
 // Otwarte pojęcie trafia do adresu (np. /fundamenty/dzialy/logika/#negacja),
 // a wejście z takiego linku od razu je otwiera.
 const items = [...document.querySelectorAll("details[id]")];
+// Pojęcia przeniesione do innego działu: { pojęcie: dział }
+const moved = JSON.parse(document.currentScript.dataset.moved || "{}");
 
 function openFromAddress() {
-  const item = document.getElementById(location.hash.slice(1));
+  const slug = location.hash.slice(1);
+  if (Object.hasOwn(moved, slug)) return location.replace(`../${moved[slug]}/#${slug}`);
+  const item = document.getElementById(slug);
   if (!items.includes(item)) return;
   item.open = true;
   item.scrollIntoView({ block: "start" });

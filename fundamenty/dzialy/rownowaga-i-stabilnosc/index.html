@@ -38,7 +38,7 @@
     <summary><h2>Homeostaza</h2><span>Zdolność systemu do utrzymywania stabilnych warunków wewnątrz, mimo zmian na zewnątrz. Ciało to robi non-stop!</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Termostat w domu: gdy jest zimno — włącza grzanie, gdy gorąco — wyłącza. Sam utrzymuje temperaturę. Twoje ciało działa tak samo — pot gdy gorąco, dreszcze gdy zimno.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Algorytm termostatu: if (temp &lt; 20) wlaczOgrzewanie(); if (temp &gt; 22) wylaczOgrzewanie(); Nieskończona pętla kontroli!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Termostat sprawdza w kółko: if temp &lt; 20: grzanie = True, a if temp &gt; 22: grzanie = False. Nieskończona pętla kontroli!</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego się pocisz gdy biegasz? Co by było, gdyby ciało nie umiało się chłodzić?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zaprogramuj 'inteligentny termostat': cel = 21°C. Temperatura losowo się zmienia. Program włącza/wyłącza grzanie. Wyświetlaj wykres temperatury w czasie.</p></div>
     </div>
@@ -47,7 +47,7 @@
     <summary><h2>Sprzężenie zwrotne (feedback)</h2><span>Gdy wynik działania wraca i wpływa na to samo działanie. Jak echo — efekt wraca do przyczyny.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Mikrofon zbliżony do głośnika: dźwięk → głośnik → mikrofon → głośnik → jeszcze głośniej → PISZCZENIE! To sprzężenie zwrotne dodatnie. Termostat to sprzężenie ujemne — hamuje zmianę.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Pętla z warunkiem: while (score &lt; 100) { score += bonus; if (score &gt; 80) bonus = bonus * 0.5; } — im bliżej celu, tym wolniej rośnie.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W pętli: wynik = wynik + (100 - wynik) * 0.1. Im bliżej 100, tym mniejszy krok, więc wynik rośnie coraz wolniej.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Kula śnieżna tocząc się po śniegu rośnie — im większa, tym więcej śniegu zbiera, tym szybciej rośnie. Jakie to sprzężenie? Gdzie się kończy?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę ginie z głodu populacja × populacja / 1000, więc im większy tłok, tym większa część (ujemne — stabilizacja). Zacznij od 10 królików. Porównaj wykresy!</p></div>
     </div>
@@ -56,7 +56,7 @@
     <summary><h2>Feedback ujemny (stabilizujący)</h2><span>Gdy system SAM SIĘ HAMUJE — zbyt duża zmiana w jedną stronę wywołuje przeciwdziałanie. To jest klucz do stabilności!</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Jadąc rowerem: przechylasz się w lewo → automatycznie skręcasz kierownicę w lewo → prostujesz się. Nie myślisz o tym — ciało samo koryguje!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Autopilot: if (samolot_za_wysoko) silnik_mniej(); if (samolot_za_nisko) silnik_wiecej(); Ciągła korekta w obie strony.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Autopilot w pętli: if wysokosc &gt; cel: moc = moc - 1, a if wysokosc &lt; cel: moc = moc + 1. Ciągła korekta w obie strony.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>W klasie jest za głośno → nauczyciel ucisza → jest cicho → uczniowie znów gadają → znów głośno... Czy to się kiedyś zatrzyma?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Duszek porusza się w stronę kursora myszy, ale im bliżej, tym wolniej (prędkość = odległość / 10). Nigdy nie 'przeskakuje' — gładko zwalnia. To feedback ujemny w akcji!</p></div>
     </div>
@@ -65,7 +65,7 @@
     <summary><h2>Feedback dodatni (wzmacniający)</h2><span>Gdy zmiana WZMACNIA SAMĄ SIEBIE — coraz szybciej, coraz więcej, aż do eksplozji lub załamania. Brak hamulca!</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Wirusowy filmik na TikToku: 10 osób udostępnia → 100 widzi → 50 udostępnia → 5000 widzi → VIRAL! Każde udostępnienie przyspiesza kolejne.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>followers = followers * 1.1 co dzień. Zaczyna się od 100. Po 30 dniach? Po 100 dniach? Wzrost wykładniczy — zaskakująco szybki!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>obserwujacy = obserwujacy * 1.1 raz dziennie. Zaczyna się od 100. Ile po 30 dniach? A po 100? Wzrost wykładniczy jest zaskakująco szybki!</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Panika w tłumie: ktoś krzyczy → inni się boją → więcej krzyczy → więcej paniki. Jak przerwać takie sprzężenie?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Symulacja 'plotka': 1 duszek 'wie'. Co turę każdy 'wiedzący' mówi 2 losowym sąsiadom. Policz: ile tur do momentu gdy wiedzą wszyscy (z 50)?</p></div>
     </div>
@@ -74,7 +74,7 @@
     <summary><h2>Punkt krytyczny (tipping point)</h2><span>Moment, w którym mała zmiana powoduje ogromny efekt. Jak ostatnia kropla, która przelewa szklankę.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Jenga: wyciągasz klocek po klocku — wieża stoi. Aż jeden klocek — BUM! Ten jeden klocek to punkt krytyczny. System nie wraca do normy.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if (stres &gt; 99) { system_crash(); } — system działa pod obciążeniem, ale jest granica. Jeden request za dużo i serwer pada.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if gracze &gt; 100: print('Serwer padł!'). Przy 100 graczach wszystko jeszcze działa. Jeden więcej i koniec.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Lód topi się przy 0°C. Przy -1°C jest zamrożony, przy +1°C jest wodą. Mała zmiana (2 stopnie!) — ogromna różnica. Jakie inne 'tipping points' znasz?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Symulacja: stos klocków (liczba 0-100). Co sekundę losowo dodaje się 0-3. Gdy osiągnie 100 → 'zawalenie' (reset do 0 + animacja). Dodaj alarm przy 80!</p></div>
     </div>
@@ -83,7 +83,7 @@
     <summary><h2>Oscylacja</h2><span>Wahanie w tę i z powrotem wokół punktu równowagi. Jak wahadło — nie stoi w miejscu, ale ciągle wraca do środka.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Huśtawka: leci w przód, potem w tył, potem znów w przód — waha się wokół środka. Dzień i noc, pory roku, oddychanie — wszystko oscyluje!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>x = 50 + Math.sin(czas) * 30 — pozycja waha się między 20 a 80, zawsze wracając do 50. Sinusoida to królowa oscylacji!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>x = 50 + math.sin(czas) * 30. Pozycja waha się między 20 a 80 i ciągle wraca do 50. Sinusoida to królowa oscylacji!</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Twój głód oscyluje: rośnie → jesz → spada → znów rośnie. Czy kiedykolwiek jest dokładnie 'zero głodu'? Czy raczej zawsze się waha?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Duszek porusza się sinusoidalnie (x = sin(czas), y = cos(czas)). Zmień częstotliwość suwakiem. Szybko / wolno. Dodaj ślad — rysuje okrąg!</p></div>
     </div>
@@ -92,7 +92,7 @@
     <summary><h2>Entropia (bałagan)</h2><span>Wszystko dąży do bałaganu, jeśli nic nie robisz. Pokój sam się nie posprząta. Lód sam się stopi. Porządek wymaga energii!</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Pokój: zostawiasz na tydzień → bałagan. Nigdy odwrotnie — bałagan nie zamienia się sam w porządek. W Minecrafcie: creeper wybucha = entropia rośnie!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Tablica posortowana [1,2,3,4,5]. Losowo zamieniaj elementy — szybko staje się [3,1,5,2,4]. Sortowanie (porządek) wymaga algorytmu (energii). Bałagan jest za darmo.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Posortowana lista [1,2,3,4,5]. Losowo zamieniaj elementy — szybko staje się [3,1,5,2,4]. Sortowanie (porządek) wymaga algorytmu (energii). Bałagan jest za darmo.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Dlaczego trzeba CIĄGLE sprzątać pokój? Dlaczego nie wystarczy posprzątać raz na zawsze?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Stwórz 20 duszków ładnie ustawionych w siatce. Przycisk 'entropia' — każdy przesuwa się losowo o 1-10px. Przycisk 'porządkuj' — wracają na miejsce (ale to zajmuje 3 sekundy pętli!).</p></div>
     </div>

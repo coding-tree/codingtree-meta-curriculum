@@ -37,6 +37,9 @@ nadpisze. Wygląd jest w `fundamenty/styl.css`. Pole `slug` to adres działu
 albo pojęcia; jego zmiana psuje linki, które ktoś już dostał. Test
 `scripts/fundamenty.test.mjs` sprawdza, czy strony są aktualne.
 
+Gdy przenosisz pojęcie do innego działu, dopisz mu `"movedFrom": "<stary dział>"`. Wtedy stary link do pojęcia dalej działa.
+Przykłady kodu piszemy w Pythonie albo w Scratchu.
+
 Starsze adresy działów (np. `/fundamenty/logika/`) przekierowują na nowe. Nie usuwaj ich, bo ktoś mógł już dostać taki link.
 
 ## Stopnie i moduły

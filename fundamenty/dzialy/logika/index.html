@@ -28,8 +28,8 @@
   <details id="prawda-falsz">
     <summary><h2>Prawda / Fałsz (Boolean)</h2><span>Każde stwierdzenie jest albo prawdziwe, albo fałszywe. Nie ma 'trochę prawdziwe'. To fundament logiki i programowania.</span></summary>
     <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Przełącznik światła: ON albo OFF. Drzwi: otwarte albo zamknięte. W grze: quest ukończony = true, nieukończony = false.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Boolean: true/false. Każdy warunek if zwraca true albo false. if (wiek &gt;= 18) → true = wpuść, false = nie wpuść.</p></div>
+      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Przełącznik światła: ON albo OFF. Drzwi: otwarte albo zamknięte. W grze: quest ukończony = True, nieukończony = False.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Pythonie to True albo False. Warunek wiek &gt;= 18 zawsze daje jedno z dwóch. if wiek &gt;= 18: print('Wchodzisz').</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>'Pada deszcz' — prawda czy fałsz? A 'ten film jest fajny' — czy to DA SIĘ określić jako prawdę/fałsz? Dlaczego nie?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz 10 stwierdzeń. Oznacz każde jako TRUE lub FALSE. Uwaga: 3 z nich muszą być takie, o które można się spierać — przedyskutujcie!</p></div>
     </div>
@@ -38,7 +38,7 @@
     <summary><h2>I / ORAZ (AND)</h2><span>Dwie rzeczy muszą być prawdziwe JEDNOCZEŚNIE. Jedziesz na wycieczkę JEŚLI masz zgodę rodziców I zapłaciłeś.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Boss w grze jest nietykalny DOPÓKI tarcza jest aktywna I jest w trybie ataku. Wystarczy, że wyłączysz JEDNO z nich, i już możesz go zranić!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if (hasKey == true AND door == closed) → otwórz drzwi. Obie rzeczy muszą być true.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if ma_klucz and drzwi == 'zamknięte': print('Otwieram'). Słowo 'and' znaczy ORAZ: obie rzeczy muszą być prawdą.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Żeby kupić bilet na film 16+: musisz mieć 16 lat I mieć pieniądze. Co jeśli masz jedno, ale nie drugie?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Stwórz 'zamek logiczny': drzwi otwierają się TYLKO gdy przycisk A jest wciśnięty I przycisk B jest wciśnięty jednocześnie.</p></div>
     </div>
@@ -47,7 +47,7 @@
     <summary><h2>LUB (OR)</h2><span>Wystarczy, że JEDNA z rzeczy jest prawdziwa. Idziesz do kina JEŚLI masz bilet LUB znasz kogoś, kto cię wpuści.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W grze dostajesz XP JEŚLI pokonasz wroga LUB ukończysz quest. Wystarczy jedno (ale oba też OK!).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if (keyPressed == 'W' OR keyPressed == 'ArrowUp') → idź do góry. Dwa sposoby na ten sam efekt.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if klawisz == 'w' or klawisz == 'góra': y = y + 10. Słowo 'or' znaczy LUB: dwa sposoby na ten sam efekt.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>'Mogę pójść do parku JEŚLI jest ładnie LUB mam parasol.' Kiedy NIE pójdziesz?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Alarm w Scratch: duszek krzyczy JEŚLI dotyka czerwonego LUB dotyka granicy ekranu. Przetestuj oba warunki osobno i razem.</p></div>
     </div>
@@ -56,16 +56,16 @@
     <summary><h2>NIE / NEGACJA (NOT)</h2><span>Odwrócenie prawdy. Jeśli coś jest prawdą, negacja czyni to fałszem. I odwrotnie.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Tryb niewidzialności w grze: NOT widoczny = niewidzialny. Odwracasz stan.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if (NOT gameOver) → kontynuuj grę. Dopóki gra NIE jest skończona — graj dalej.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>while not koniec_gry: graj(). Słowo 'not' znaczy NIE. Dopóki gra NIE jest skończona, graj dalej.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Zaprzecz: 'Wszystkie koty są czarne'. Czy wystarczy znaleźć jednego nieczarnego kota?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Przycisk pauzy w grze: kliknięcie zmienia pauza = NOT pauza. True staje się false, false staje się true. Zaimplementuj!</p></div>
+      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Przycisk pauzy w grze: kliknięcie zmienia pauza = not pauza. True staje się False, a False staje się True. Zaimplementuj!</p></div>
     </div>
   </details>
   <details id="warunek">
     <summary><h2>Warunek (IF / THEN)</h2><span>JEŚLI coś jest prawdą, TO zrób coś. Najbardziej fundamentalna konstrukcja w programowaniu i myśleniu.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>JEŚLI pada deszcz → weź parasol. JEŚLI wróg blisko → atakuj. JEŚLI głodny → jedz. Codziennie podejmujesz setki takich decyzji!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if (score &gt;= 100) { level_up(); } — JEŚLI wynik ≥ 100, TO awansuj na wyższy level.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if wynik &gt;= 100: poziom = poziom + 1. JEŚLI masz co najmniej 100 punktów, TO przechodzisz na wyższy poziom.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Ile decyzji 'JEŚLI/TO' podjąłeś dzisiaj rano? Spróbuj policzyć — będzie ich więcej niż myślisz!</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Stwórz chatbota w Scratch: JEŚLI użytkownik pisze 'cześć' → odpowiedz 'hej!', JEŚLI 'jak się masz' → 'dobrze!', W PRZECIWNYM RAZIE → 'nie rozumiem'.</p></div>
     </div>

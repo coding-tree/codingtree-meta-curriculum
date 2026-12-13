@@ -29,7 +29,7 @@
     <summary><h2>Aksjomat</h2><span>Zasada przyjęta na start, bez dowodu. Fundament, na którym budujesz resztę.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Reguły gry: 'wieża jeździ prosto' — nie udowadniasz, akceptujesz i grasz.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Założenia języka: 1+1=2, true != false. Przyjmujesz i budujesz na tym.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Reguły samego Pythona: True to nie False, a miejsca na liście liczymy od zera. Nikt tego nie dowodzi. Przyjmujesz i budujesz na tym programy.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie aksjomaty obowiązują w twojej klasie? Kto je ustalił?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wymyśl grę z 3 aksjomatami. Zagrajcie. Co gdyby zmienić jeden aksjomat?</p></div>
     </div>
@@ -38,7 +38,7 @@
     <summary><h2>Definicja</h2><span>Dokładne wyjaśnienie, co słowo znaczy. Bez definicji ludzie mówią o różnych rzeczach tym samym słowem.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>'Mob' w Minecrafcie = ruchoma istota. Na ulicy = co innego. Definicja mówi: w NASZEJ rozmowie to znaczy...</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>function = definicja zachowania. class = definicja obiektu. Definiujesz co coś JEST i ROBI.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>def skocz(): mówi, co znaczy 'skocz' w twoim programie. class Gracz: mówi, co ma i umie każdy gracz.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Zdefiniuj 'gra' tak, żeby każdy się zgodził. Trudne? Dlaczego?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz definicje 5 słów programistycznych własnymi słowami. Porównaj z kolegą.</p></div>
     </div>
@@ -47,7 +47,7 @@
     <summary><h2>Zbiór</h2><span>Kolekcja rzeczy, które łączy jakaś cecha. 'Liczby parzyste', 'uczniowie tej klasy'.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Inventory = zbiór przedmiotów. Friendlist = zbiór znajomych. Playlist = zbiór piosenek.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Tablica/lista: ['jabłko', 'banan']. Set w Pythonie: unikalny zbiór bez powtórzeń.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>owoce = {'jabłko', 'banan'} to zbiór (set). Dodasz jabłko drugi raz i nic się nie zmieni: w zbiorze nic się nie powtarza.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Do ilu zbiorów jednocześnie należysz? (uczniowie, Polacy, ludzie, ssaki...)</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>3 listy: owoce, warzywa, napoje. Losuj 10 produktów — przypisz do zbioru. Sprawdź!</p></div>
     </div>
@@ -56,7 +56,7 @@
     <summary><h2>Element</h2><span>Jedna rzecz w zbiorze. 'Jabłko' to element zbioru 'owoce'. Należy albo nie — nie ma 'trochę'.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Jeden item w inventory. Jeden piksel. Jeden gracz w drużynie.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>lista[0] — pierwszy element. lista.includes('jabłko') — czy jest w zbiorze?</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>'jabłko' in owoce pyta: czy jabłko jest w zbiorze? Odpowiedź to True albo False.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy 7 jest w zbiorze 'nieparzyste'? A 8?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Bramkarz: wpisz słowo → program sprawdza listę. Jest → wpuszcza, nie ma → blokuje.</p></div>
     </div>
@@ -65,7 +65,7 @@
     <summary><h2>Funkcja</h2><span>Maszyna: wejście → proces → wyjście. Wrzucasz jabłko → dostajesz sok.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Sokowirówka: WEJŚCIE (owoc) → PROCES (mielenie) → WYJŚCIE (sok). Zawsze tak samo.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>function podwoj(x) { return x*2 } — 5 → 10, 100 → 200. Przewidywalne!</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>def podwoj(x): return x * 2. Dla 5 zawsze wyjdzie 10, a dla 100 zawsze 200. Przewidywalne!</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie funkcje wykonujesz codziennie? Co jest wejściem i wyjściem?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>3 maszyny-funkcje: podwaja, dodaje 10, neguje. Połącz w łańcuch! Co wejdzie jako 5?</p></div>
     </div>
@@ -92,7 +92,7 @@
     <summary><h2>Wniosek</h2><span>Co wynika z tego, co wiemy. 'Pada' + 'wychodzę' → wniosek: 'zmokę'.</span></summary>
     <div class="boxes">
       <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Wróg ma 10 HP, twój atak = 15. Wniosek: pokonasz jednym ciosem.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if (HP &lt;= 0) → wniosek: postać nie żyje. Program wyciąga wnioski z danych.</p></div>
+      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if hp &lt;= 0: print('Koniec gry'). Program wyciąga wniosek z danych: nie ma życia, więc gra się kończy.</p></div>
       <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Temperatura = 35°C, brak chmur — jakie wnioski?</p></div>
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Detektyw: 3 fakty (mokra trawa, zamknięty parasol, suche buty). Program wyciąga wniosek!</p></div>
     </div>
@@ -106,21 +106,12 @@
       <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację.</p></div>
     </div>
   </details>
-  <details id="algorytm">
-    <summary><h2>Algorytm</h2><span>Przepis krok po kroku. Jasna instrukcja — każdy ją wykona i uzyska ten sam wynik.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Przepis na naleśniki: krok 1, 2, 3... Każdy dostaje naleśniki.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Każdy program to algorytm. Sortowanie, wyszukiwanie Google, GPS — algorytmy!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Algorytm 'mycie zębów' — ile kroków? Czy ktoś inny wykona go tak samo?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>W parach: algorytm 'kanapka' (10 kroków). Wymiana i DOSŁOWNE wykonanie. Co poszło nie tak?</p></div>
-    </div>
-  </details>
 </div>
 <nav class="pager" aria-label="Sąsiednie działy">
   <a href="../bledy-i-debugowanie/">← Błędy i debugowanie</a>
   <a href="../swiat-i-rzeczy/">Świat i rzeczy →</a>
 </nav>
-<script src="../../skrypt.js"></script>
+<script src="../../skrypt.js" data-moved="{&quot;algorytm&quot;:&quot;myslenie-komputacyjne&quot;}"></script>
 </main>
 </body>
 </html>
