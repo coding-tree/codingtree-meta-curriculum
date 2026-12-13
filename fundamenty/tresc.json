@@ -595,7 +595,7 @@
       "group": "z-czego-jest-swiat",
       "icon": "🔢",
       "title": "Własności i liczby",
-      "color": "#3498db",
+      "color": "#1f78c1",
       "colorDim": "#e4f0fb",
       "desc": "Jak opisujemy rzeczy za pomocą liczb i wartości.",
       "presentations": [
@@ -657,8 +657,8 @@
       "group": "z-czego-jest-swiat",
       "icon": "💾",
       "title": "Dane i kodowanie",
-      "color": "#455a64",
-      "colorDim": "#eceff1",
+      "color": "#c2305f",
+      "colorDim": "#fde8ee",
       "desc": "Jak komputer zapisuje liczby, tekst i obraz.",
       "presentations": [
         {
@@ -749,8 +749,8 @@
       "group": "co-sie-dzieje",
       "icon": "🔌",
       "title": "Oddziaływania i wpływ",
-      "color": "#e67e22",
-      "colorDim": "#fef0e0",
+      "color": "#c8480c",
+      "colorDim": "#fdeee3",
       "desc": "Jak rzeczy wpływają na siebie — nawet na odległość.",
       "concepts": [
         {
@@ -1205,8 +1205,8 @@
       "group": "jak-poznajemy-swiat",
       "icon": "🧠",
       "title": "Modele i opisy",
-      "color": "#ff9800",
-      "colorDim": "#fff3e0",
+      "color": "#0277bd",
+      "colorDim": "#e1f3fc",
       "desc": "Jak opisujemy i rozumiemy świat.",
       "presentations": [
         {

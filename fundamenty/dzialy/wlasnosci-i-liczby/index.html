@@ -6,87 +6,104 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Własności i liczby — Fundamenty myślenia</title>
 <meta name="description" content="Jak opisujemy rzeczy za pomocą liczb i wartości.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🔢 Własności i liczby</h1>
+<body style="--deep: #1864a2; --dim: #e4f0fb">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🔢</span>
+  <div>
+    <h1>Własności i liczby</h1>
     <p>Jak opisujemy rzeczy za pomocą liczb i wartości.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../budulec-swiata/" aria-label="Poprzedni dział: Budulec świata"><span aria-hidden="true">←</span> <span class="name">Budulec świata</span></a>
+  <a class="prev" href="../budulec-swiata/" aria-label="Poprzedni dział: Budulec świata"><span class="arrow" aria-hidden="true">←</span> <span class="name">Budulec świata</span></a>
   <a class="all" href="../#z-czego-jest-swiat">Wszystkie działy</a>
-  <a class="next" href="../dane-i-kodowanie/" aria-label="Następny dział: Dane i kodowanie"><span aria-hidden="true">→</span> <span class="name">Dane i kodowanie</span></a>
+  <a class="next" href="../dane-i-kodowanie/" aria-label="Następny dział: Dane i kodowanie"><span class="arrow" aria-hidden="true">→</span> <span class="name">Dane i kodowanie</span></a>
 </div></nav>
 <main class="wrap">
-<section class="slides">
-  <h2>Prezentacja do tego działu</h2>
-  <ul>
-    <li><a href="https://prez.codingtree.pl/pixels-rgb-pl.html" target="_blank" rel="noopener">Od Bitów do Pikseli <span class="new">(nowa karta)</span></a> <span class="level">9-12 lat</span>
-      <p>Kolor jako liczby od 0 do 255, czyli przykład zmiany w porcjach.</p></li>
-  </ul>
-</section>
-<div class="section" style="--c: #3498db; --dim: #e4f0fb">
+<div class="columns">
+<div class="concepts">
   <details id="liczba">
     <summary><h2>Liczba</h2><span>Sposób na opisanie 'ile' czegoś jest. Bez liczb nie opiszesz świata precyzyjnie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>HP: 85. Złoto: 1200. Level: 14. Każda liczba opisuje coś konkretnego w grze.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Programy ciągle liczą: x = 10, wynik = wynik + 1, if hp &lt;= 0...</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy istnieje coś, czego NIE da się opisać liczbą?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Karta postaci: duszek z 5 właściwościami liczbowymi (HP, atak, obrona, szybkość, szczęście).</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>HP: 85. Złoto: 1200. Level: 14. Każda liczba opisuje coś konkretnego w grze.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Programy ciągle liczą: x = 10, wynik = wynik + 1, if hp &lt;= 0...</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy istnieje coś, czego NIE da się opisać liczbą?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Karta postaci: duszek z 5 właściwościami liczbowymi (HP, atak, obrona, szybkość, szczęście).</p></div>
     </div>
   </details>
   <details id="wartosc">
     <summary><h2>Wartość</h2><span>Konkretna treść: liczba 12, tekst 'Ania', prawda albo fałsz. To ona jest w środku zmiennej.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Miecz ma atak 25. '25' to wartość. Po ulepszeniu atak ma inną wartość: 30.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>a = 5 i b = 5. Dwie zmienne, ale ta sama wartość, więc a == b daje True.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie 'wartości' opisują ciebie? (wzrost, wiek, kolor oczu...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Sklep: 3 przedmioty z ceną. Gracz kupuje → złoto maleje, ekwipunek rośnie.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Miecz ma atak 25. '25' to wartość. Po ulepszeniu atak ma inną wartość: 30.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>a = 5 i b = 5. Dwie zmienne, ale ta sama wartość, więc a == b daje True.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jakie 'wartości' opisują ciebie? (wzrost, wiek, kolor oczu...)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Sklep: 3 przedmioty z ceną. Gracz kupuje → złoto maleje, ekwipunek rośnie.</p></div>
     </div>
   </details>
   <details id="zmienna">
     <summary><h2>Zmienna</h2><span>Pudełko z etykietą, do którego wkładasz wartość. Możesz zmienić zawartość, etykieta zostaje.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Szafka z twoim nazwiskiem. Dziś kurtka, jutro plecak. Szafka ta sama, zawartość inna.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>temperatura = 22, a potem temperatura = temperatura - 4. Nazwa ta sama, w środku jest już 18. Dlatego 'zmienna'!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie zmienne zmieniają się w ciągu dnia? (głód, temperatura, bateria telefonu...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>3 zmienne: głód, energia, radość. Co sekundę głód rośnie, energia maleje. 'Jedz' → głód -20, energia +10.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Szafka z twoim nazwiskiem. Dziś kurtka, jutro plecak. Szafka ta sama, zawartość inna.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>temperatura = 22, a potem temperatura = temperatura - 4. Nazwa ta sama, w środku jest już 18. Dlatego 'zmienna'!</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jakie zmienne zmieniają się w ciągu dnia? (głód, temperatura, bateria telefonu...)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>3 zmienne: głód, energia, radość. Co sekundę głód rośnie, energia maleje. 'Jedz' → głód -20, energia +10.</p></div>
     </div>
   </details>
   <details id="kwantyzacja">
     <summary><h2>Kwantyzacja (porcje)</h2><span>Niektóre rzeczy istnieją tylko w całych porcjach i można je LICZYĆ: 1, 2, 3. Jest 1 grosz, ale nie ma monety pół grosza.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Ekwipunek w Minecrafcie ma 36 miejsc. Możesz zająć 1, 2 albo 3, ale nie 2.5 miejsca. Miejsca są 'skwantyzowane'.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Pythonie int to liczby całkowite (1, 2, 3), a float to liczby z ułamkiem (2.5). int(2.9) ucina resztę i zostaje 2.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy możesz kupić pół jajka? A pół litra mleka? Dlaczego jedno tak, a drugie nie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Suwak 0-100 (ciągły). Obok wersja zaokrąglona do 10. Pokaż różnicę wizualnie.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Ekwipunek w Minecrafcie ma 36 miejsc. Możesz zająć 1, 2 albo 3, ale nie 2.5 miejsca. Miejsca są 'skwantyzowane'.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W Pythonie int to liczby całkowite (1, 2, 3), a float to liczby z ułamkiem (2.5). int(2.9) ucina resztę i zostaje 2.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy możesz kupić pół jajka? A pół litra mleka? Dlaczego jedno tak, a drugie nie?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Suwak 0-100 (ciągły). Obok wersja zaokrąglona do 10. Pokaż różnicę wizualnie.</p></div>
     </div>
   </details>
   <details id="ciaglosc-vs-porcje">
     <summary><h2>Ciągłość vs porcje</h2><span>Dwa sposoby zmieniania się: płynnie (temperatura) albo skokowo (piętro w budynku). Porcje się LICZY, a ciągłe rzeczy się MIERZY.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Rampa vs schody. Rampa = ciągłość. Schody = porcje (tylko konkretne poziomy).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Animacja 60fps = wygląda ciągle, ale to 60 osobnych klatek! Komputer udaje ciągłość porcjami.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czas płynie ciągle czy w porcjach? A film? (24 klatki/s!)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Dwa duszki z A do B. Jeden płynnie (+1px/klatkę). Drugi skacze co 0.5s o 30px. Który naturalniejszy?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Rampa vs schody. Rampa = ciągłość. Schody = porcje (tylko konkretne poziomy).</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Animacja 60fps = wygląda ciągle, ale to 60 osobnych klatek! Komputer udaje ciągłość porcjami.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czas płynie ciągle czy w porcjach? A film? (24 klatki/s!)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Dwa duszki z A do B. Jeden płynnie (+1px/klatkę). Drugi skacze co 0.5s o 30px. Który naturalniejszy?</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/pixels-rgb-pl.html" target="_blank" rel="noopener">Od Bitów do Pikseli<span class="hidden"> (nowa karta)</span></a>
+      <p>Kolor jako liczby od 0 do 255, czyli przykład zmiany w porcjach.</p>
+      <span class="level">9-12 lat</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Z czego jest świat</h2>
+  <ul>
+    <li><a href="../swiat-i-rzeczy/"><span aria-hidden="true">🌍</span> Świat i rzeczy</a></li>
+    <li><a href="../budulec-swiata/"><span aria-hidden="true">⚛️</span> Budulec świata</a></li>
+    <li><a href="../dane-i-kodowanie/"><span aria-hidden="true">💾</span> Dane i kodowanie</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../budulec-swiata/" aria-label="Poprzedni dział: Budulec świata"><span aria-hidden="true">←</span> <span class="name">Budulec świata</span></a>
+  <a class="prev" href="../budulec-swiata/" aria-label="Poprzedni dział: Budulec świata"><span class="arrow" aria-hidden="true">←</span> <span class="name">Budulec świata</span></a>
   <a class="all" href="../#z-czego-jest-swiat">Wszystkie działy</a>
-  <a class="next" href="../dane-i-kodowanie/" aria-label="Następny dział: Dane i kodowanie"><span aria-hidden="true">→</span> <span class="name">Dane i kodowanie</span></a>
+  <a class="next" href="../dane-i-kodowanie/" aria-label="Następny dział: Dane i kodowanie"><span class="arrow" aria-hidden="true">→</span> <span class="name">Dane i kodowanie</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

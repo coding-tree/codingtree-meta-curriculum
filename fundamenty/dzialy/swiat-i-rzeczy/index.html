@@ -6,87 +6,104 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Świat i rzeczy — Fundamenty myślenia</title>
 <meta name="description" content="Wszystko, co istnieje wokół nas — z czego się składa i co się z tym dzieje.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🌍 Świat i rzeczy</h1>
+<body style="--deep: #156e3b; --dim: #e8f8f0">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🌍</span>
+  <div>
+    <h1>Świat i rzeczy</h1>
     <p>Wszystko, co istnieje wokół nas — z czego się składa i co się z tym dzieje.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../myslenie-matematyczne/" aria-label="Poprzedni dział: Myślenie matematyczne"><span aria-hidden="true">←</span> <span class="name">Myślenie matematyczne</span></a>
+  <a class="prev" href="../myslenie-matematyczne/" aria-label="Poprzedni dział: Myślenie matematyczne"><span class="arrow" aria-hidden="true">←</span> <span class="name">Myślenie matematyczne</span></a>
   <a class="all" href="../#z-czego-jest-swiat">Wszystkie działy</a>
-  <a class="next" href="../budulec-swiata/" aria-label="Następny dział: Budulec świata"><span aria-hidden="true">→</span> <span class="name">Budulec świata</span></a>
+  <a class="next" href="../budulec-swiata/" aria-label="Następny dział: Budulec świata"><span class="arrow" aria-hidden="true">→</span> <span class="name">Budulec świata</span></a>
 </div></nav>
 <main class="wrap">
-<section class="slides">
-  <h2>Prezentacja do tego działu</h2>
-  <ul>
-    <li><a href="https://prez.codingtree.pl/java-01-swiat-pl.html" target="_blank" rel="noopener">Stwórz Swój Świat <span class="new">(nowa karta)</span></a> <span class="level">Java</span>
-      <p>Obiekty w grze: rycerz, goblin i smok mają cechy i coś potrafią.</p></li>
-  </ul>
-</section>
-<div class="section" style="--c: #2ecc71; --dim: #e8f8f0">
+<div class="columns">
+<div class="concepts">
   <details id="obiekt">
     <summary><h2>Obiekt</h2><span>Cokolwiek, co możemy nazwać i o czym możemy myśleć. Może być fizyczne (piłka) lub wirtualne (postać w grze).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Minecrafcie każdy blok, mob, narzędzie — to obiekt. Ma cechy (kolor, wytrzymałość) i zachowania (spada, wybucha).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W programowaniu obiekt to 'rzecz' z właściwościami. Postać w Scratch ma x, y, kostium, rozmiar — to jej właściwości.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Wymień 5 obiektów w tym pokoju. A teraz 3 obiekty, które nie istnieją fizycznie (np. są w telefonie).</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>W Scratch stwórz duszka 'Piłka' z trzema właściwościami: kolor, rozmiar, szybkość. Zmień każdą po kliknięciu.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>W Minecrafcie każdy blok, mob, narzędzie — to obiekt. Ma cechy (kolor, wytrzymałość) i zachowania (spada, wybucha).</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W programowaniu obiekt to 'rzecz' z właściwościami. Postać w Scratch ma x, y, kostium, rozmiar — to jej właściwości.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Wymień 5 obiektów w tym pokoju. A teraz 3 obiekty, które nie istnieją fizycznie (np. są w telefonie).</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>W Scratch stwórz duszka 'Piłka' z trzema właściwościami: kolor, rozmiar, szybkość. Zmień każdą po kliknięciu.</p></div>
     </div>
   </details>
   <details id="materia">
     <summary><h2>Materia</h2><span>Wszystko, co zajmuje miejsce i ma masę. Można tego dotknąć (albo przynajmniej zważyć).</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W Minecrafcie materia to bloki — kamień, drewno, woda. Każdy zajmuje jedno pole. Powietrze też jest materią!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W programowaniu dane to 'cyfrowa materia' — zajmują miejsce w pamięci komputera, tak jak bloki zajmują miejsce w grze.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy światło to materia? Czy dźwięk? Czy myśl? Dlaczego tak lub nie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Zrób listę 10 rzeczy. Podziel na 'materia' i 'nie materia'. Przedyskutujcie kontrowersyjne przypadki.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>W Minecrafcie materia to bloki — kamień, drewno, woda. Każdy zajmuje jedno pole. Powietrze też jest materią!</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W programowaniu dane to 'cyfrowa materia' — zajmują miejsce w pamięci komputera, tak jak bloki zajmują miejsce w grze.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy światło to materia? Czy dźwięk? Czy myśl? Dlaczego tak lub nie?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Zrób listę 10 rzeczy. Podziel na 'materia' i 'nie materia'. Przedyskutujcie kontrowersyjne przypadki.</p></div>
     </div>
   </details>
   <details id="energia">
     <summary><h2>Energia</h2><span>Zdolność do zmieniania czegoś. Bez energii nic się nie rusza, nie świeci, nie grzeje.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W grach masz pasek energii / many / staminy. Jak się skończy — nie możesz nic robić. Jedzenie = twoje 'ładowanie energii'.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W grze: jeśli energia &gt; 0, postać może biegać. Jeśli 0 — stoi. Energia to zmienna, która decyduje, co możesz zrobić.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Skąd telefon bierze energię? A ty? A Słońce?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Postać ma 100 energii. Każdy ruch kosztuje 5. Gdy 0 → mówi 'Muszę odpocząć!' i stoi 3 sekundy.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>W grach masz pasek energii / many / staminy. Jak się skończy — nie możesz nic robić. Jedzenie = twoje 'ładowanie energii'.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W grze: jeśli energia &gt; 0, postać może biegać. Jeśli 0 — stoi. Energia to zmienna, która decyduje, co możesz zrobić.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Skąd telefon bierze energię? A ty? A Słońce?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Postać ma 100 energii. Każdy ruch kosztuje 5. Gdy 0 → mówi 'Muszę odpocząć!' i stoi 3 sekundy.</p></div>
     </div>
   </details>
   <details id="ruch">
     <summary><h2>Ruch</h2><span>Zmiana pozycji czegoś w czasie. Coś było tu, teraz jest tam.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Ruch joystickiem = zmiana pozycji postaci. W Minecrafcie WASD zmienia twoje x, y, z.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Scratch: 'zmień x o 10' = ruch. To zmiana liczby (pozycji) w czasie.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy Ziemia się rusza? Czy siedzisz nieruchomo? (Na równiku Ziemia kręci się z prędkością ~1670 km/h, a w Polsce ~1000 km/h!)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Animacja piłki, która odbija się od ścian. Użyj zmiennych prędkośćX i prędkośćY.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Ruch joystickiem = zmiana pozycji postaci. W Minecrafcie WASD zmienia twoje x, y, z.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W Scratch: 'zmień x o 10' = ruch. To zmiana liczby (pozycji) w czasie.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy Ziemia się rusza? Czy siedzisz nieruchomo? (Na równiku Ziemia kręci się z prędkością ~1670 km/h, a w Polsce ~1000 km/h!)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Animacja piłki, która odbija się od ścian. Użyj zmiennych prędkośćX i prędkośćY.</p></div>
     </div>
   </details>
   <details id="zmiana">
     <summary><h2>Zmiana</h2><span>Różnica między PRZED i PO. Żeby zauważyć zmianę, musisz wiedzieć, jak było wcześniej.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Crafting w Minecrafcie: PRZED masz drewno, PO masz deski. Coś zniknęło, coś się pojawiło.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>przed = 10, po = 13, a zmiana = po - przed, czyli 3. Wynik ujemny znaczy, że czegoś ubyło.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Co się zmieniło od rana do teraz? 3 zmiany widoczne i 3 niewidoczne.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Duszek zmienia kolor co 2 sekundy, przechodzi przez 5 stanów i wraca do początku. Zapisz każdą zmianę: PRZED i PO.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Crafting w Minecrafcie: PRZED masz drewno, PO masz deski. Coś zniknęło, coś się pojawiło.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>przed = 10, po = 13, a zmiana = po - przed, czyli 3. Wynik ujemny znaczy, że czegoś ubyło.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Co się zmieniło od rana do teraz? 3 zmiany widoczne i 3 niewidoczne.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Duszek zmienia kolor co 2 sekundy, przechodzi przez 5 stanów i wraca do początku. Zapisz każdą zmianę: PRZED i PO.</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/java-01-swiat-pl.html" target="_blank" rel="noopener">Stwórz Swój Świat<span class="hidden"> (nowa karta)</span></a>
+      <p>Obiekty w grze: rycerz, goblin i smok mają cechy i coś potrafią.</p>
+      <span class="level">Java</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Z czego jest świat</h2>
+  <ul>
+    <li><a href="../budulec-swiata/"><span aria-hidden="true">⚛️</span> Budulec świata</a></li>
+    <li><a href="../wlasnosci-i-liczby/"><span aria-hidden="true">🔢</span> Własności i liczby</a></li>
+    <li><a href="../dane-i-kodowanie/"><span aria-hidden="true">💾</span> Dane i kodowanie</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../myslenie-matematyczne/" aria-label="Poprzedni dział: Myślenie matematyczne"><span aria-hidden="true">←</span> <span class="name">Myślenie matematyczne</span></a>
+  <a class="prev" href="../myslenie-matematyczne/" aria-label="Poprzedni dział: Myślenie matematyczne"><span class="arrow" aria-hidden="true">←</span> <span class="name">Myślenie matematyczne</span></a>
   <a class="all" href="../#z-czego-jest-swiat">Wszystkie działy</a>
-  <a class="next" href="../budulec-swiata/" aria-label="Następny dział: Budulec świata"><span aria-hidden="true">→</span> <span class="name">Budulec świata</span></a>
+  <a class="next" href="../budulec-swiata/" aria-label="Następny dział: Budulec świata"><span class="arrow" aria-hidden="true">→</span> <span class="name">Budulec świata</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

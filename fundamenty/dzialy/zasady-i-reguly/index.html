@@ -6,78 +6,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Zasady i reguły — Fundamenty myślenia</title>
 <meta name="description" content="Świat działa według zasad. Jak je rozpoznać?">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>📐 Zasady i reguły</h1>
+<body style="--deep: #aa362a; --dim: #fde8e8">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">📐</span>
+  <div>
+    <h1>Zasady i reguły</h1>
     <p>Świat działa według zasad. Jak je rozpoznać?</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../oddzialywania-i-wplyw/" aria-label="Poprzedni dział: Oddziaływania i wpływ"><span aria-hidden="true">←</span> <span class="name">Oddziaływania i wpływ</span></a>
+  <a class="prev" href="../oddzialywania-i-wplyw/" aria-label="Poprzedni dział: Oddziaływania i wpływ"><span class="arrow" aria-hidden="true">←</span> <span class="name">Oddziaływania i wpływ</span></a>
   <a class="all" href="../#co-sie-dzieje">Wszystkie działy</a>
-  <a class="next" href="../procesy-i-zmiany/" aria-label="Następny dział: Procesy i zmiany"><span aria-hidden="true">→</span> <span class="name">Procesy i zmiany</span></a>
+  <a class="next" href="../procesy-i-zmiany/" aria-label="Następny dział: Procesy i zmiany"><span class="arrow" aria-hidden="true">→</span> <span class="name">Procesy i zmiany</span></a>
 </div></nav>
 <main class="wrap">
-<section class="slides">
-  <h2>Prezentacja do tego działu</h2>
-  <ul>
-    <li><a href="https://prez.codingtree.pl/mini-szachy-bloki-pl.html" target="_blank" rel="noopener">Mini Szachy <span class="new">(nowa karta)</span></a> <span class="level">Scratch</span>
-      <p>Zasady gry zamienione na bloki: kto, kiedy i jak może się ruszyć.</p></li>
-  </ul>
-</section>
-<div class="section" style="--c: #e74c3c; --dim: #fde8e8">
+<div class="columns">
+<div class="concepts">
   <details id="regula">
     <summary><h2>Reguła</h2><span>Coś, co działa zawsze tak samo. 'Upuścisz piłkę — spadnie.' Nie trzeba sprawdzać za każdym razem.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>W szachach wieża jeździ prosto. Zawsze. W Minecrafcie woda płynie w dół. To reguła tego świata.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if dotyka_lawy: hp = hp - 10. JEŚLI gracz dotknie lawy, TO traci życie. Program to zbiór reguł!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Wymień 3 reguły, których nikt cię nie uczył, ale znasz z doświadczenia.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>5 reguł wymyślonej gry w formie: JEŚLI [warunek] TO [skutek]. Zaprogramuj jedną.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>W szachach wieża jeździ prosto. Zawsze. W Minecrafcie woda płynie w dół. To reguła tego świata.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>if dotyka_lawy: hp = hp - 10. JEŚLI gracz dotknie lawy, TO traci życie. Program to zbiór reguł!</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Wymień 3 reguły, których nikt cię nie uczył, ale znasz z doświadczenia.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>5 reguł wymyślonej gry w formie: JEŚLI [warunek] TO [skutek]. Zaprogramuj jedną.</p></div>
     </div>
   </details>
   <details id="prawo">
     <summary><h2>Prawo (naukowe)</h2><span>Reguła działająca ZAWSZE i WSZĘDZIE — sprawdzona tysiące razy. Jak reguła gry, ale dla wszechświata.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Grawitacja to jak reguła Minecrafta 'piasek spada'. Działa zawsze, nikt tego nie wyłączy.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Prawa programowania: 'zmienna musi być zdefiniowana przed użyciem'. Złamanie = błąd.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy prawo naukowe może się zmienić? Czym różni się od prawa stanowionego przez ludzi?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Mini-świat z 3 'prawami': grawitacja, odbijanie od ścian, tarcie. Czy wygląda realistycznie?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Grawitacja to jak reguła Minecrafta 'piasek spada'. Działa zawsze, nikt tego nie wyłączy.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Prawa programowania: 'zmienna musi być zdefiniowana przed użyciem'. Złamanie = błąd.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy prawo naukowe może się zmienić? Czym różni się od prawa stanowionego przez ludzi?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Mini-świat z 3 'prawami': grawitacja, odbijanie od ścian, tarcie. Czy wygląda realistycznie?</p></div>
     </div>
   </details>
   <details id="zaleznosc">
     <summary><h2>Zależność</h2><span>Gdy jedno zależy od drugiego. 'Im bardziej naciskasz gaz, tym szybciej jedzie auto.'</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Im więcej XP, tym wyższy level. Im droższy miecz, tym więcej obrażeń. To zależności!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>obrażenia = siła_ataku * mnożnik_krytyczny. Jedna zmienna zależy od drugiej.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Od czego zależy twoja ocena w szkole? Wymień 3 rzeczy.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Suwak 'siła wiatru' (1-10). Im wyższa wartość, tym szybciej duszek-chmura się rusza.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Im więcej XP, tym wyższy level. Im droższy miecz, tym więcej obrażeń. To zależności!</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>obrażenia = siła_ataku * mnożnik_krytyczny. Jedna zmienna zależy od drugiej.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Od czego zależy twoja ocena w szkole? Wymień 3 rzeczy.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Suwak 'siła wiatru' (1-10). Im wyższa wartość, tym szybciej duszek-chmura się rusza.</p></div>
     </div>
   </details>
   <details id="przyczyna-i-skutek">
     <summary><h2>Przyczyna i skutek</h2><span>Coś się stało (przyczyna) → coś innego się stało z tego powodu (skutek). Jak kostki domina.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Kliknąłeś 'Kup' (przyczyna) → straciłeś złoto, dostałeś przedmiot (skutek).</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>W Scratch: 'kiedy klawisz spacja naciśnięty' (przyczyna), 'zmień y o 50' (skutek). Program to łańcuch przyczyn i skutków.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Padasz na rowerze. Jakie przyczyny? Jakie skutki? Czy skutek może być przyczyną kolejnej rzeczy?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Łańcuch domina: 5 duszków w rzędzie. Popchnij pierwszego → uderza drugiego → itd.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Kliknąłeś 'Kup' (przyczyna) → straciłeś złoto, dostałeś przedmiot (skutek).</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>W Scratch: 'kiedy klawisz spacja naciśnięty' (przyczyna), 'zmień y o 50' (skutek). Program to łańcuch przyczyn i skutków.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Padasz na rowerze. Jakie przyczyny? Jakie skutki? Czy skutek może być przyczyną kolejnej rzeczy?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Łańcuch domina: 5 duszków w rzędzie. Popchnij pierwszego → uderza drugiego → itd.</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/mini-szachy-bloki-pl.html" target="_blank" rel="noopener">Mini Szachy<span class="hidden"> (nowa karta)</span></a>
+      <p>Zasady gry zamienione na bloki: kto, kiedy i jak może się ruszyć.</p>
+      <span class="level">Scratch</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Co się dzieje i dlaczego</h2>
+  <ul>
+    <li><a href="../oddzialywania-i-wplyw/"><span aria-hidden="true">🔌</span> Oddziaływania i wpływ</a></li>
+    <li><a href="../procesy-i-zmiany/"><span aria-hidden="true">🔄</span> Procesy i zmiany</a></li>
+    <li><a href="../przypadek-i-szansa/"><span aria-hidden="true">🎲</span> Przypadek i szansa</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../oddzialywania-i-wplyw/" aria-label="Poprzedni dział: Oddziaływania i wpływ"><span aria-hidden="true">←</span> <span class="name">Oddziaływania i wpływ</span></a>
+  <a class="prev" href="../oddzialywania-i-wplyw/" aria-label="Poprzedni dział: Oddziaływania i wpływ"><span class="arrow" aria-hidden="true">←</span> <span class="name">Oddziaływania i wpływ</span></a>
   <a class="all" href="../#co-sie-dzieje">Wszystkie działy</a>
-  <a class="next" href="../procesy-i-zmiany/" aria-label="Następny dział: Procesy i zmiany"><span aria-hidden="true">→</span> <span class="name">Procesy i zmiany</span></a>
+  <a class="next" href="../procesy-i-zmiany/" aria-label="Następny dział: Procesy i zmiany"><span class="arrow" aria-hidden="true">→</span> <span class="name">Procesy i zmiany</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>

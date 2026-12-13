@@ -58,7 +58,6 @@ test("old addresses redirect to /fundamenty/dzialy/ and keep the concept link", 
 test("every section leads up to the list and to its neighbours, at the top and at the end", () => {
   content.sections.forEach((s, i) => {
     const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
-    assert.ok(html.includes('<a href="../">Działy</a>'), `${s.slug}: link up`);
     for (const kind of ["bar", "pager"]) {
       const nav = html.split(`<nav class="${kind}"`)[1].split("</nav>")[0];
       const links = [...nav.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
@@ -100,7 +99,7 @@ test("code examples are Python or Scratch, not JavaScript", () => {
 });
 
 test("every page has the four tabs, each with its own address", () => {
-  const tabs = { "Strona główna": "", "Działy": "dzialy/", "Gry grupowe": "gry/", "Mini projekt": "projekt/" };
+  const tabs = { "Start": "", "Działy": "dzialy/", "Gry": "gry/", "Projekt": "projekt/" };
   for (const [path, html] of Object.entries(pages)) {
     if (html.includes("location.replace(")) continue;
     for (const [label, address] of Object.entries(tabs)) {

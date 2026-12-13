@@ -6,123 +6,141 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Myślenie matematyczne — Fundamenty myślenia</title>
 <meta name="description" content="Narzędzia myślenia łączące matematykę z programowaniem.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>📊 Myślenie matematyczne</h1>
+<body style="--deep: #673ab7; --dim: #ede7f6">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">📊</span>
+  <div>
+    <h1>Myślenie matematyczne</h1>
     <p>Narzędzia myślenia łączące matematykę z programowaniem.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
+    <p class="jump"><a href="#prezentacje">1 prezentacja</a></p>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../bledy-i-debugowanie/" aria-label="Poprzedni dział: Błędy i debugowanie"><span aria-hidden="true">←</span> <span class="name">Błędy i debugowanie</span></a>
+  <a class="prev" href="../bledy-i-debugowanie/" aria-label="Poprzedni dział: Błędy i debugowanie"><span class="arrow" aria-hidden="true">←</span> <span class="name">Błędy i debugowanie</span></a>
   <a class="all" href="../#jak-myslec">Wszystkie działy</a>
-  <a class="next" href="../swiat-i-rzeczy/" aria-label="Następny dział: Świat i rzeczy"><span aria-hidden="true">→</span> <span class="name">Świat i rzeczy</span></a>
+  <a class="next" href="../swiat-i-rzeczy/" aria-label="Następny dział: Świat i rzeczy"><span class="arrow" aria-hidden="true">→</span> <span class="name">Świat i rzeczy</span></a>
 </div></nav>
 <main class="wrap">
-<section class="slides">
-  <h2>Prezentacja do tego działu</h2>
-  <ul>
-    <li><a href="https://prez.codingtree.pl/binary-arithmetic-pl.html" target="_blank" rel="noopener">Arytmetyka Binarna <span class="new">(nowa karta)</span></a> <span class="level">9-12 lat</span>
-      <p>Dodawanie i odejmowanie według zasad, gdy masz tylko 0 i 1.</p></li>
-  </ul>
-</section>
-<div class="section" style="--c: #673ab7; --dim: #ede7f6">
+<div class="columns">
+<div class="concepts">
   <details id="aksjomat">
     <summary><h2>Aksjomat</h2><span>Zasada przyjęta na start, bez dowodu. Fundament, na którym budujesz resztę.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Reguły gry: 'wieża jeździ prosto' — nie udowadniasz, akceptujesz i grasz.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Reguły samego Pythona: True to nie False, a miejsca na liście liczymy od zera. Nikt tego nie dowodzi. Przyjmujesz i budujesz na tym programy.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie aksjomaty obowiązują w twojej klasie? Kto je ustalił?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wymyśl grę z 3 aksjomatami. Zagrajcie. Co gdyby zmienić jeden aksjomat?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Reguły gry: 'wieża jeździ prosto' — nie udowadniasz, akceptujesz i grasz.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Reguły samego Pythona: True to nie False, a miejsca na liście liczymy od zera. Nikt tego nie dowodzi. Przyjmujesz i budujesz na tym programy.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jakie aksjomaty obowiązują w twojej klasie? Kto je ustalił?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Wymyśl grę z 3 aksjomatami. Zagrajcie. Co gdyby zmienić jeden aksjomat?</p></div>
     </div>
   </details>
   <details id="definicja">
     <summary><h2>Definicja</h2><span>Dokładne wyjaśnienie, co słowo znaczy. Bez definicji ludzie mówią o różnych rzeczach tym samym słowem.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>'Mob' w Minecrafcie = ruchoma istota. Na ulicy = co innego. Definicja mówi: w NASZEJ rozmowie to znaczy...</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>def skocz(): mówi, co znaczy 'skocz' w twoim programie. class Gracz: mówi, co ma i umie każdy gracz.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Zdefiniuj 'gra' tak, żeby każdy się zgodził. Trudne? Dlaczego?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz definicje 5 słów programistycznych własnymi słowami. Porównaj z kolegą.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>'Mob' w Minecrafcie = ruchoma istota. Na ulicy = co innego. Definicja mówi: w NASZEJ rozmowie to znaczy...</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>def skocz(): mówi, co znaczy 'skocz' w twoim programie. class Gracz: mówi, co ma i umie każdy gracz.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Zdefiniuj 'gra' tak, żeby każdy się zgodził. Trudne? Dlaczego?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Napisz definicje 5 słów programistycznych własnymi słowami. Porównaj z kolegą.</p></div>
     </div>
   </details>
   <details id="zbior">
     <summary><h2>Zbiór</h2><span>Kolekcja rzeczy, które łączy jakaś cecha. 'Liczby parzyste', 'uczniowie tej klasy'.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Inventory = zbiór przedmiotów. Friendlist = zbiór znajomych. Playlist = zbiór piosenek.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>owoce = {'jabłko', 'banan'} to zbiór (set). Dodasz jabłko drugi raz i nic się nie zmieni: w zbiorze nic się nie powtarza.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Do ilu zbiorów jednocześnie należysz? (uczniowie, Polacy, ludzie, ssaki...)</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>3 listy: owoce, warzywa, napoje. Losuj 10 produktów — przypisz do zbioru. Sprawdź!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Inventory = zbiór przedmiotów. Friendlist = zbiór znajomych. Playlist = zbiór piosenek.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>owoce = {'jabłko', 'banan'} to zbiór (set). Dodasz jabłko drugi raz i nic się nie zmieni: w zbiorze nic się nie powtarza.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Do ilu zbiorów jednocześnie należysz? (uczniowie, Polacy, ludzie, ssaki...)</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>3 listy: owoce, warzywa, napoje. Losuj 10 produktów — przypisz do zbioru. Sprawdź!</p></div>
     </div>
   </details>
   <details id="element">
     <summary><h2>Element</h2><span>Jedna rzecz w zbiorze. 'Jabłko' to element zbioru 'owoce'. Należy albo nie — nie ma 'trochę'.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Jeden item w inventory. Jeden piksel. Jeden gracz w drużynie.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>'jabłko' in owoce pyta: czy jabłko jest w zbiorze? Odpowiedź to True albo False.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy 7 jest w zbiorze 'nieparzyste'? A 8?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Bramkarz: wpisz słowo → program sprawdza listę. Jest → wpuszcza, nie ma → blokuje.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Jeden item w inventory. Jeden piksel. Jeden gracz w drużynie.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>'jabłko' in owoce pyta: czy jabłko jest w zbiorze? Odpowiedź to True albo False.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy 7 jest w zbiorze 'nieparzyste'? A 8?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Bramkarz: wpisz słowo → program sprawdza listę. Jest → wpuszcza, nie ma → blokuje.</p></div>
     </div>
   </details>
   <details id="funkcja">
     <summary><h2>Funkcja</h2><span>Maszyna: wejście → proces → wyjście. Wrzucasz jabłko → dostajesz sok.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Sokowirówka: WEJŚCIE (owoc) → PROCES (mielenie) → WYJŚCIE (sok). Zawsze tak samo.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>def podwoj(x): return x * 2. Dla 5 zawsze wyjdzie 10, a dla 100 zawsze 200. Przewidywalne!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie funkcje wykonujesz codziennie? Co jest wejściem i wyjściem?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>3 maszyny-funkcje: podwaja, dodaje 10, neguje. Połącz w łańcuch! Co wejdzie jako 5?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Sokowirówka: WEJŚCIE (owoc) → PROCES (mielenie) → WYJŚCIE (sok). Zawsze tak samo.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>def podwoj(x): return x * 2. Dla 5 zawsze wyjdzie 10, a dla 100 zawsze 200. Przewidywalne!</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jakie funkcje wykonujesz codziennie? Co jest wejściem i wyjściem?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>3 maszyny-funkcje: podwaja, dodaje 10, neguje. Połącz w łańcuch! Co wejdzie jako 5?</p></div>
     </div>
   </details>
   <details id="dowod">
     <summary><h2>Dowód</h2><span>Pokazanie, że coś ZAWSZE jest prawdą — nie raz, nie teraz, ale zawsze.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>'Ten miecz jest najlepszy' — przetestowałeś raz? Z każdym wrogiem i zbroją? To dopiero dowód.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Testy: sprawdzasz funkcję dla WIELU przypadków. Im więcej, tym mniejsza szansa na błąd, ale to jeszcze nie dowód.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>'Wszystkie łabędzie są białe.' Ile musisz zobaczyć, żeby udowodnić? A ile czarnych, żeby obalić?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Napisz funkcję. 10 testów. Wszystkie OK? To mocna poszlaka, ale nie dowód. Spróbuj znaleźć jedenasty test, który ją zepsuje!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>'Ten miecz jest najlepszy' — przetestowałeś raz? Z każdym wrogiem i zbroją? To dopiero dowód.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Testy: sprawdzasz funkcję dla WIELU przypadków. Im więcej, tym mniejsza szansa na błąd, ale to jeszcze nie dowód.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>'Wszystkie łabędzie są białe.' Ile musisz zobaczyć, żeby udowodnić? A ile czarnych, żeby obalić?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Napisz funkcję. 10 testów. Wszystkie OK? To mocna poszlaka, ale nie dowód. Spróbuj znaleźć jedenasty test, który ją zepsuje!</p></div>
     </div>
   </details>
   <details id="zalozenie">
     <summary><h2>Założenie</h2><span>Coś przyjęte na początku, żeby móc dalej myśleć. Może być prawdą lub nie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>'Założę, że most wytrzyma.' Idziesz dalej. Jeśli nie — cofasz się.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>'Zakładam, że użytkownik wpisze liczbę.' A co jeśli wpisze tekst? Trzeba obsłużyć!</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jakie założenia robisz rano? Co jeśli jedno zawiedzie?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Kalkulator z założeniem: input = liczba. Dodaj obsługę błędu — co jeśli wpisze 'kot'?</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>'Założę, że most wytrzyma.' Idziesz dalej. Jeśli nie — cofasz się.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>'Zakładam, że użytkownik wpisze liczbę.' A co jeśli wpisze tekst? Trzeba obsłużyć!</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jakie założenia robisz rano? Co jeśli jedno zawiedzie?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Kalkulator z założeniem: input = liczba. Dodaj obsługę błędu — co jeśli wpisze 'kot'?</p></div>
     </div>
   </details>
   <details id="wniosek">
     <summary><h2>Wniosek</h2><span>Co wynika z tego, co wiemy. 'Pada' + 'wychodzę' → wniosek: 'zmokę'.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Wróg ma 10 HP, twój atak = 15. Wniosek: pokonasz jednym ciosem.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>if hp &lt;= 0: print('Koniec gry'). Program wyciąga wniosek z danych: nie ma życia, więc gra się kończy.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Temperatura = 35°C, brak chmur — jakie wnioski?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Detektyw: 3 fakty (mokra trawa, zamknięty parasol, suche buty). Program wyciąga wniosek!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Wróg ma 10 HP, twój atak = 15. Wniosek: pokonasz jednym ciosem.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>if hp &lt;= 0: print('Koniec gry'). Program wyciąga wniosek z danych: nie ma życia, więc gra się kończy.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Temperatura = 35°C, brak chmur — jakie wnioski?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Detektyw: 3 fakty (mokra trawa, zamknięty parasol, suche buty). Program wyciąga wniosek!</p></div>
     </div>
   </details>
   <details id="warunek">
     <summary><h2>Warunek konieczny i wystarczający</h2><span>Konieczny: bez niego się nie uda. Wystarczający: sam wystarczy. To nie to samo!</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Do bossa potrzebujesz klucza, więc klucz jest KONIECZNY. Ale sam klucz nie wystarczy, żeby wygrać walkę.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Liczba dzieli się przez 4? To wystarczy, żeby była parzysta. Ale nie jest konieczne: 6 jest parzyste, a przez 4 się nie dzieli.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Kwadrat ma 4 równe boki. Czy 4 równe boki wystarczą, żeby figura była kwadratem? Poszukaj innej takiej figury.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Do bossa potrzebujesz klucza, więc klucz jest KONIECZNY. Ale sam klucz nie wystarczy, żeby wygrać walkę.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Liczba dzieli się przez 4? To wystarczy, żeby była parzysta. Ale nie jest konieczne: 6 jest parzyste, a przez 4 się nie dzieli.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Kwadrat ma 4 równe boki. Czy 4 równe boki wystarczą, żeby figura była kwadratem? Poszukaj innej takiej figury.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację.</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="slides" id="prezentacje">
+  <h2>Prezentacja</h2>
+  <ul>
+    <li><a href="https://prez.codingtree.pl/binary-arithmetic-pl.html" target="_blank" rel="noopener">Arytmetyka Binarna<span class="hidden"> (nowa karta)</span></a>
+      <p>Dodawanie i odejmowanie według zasad, gdy masz tylko 0 i 1.</p>
+      <span class="level">9-12 lat</span></li>
+  </ul>
+</section>
+<section class="siblings">
+  <h2>Jak myśleć</h2>
+  <ul>
+    <li><a href="../myslenie-komputacyjne/"><span aria-hidden="true">🧮</span> Myślenie komputacyjne</a></li>
+    <li><a href="../logika/"><span aria-hidden="true">🔮</span> Logika</a></li>
+    <li><a href="../abstrakcja/"><span aria-hidden="true">🗺️</span> Abstrakcja</a></li>
+    <li><a href="../bledy-i-debugowanie/"><span aria-hidden="true">🐞</span> Błędy i debugowanie</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../bledy-i-debugowanie/" aria-label="Poprzedni dział: Błędy i debugowanie"><span aria-hidden="true">←</span> <span class="name">Błędy i debugowanie</span></a>
+  <a class="prev" href="../bledy-i-debugowanie/" aria-label="Poprzedni dział: Błędy i debugowanie"><span class="arrow" aria-hidden="true">←</span> <span class="name">Błędy i debugowanie</span></a>
   <a class="all" href="../#jak-myslec">Wszystkie działy</a>
-  <a class="next" href="../swiat-i-rzeczy/" aria-label="Następny dział: Świat i rzeczy"><span aria-hidden="true">→</span> <span class="name">Świat i rzeczy</span></a>
+  <a class="next" href="../swiat-i-rzeczy/" aria-label="Następny dział: Świat i rzeczy"><span class="arrow" aria-hidden="true">→</span> <span class="name">Świat i rzeczy</span></a>
 </nav>
 <script src="../../skrypt.js" data-moved="{&quot;algorytm&quot;:&quot;myslenie-komputacyjne&quot;}"></script>
 </main>

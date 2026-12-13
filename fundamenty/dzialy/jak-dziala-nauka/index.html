@@ -6,80 +6,93 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jak działa nauka — Fundamenty myślenia</title>
 <meta name="description" content="Jak ludzie odkrywają prawdy o świecie.">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styl.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <p class="brand"><a href="../../../">Coding Tree</a> <span aria-hidden="true">›</span> <a href="../../">Fundamenty myślenia</a> <span aria-hidden="true">›</span> <a href="../">Działy</a></p>
-    <h1>🧭 Jak działa nauka</h1>
+<body style="--deep: #795548; --dim: #efebe9">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/" aria-current="true">Działy</a>
+    <a href="../../gry/">Gry</a>
+    <a href="../../projekt/">Projekt</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🧭</span>
+  <div>
+    <h1>Jak działa nauka</h1>
     <p>Jak ludzie odkrywają prawdy o świecie.</p>
-    <nav aria-label="Fundamenty myślenia">
-      <a href="../../">Strona główna</a>
-      <a href="../../dzialy/" class="active" aria-current="true">Działy</a>
-      <a href="../../gry/">Gry grupowe</a>
-      <a href="../../projekt/">Mini projekt</a>
-    </nav>
   </div>
-</header>
+</div></header>
 <nav class="bar" aria-label="Przejścia między działami"><div class="wrap">
-  <a class="prev" href="../myslenie-i-modele/" aria-label="Poprzedni dział: Modele i opisy"><span aria-hidden="true">←</span> <span class="name">Modele i opisy</span></a>
+  <a class="prev" href="../myslenie-i-modele/" aria-label="Poprzedni dział: Modele i opisy"><span class="arrow" aria-hidden="true">←</span> <span class="name">Modele i opisy</span></a>
   <a class="all" href="../#jak-poznajemy-swiat">Wszystkie działy</a>
-  <a class="next" href="../sztuczna-inteligencja/" aria-label="Następny dział: Sztuczna inteligencja"><span aria-hidden="true">→</span> <span class="name">Sztuczna inteligencja</span></a>
+  <a class="next" href="../sztuczna-inteligencja/" aria-label="Następny dział: Sztuczna inteligencja"><span class="arrow" aria-hidden="true">→</span> <span class="name">Sztuczna inteligencja</span></a>
 </div></nav>
 <main class="wrap">
-<div class="section" style="--c: #795548; --dim: #efebe9">
+<div class="columns">
+<div class="concepts">
   <details id="teoria">
     <summary><h2>Teoria</h2><span>Najlepsze wyjaśnienie, jakie DZIŚ mamy. Oparte na wielu dowodach. Może się zmienić z nowymi odkryciami.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Meta w grze — najlepsza znana strategia. Może się zmienić z nowym patchem, ale teraz to TOP.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Architektura programu to 'teoria' jak wszystko powinno działać. Może się zmienić.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy teoria to zgadywanie? Czym różni się teoria naukowa od spiskowej?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Teoria 'dlaczego w klasie jest ciepło'. Zaproponuj eksperyment sprawdzający.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Meta w grze — najlepsza znana strategia. Może się zmienić z nowym patchem, ale teraz to TOP.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Architektura programu to 'teoria' jak wszystko powinno działać. Może się zmienić.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy teoria to zgadywanie? Czym różni się teoria naukowa od spiskowej?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Teoria 'dlaczego w klasie jest ciepło'. Zaproponuj eksperyment sprawdzający.</p></div>
     </div>
   </details>
   <details id="eksperyment">
     <summary><h2>Eksperyment</h2><span>Celowe testowanie pomysłu. Robisz coś specjalnie, żeby zobaczyć co się stanie.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>A/B testing: deweloper daje 50% graczy nową broń. Sprawdza czy grają dłużej. Eksperyment!</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>'Co się stanie jeśli podam -1?' Uruchamiasz, obserwujesz, uczysz się.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Jak sprawdzisz, czy rośliny rosną szybciej z muzyką? Zaprojektuj eksperyment.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Czy for jest szybszy od while? Zmierz czas 1000 iteracji obu. Zapisz wynik.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>A/B testing: deweloper daje 50% graczy nową broń. Sprawdza czy grają dłużej. Eksperyment!</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>'Co się stanie jeśli podam -1?' Uruchamiasz, obserwujesz, uczysz się.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Jak sprawdzisz, czy rośliny rosną szybciej z muzyką? Zaprojektuj eksperyment.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Czy for jest szybszy od while? Zmierz czas 1000 iteracji obu. Zapisz wynik.</p></div>
     </div>
   </details>
   <details id="hipoteza">
     <summary><h2>Hipoteza</h2><span>Przypuszczenie, które MOŻNA sprawdzić. 'Myślę, że rośliny rosną szybciej z muzyką' — do przetestowania!</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Przed bossem: 'chyba jest słaby na ogień'. Hipoteza. Testujesz w walce.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Przed debugowaniem: 'chyba błąd w pętli'. Dodajesz print() → sprawdzasz.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Wymyśl hipotezę o tym pokoju, którą sprawdzisz w 2 minuty.</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Hipoteza: 'im szybszy duszek, tym trudniej go kliknąć'. Gra testująca! 3 prędkości, mierz czas.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Przed bossem: 'chyba jest słaby na ogień'. Hipoteza. Testujesz w walce.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Przed debugowaniem: 'chyba błąd w pętli'. Dodajesz print() → sprawdzasz.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Wymyśl hipotezę o tym pokoju, którą sprawdzisz w 2 minuty.</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Hipoteza: 'im szybszy duszek, tym trudniej go kliknąć'. Gra testująca! 3 prędkości, mierz czas.</p></div>
     </div>
   </details>
   <details id="model-standardowy">
     <summary><h2>Model standardowy</h2><span>Wielki zestaw reguł opisujący z czego składa się wszystko. Instrukcja do LEGO dla wszechświata.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Rulebook największej gry — wszystkie cząstki, siły, reguły. Działa świetnie, ale nie wyjaśnia wszystkiego.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Bloki w Scratch: kilka kategorii i jasne zasady łączenia. Z tego jednego zestawu powstaje każda gra.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>Czy jeden zestaw reguł może opisać WSZYSTKO? Jakie ograniczenia?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Model Standardowy klasy: opiszcie WSZYSTKIE typy cząstek (uczniów, nauczycieli) i siły między nimi.</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Rulebook największej gry — wszystkie cząstki, siły, reguły. Działa świetnie, ale nie wyjaśnia wszystkiego.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Bloki w Scratch: kilka kategorii i jasne zasady łączenia. Z tego jednego zestawu powstaje każda gra.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>Czy jeden zestaw reguł może opisać WSZYSTKO? Jakie ograniczenia?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Model Standardowy klasy: opiszcie WSZYSTKIE typy cząstek (uczniów, nauczycieli) i siły między nimi.</p></div>
     </div>
   </details>
   <details id="ograniczenia-wiedzy">
     <summary><h2>Ograniczenia wiedzy</h2><span>Nie wszystko wiemy. I to jest OK! Nauka to 'wiemy coraz więcej, ale dużo do odkrycia'.</span></summary>
-    <div class="boxes">
-      <div class="box analogy"><h3><span aria-hidden="true">🎮</span> Analogia</h3><p>Fog of War: nawet najlepszy gracz nie widzi mapy na starcie. Odkrywasz kawałek po kawałku.</p></div>
-      <div class="box code"><h3><span aria-hidden="true">💻</span> W programowaniu</h3><p>Bugs: nawet najlepszy program ma błędy. Testy pomagają, ale 100% pewności nie dają.</p></div>
-      <div class="box question"><h3><span aria-hidden="true">❓</span> Pytanie do dzieci</h3><p>3 rzeczy, których ludzkość NIE wie. Czy kiedyś się dowiemy?</p></div>
-      <div class="box task"><h3><span aria-hidden="true">🎯</span> Mini zadanie</h3><p>Lista: wiem / nie wiem / chcę wiedzieć. 3 w każdej kategorii. Dyskusja!</p></div>
+    <div class="parts">
+      <div class="part"><h3>Analogia</h3><p>Fog of War: nawet najlepszy gracz nie widzi mapy na starcie. Odkrywasz kawałek po kawałku.</p></div>
+      <div class="part"><h3>W programowaniu</h3><p>Bugs: nawet najlepszy program ma błędy. Testy pomagają, ale 100% pewności nie dają.</p></div>
+      <div class="part"><h3>Pytanie</h3><p>3 rzeczy, których ludzkość NIE wie. Czy kiedyś się dowiemy?</p></div>
+      <div class="part task"><h3>Zadanie</h3><p>Lista: wiem / nie wiem / chcę wiedzieć. 3 w każdej kategorii. Dyskusja!</p></div>
     </div>
   </details>
 </div>
+<aside>
+<section class="siblings">
+  <h2>Jak poznajemy świat</h2>
+  <ul>
+    <li><a href="../myslenie-i-modele/"><span aria-hidden="true">🧠</span> Modele i opisy</a></li>
+  </ul>
+</section>
+</aside>
+</div>
 <nav class="pager" aria-label="Przejścia na końcu działu">
-  <a class="prev" href="../myslenie-i-modele/" aria-label="Poprzedni dział: Modele i opisy"><span aria-hidden="true">←</span> <span class="name">Modele i opisy</span></a>
+  <a class="prev" href="../myslenie-i-modele/" aria-label="Poprzedni dział: Modele i opisy"><span class="arrow" aria-hidden="true">←</span> <span class="name">Modele i opisy</span></a>
   <a class="all" href="../#jak-poznajemy-swiat">Wszystkie działy</a>
-  <a class="next" href="../sztuczna-inteligencja/" aria-label="Następny dział: Sztuczna inteligencja"><span aria-hidden="true">→</span> <span class="name">Sztuczna inteligencja</span></a>
+  <a class="next" href="../sztuczna-inteligencja/" aria-label="Następny dział: Sztuczna inteligencja"><span class="arrow" aria-hidden="true">→</span> <span class="name">Sztuczna inteligencja</span></a>
 </nav>
 <script src="../../skrypt.js"></script>
 </main>
