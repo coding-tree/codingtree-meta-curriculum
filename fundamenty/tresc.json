@@ -70,9 +70,11 @@
           "name": "Rozpoznawanie wzorców",
           "explain": "Zauważanie, że coś się powtarza lub jest podobne do czegoś innego. Wzorzec = powtarzający się schemat.",
           "analogy": "W grach: każdy boss ma pattern (wzorzec ataku). 3 uderzenia → pauza → atak specjalny. Rozpoznajesz wzorzec → wygrywasz.",
+          "hint": "W grach każdy boss walczy po swojemu: 3 uderzenia → pauza → atak specjalny. Zauważasz, że to się powtarza → wygrywasz.",
           "programming": "Pętla to wzorzec: coś się powtarza. Zamiast pisać 100 razy to samo — piszesz pętlę. Widzisz wzorzec → upraszczasz kod.",
           "question": "Jaki wzorzec widzisz w: 2, 4, 8, 16, 32, ...? A w dniach tygodnia?",
-          "task": "Narysuj 3 wzory (np. ▲○▲○▲○). Kolega musi kontynuować. Potem zaprogramujcie jeden wzór w Scratch — duszek rysuje go automatycznie."
+          "task": "Narysuj 3 wzory (np. ▲○▲○▲○). Kolega musi kontynuować. Potem zaprogramujcie jeden wzór w Scratch — duszek rysuje go automatycznie.",
+          "clue": "Zauważanie, że coś się powtarza lub jest podobne do czegoś innego."
         },
         {
           "slug": "abstrakcja",
@@ -209,6 +211,7 @@
           "name": "NIE / NEGACJA (NOT)",
           "explain": "Odwrócenie prawdy. Jeśli coś jest prawdą, negacja czyni to fałszem. I odwrotnie.",
           "analogy": "Tryb niewidzialności w grze: NOT widoczny = niewidzialny. Odwracasz stan.",
+          "hint": "Przełącznik w grze: widać cię → nie ma cię na ekranie. Odwracasz stan.",
           "programming": "while not koniec_gry: graj(). Słowo 'not' znaczy NIE. Dopóki gra NIE jest skończona, graj dalej.",
           "question": "Zaprzecz: 'Wszystkie koty są czarne'. Czy wystarczy znaleźć jednego nieczarnego kota?",
           "task": "Przycisk pauzy w grze: kliknięcie zmienia pauza = not pauza. True staje się False, a False staje się True. Zaimplementuj!",
@@ -239,6 +242,7 @@
           "name": "Implikacja (JEŚLI... TO...)",
           "explain": "Związek między dwiema rzeczami: JEŚLI A jest prawdą, TO B też. Ale uwaga: jeśli A jest fałszem — o B nic nie wiemy!",
           "analogy": "JEŚLI zdasz egzamin, TO dostaniesz rower. Ale jeśli NIE zdasz — może i tak dostaniesz (mama jest miła). Implikacja działa w jedną stronę!",
+          "hint": "Mama obiecuje rower za zdany egzamin. Zdasz — rower jest na pewno. Nie zdasz — może i tak go dostaniesz (mama jest miła). Obietnica działa w jedną stronę!",
           "programming": "JEŚLI użytkownik jest adminem, TO ma dostęp do panelu. Ale sam dostęp NIE znaczy, że ktoś jest adminem — może to moderator, który też go dostał.",
           "question": "'JEŚLI pada, TO trawa jest mokra.' Trawa jest mokra — czy na pewno padało? (Może ktoś podlewał ogród!)",
           "task": "Wymyśl 3 implikacje. Dla każdej sprawdźcie: czy działa w drugą stronę? (Zwykle nie!) To częsty błąd logiczny.",
@@ -367,6 +371,7 @@
           "name": "Błąd (bug)",
           "explain": "Program robi co innego, niż chcesz. Komputer nie jest złośliwy: wykonuje dokładnie to, co zostało napisane.",
           "analogy": "Postać w grze wpada pod podłogę albo utyka w ścianie. Twórcy tego nie chcieli. To bug!",
+          "hint": "Postać w grze wpada pod podłogę albo utyka w ścianie. Twórcy tego nie chcieli.",
           "programming": "Słowo 'bug' znaczy 'robak'. W 1947 roku w komputerze Mark II naprawdę znaleziono ćmę i wklejono ją do dziennika.",
           "question": "Jaki najśmieszniejszy bug udało ci się zobaczyć w grze? Co program zrobił, a co miał zrobić?",
           "task": "W parach: jedna osoba psuje jedną rzecz w projekcie w Scratch. Druga opisuje: co miało się dziać i co się dzieje. Potem naprawia.",
@@ -531,6 +536,7 @@
           "name": "Założenie",
           "explain": "Coś przyjęte na początku, żeby móc dalej myśleć. Może być prawdą lub nie.",
           "analogy": "'Założę, że most wytrzyma.' Idziesz dalej. Jeśli nie — cofasz się.",
+          "hint": "'Most pewnie wytrzyma.' Idziesz dalej. Jeśli nie — cofasz się.",
           "programming": "'Zakładam, że użytkownik wpisze liczbę.' A co jeśli wpisze tekst? Trzeba obsłużyć!",
           "question": "Jakie założenia robisz rano? Co jeśli jedno zawiedzie?",
           "task": "Kalkulator z założeniem: input = liczba. Dodaj obsługę błędu — co jeśli wpisze 'kot'?"
@@ -549,6 +555,7 @@
           "name": "Warunek konieczny i wystarczający",
           "explain": "Konieczny: bez niego się nie uda. Wystarczający: sam wystarczy. To nie to samo!",
           "analogy": "Do bossa potrzebujesz klucza, więc klucz jest KONIECZNY. Ale sam klucz nie wystarczy, żeby wygrać walkę.",
+          "hint": "Do bossa potrzebujesz klucza, bez niego nie wejdziesz. Ale sam klucz to za mało, żeby wygrać walkę.",
           "programming": "Liczba dzieli się przez 4? To wystarczy, żeby była parzysta. Ale nie jest konieczne: 6 jest parzyste, a przez 4 się nie dzieli.",
           "question": "Kwadrat ma 4 równe boki. Czy 4 równe boki wystarczą, żeby figura była kwadratem? Poszukaj innej takiej figury.",
           "task": "Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację.",
@@ -733,7 +740,7 @@
           "forbidden": [
             "pudełko",
             "wartość",
-            "zmieniać"
+            "przechowywać"
           ]
         },
         {
@@ -741,9 +748,11 @@
           "name": "Kwantyzacja (porcje)",
           "explain": "Niektóre rzeczy istnieją tylko w całych porcjach i można je LICZYĆ: 1, 2, 3. Jest 1 grosz, ale nie ma monety pół grosza.",
           "analogy": "Ekwipunek w Minecrafcie ma 36 miejsc. Możesz zająć 1, 2 albo 3, ale nie 2.5 miejsca. Miejsca są 'skwantyzowane'.",
+          "hint": "Ekwipunek w Minecrafcie ma 36 miejsc. Możesz zająć 1, 2 albo 3, ale nie 2.5 miejsca.",
           "programming": "W Pythonie int to liczby całkowite (1, 2, 3), a float to liczby z ułamkiem (2.5). int(2.9) ucina resztę i zostaje 2.",
           "question": "Czy możesz kupić pół jajka? A pół litra mleka? Dlaczego jedno tak, a drugie nie?",
-          "task": "Suwak 0-100 (ciągły). Obok wersja zaokrąglona do 10. Pokaż różnicę wizualnie."
+          "task": "Suwak 0-100 (ciągły). Obok wersja zaokrąglona do 10. Pokaż różnicę wizualnie.",
+          "clue": "Niektóre rzeczy istnieją tylko w całych kawałkach i można je LICZYĆ: 1, 2, 3. Jest 1 grosz, ale nie ma monety pół grosza."
         },
         {
           "slug": "ciaglosc-vs-porcje",
@@ -895,7 +904,8 @@
             "zasięg",
             "obszar",
             "magnes"
-          ]
+          ],
+          "clue": "Niewidoczna przestrzeń wokół czegoś, w której to coś działa na inne rzeczy. Jak WiFi — nie widzisz go, ale działa w zasięgu."
         },
         {
           "slug": "sila",
@@ -995,7 +1005,8 @@
           "analogy": "Im więcej XP, tym wyższy level. Im droższy miecz, tym więcej obrażeń. To zależności!",
           "programming": "obrażenia = siła_ataku * mnożnik_krytyczny. Jedna zmienna zależy od drugiej.",
           "question": "Od czego zależy twoja ocena w szkole? Wymień 3 rzeczy.",
-          "task": "Suwak 'siła wiatru' (1-10). Im wyższa wartość, tym szybciej duszek-chmura się rusza."
+          "task": "Suwak 'siła wiatru' (1-10). Im wyższa wartość, tym szybciej duszek-chmura się rusza.",
+          "clue": "Gdy zmieniasz jedno, zmienia się też drugie. 'Im bardziej naciskasz gaz, tym szybciej jedzie auto.'"
         },
         {
           "slug": "przyczyna-i-skutek",
@@ -1291,6 +1302,7 @@
           "name": "Połączenie",
           "explain": "Most między elementami pozwalający wymieniać coś (informacje, energię, materiał).",
           "analogy": "USB łączy telefon z ładowarką (energia). WiFi łączy telefon z internetem (dane).",
+          "hint": "Kabel USB między telefonem a ładowarką (energia). WiFi między telefonem a internetem (dane).",
           "programming": "Aplikacja pogodowa pyta serwer o temperaturę. Robi to przez API, czyli ustalony sposób rozmowy między programami.",
           "question": "Jakie połączenia ma twój telefon teraz? (WiFi, Bluetooth, sieć...)",
           "task": "Nadawca wysyła liczbę, Odbiorca wyświetla. Stwórz połączenie. Co jeśli dodasz zakłócenia?"
@@ -1300,9 +1312,11 @@
           "name": "Zależność (w sieci)",
           "explain": "Gdy jedna rzecz nie może działać bez drugiej. Aplikacja zależy od internetu.",
           "analogy": "Pochodnia w Minecrafcie ZALEŻY od bloku pod nią. Usuń blok → pochodnia spada.",
+          "hint": "Pochodnia w Minecrafcie trzyma się bloku pod nią. Usuń blok → pochodnia spada.",
           "programming": "import random znaczy: mój kod używa gotowego modułu. Gdyby go zabrakło, program by nie ruszył. To zależność!",
           "question": "Od czego zależy to, że siedzisz w tym pokoju? Łańcuch zależności.",
-          "task": "4 duszki: A zależy od B, B od C, C od D. Klik D → D znika → C → B → A. Efekt domina!"
+          "task": "4 duszki: A zależy od B, B od C, C od D. Klik D → D znika → C → B → A. Efekt domina!",
+          "clue": "Gdy jedna rzecz nie może działać bez drugiej. Aplikacja bez internetu przestaje działać."
         }
       ]
     },
@@ -1359,7 +1373,8 @@
           "analogy": "Jadąc rowerem: przechylasz się w lewo → automatycznie skręcasz kierownicę w lewo → prostujesz się. Nie myślisz o tym — ciało samo koryguje!",
           "programming": "Autopilot w pętli: wysokosc = wysokosc + (cel - wysokosc) * 0.1. Za nisko? Leci w górę. Za wysoko? W dół. Im bliżej celu, tym mniejsza poprawka.",
           "question": "W klasie jest za głośno → nauczyciel ucisza → jest cicho → uczniowie znów gadają → znów głośno... Czy to się kiedyś zatrzyma?",
-          "task": "Duszek porusza się w stronę kursora myszy, ale im bliżej, tym wolniej (prędkość = odległość / 10). Nigdy nie 'przeskakuje' — gładko zwalnia. To feedback ujemny w akcji!"
+          "task": "Duszek porusza się w stronę kursora myszy, ale im bliżej, tym wolniej (prędkość = odległość / 10). Nigdy nie 'przeskakuje' — gładko zwalnia. To feedback ujemny w akcji!",
+          "clue": "Gdy system SAM SIĘ HAMUJE — zbyt duża zmiana w jedną stronę wywołuje przeciwdziałanie."
         },
         {
           "slug": "feedback-dodatni",
@@ -1368,7 +1383,8 @@
           "analogy": "Wirusowy filmik na TikToku: 10 osób udostępnia → 100 widzi → 50 udostępnia → 5000 widzi → VIRAL! Każde udostępnienie przyspiesza kolejne.",
           "programming": "obserwujacy = obserwujacy * 1.1 raz dziennie. Zaczyna się od 100. Ile po 30 dniach? A po 100? Wzrost wykładniczy jest zaskakująco szybki!",
           "question": "Panika w tłumie: ktoś krzyczy → inni się boją → więcej krzyczy → więcej paniki. Jak przerwać takie sprzężenie?",
-          "task": "Symulacja 'plotka': 1 duszek 'wie'. Co turę każdy 'wiedzący' mówi 2 losowym sąsiadom. Policz: ile tur do momentu gdy wiedzą wszyscy (z 50)?"
+          "task": "Symulacja 'plotka': 1 duszek 'wie'. Co turę każdy 'wiedzący' mówi 2 losowym sąsiadom. Policz: ile tur do momentu gdy wiedzą wszyscy (z 50)?",
+          "clue": "Gdy zmiana SAMA SIĘ NAPĘDZA — coraz szybciej, coraz więcej, aż do eksplozji lub załamania. Brak hamulca!"
         },
         {
           "slug": "punkt-krytyczny",
@@ -1384,6 +1400,7 @@
           "name": "Oscylacja",
           "explain": "Wahanie w tę i z powrotem wokół punktu równowagi. Jak wahadło — nie stoi w miejscu, ale ciągle wraca do środka.",
           "analogy": "Huśtawka: leci w przód, potem w tył, potem znów w przód — waha się wokół środka. Dzień i noc, pory roku, oddychanie — wszystko oscyluje!",
+          "hint": "Huśtawka: leci w przód, potem w tył, potem znów w przód — waha się wokół środka. Tak samo dzień i noc, pory roku, oddychanie.",
           "programming": "x = 50 + math.sin(czas) * 30. Pozycja waha się między 20 a 80 i ciągle wraca do 50. Sinusoida to królowa oscylacji!",
           "question": "Twój głód oscyluje: rośnie → jesz → spada → znów rośnie. Czy kiedykolwiek jest dokładnie 'zero głodu'? Czy raczej zawsze się waha?",
           "task": "Duszek porusza się sinusoidalnie (x = 100 * sin(czas), y = 100 * cos(czas)). Zmień częstotliwość suwakiem. Szybko / wolno. Dodaj ślad — rysuje okrąg!"
@@ -1393,9 +1410,11 @@
           "name": "Entropia (bałagan)",
           "explain": "Wszystko dąży do bałaganu, jeśli nic nie robisz. Pokój sam się nie posprząta. Lód sam się stopi. Porządek wymaga energii!",
           "analogy": "Pokój: zostawiasz na tydzień → bałagan. Nigdy odwrotnie — bałagan nie zamienia się sam w porządek. W Minecrafcie: creeper wybucha = entropia rośnie!",
+          "hint": "Pokój, którego nikt nie sprząta przez tydzień. Sam z siebie nigdy nie wróci do porządku.",
           "programming": "Posortowana lista [1,2,3,4,5]. Losowo zamieniaj elementy — szybko staje się [3,1,5,2,4]. Sortowanie (porządek) wymaga algorytmu (energii). Bałagan jest za darmo.",
           "question": "Dlaczego trzeba CIĄGLE sprzątać pokój? Dlaczego nie wystarczy posprzątać raz na zawsze?",
-          "task": "Stwórz 20 duszków ładnie ustawionych w siatce. Przycisk 'entropia' — każdy przesuwa się losowo o 1-10px. Przycisk 'porządkuj' — wracają na miejsce (ale to zajmuje 3 sekundy pętli!)."
+          "task": "Stwórz 20 duszków ładnie ustawionych w siatce. Przycisk 'entropia' — każdy przesuwa się losowo o 1-10px. Przycisk 'porządkuj' — wracają na miejsce (ale to zajmuje 3 sekundy pętli!).",
+          "clue": "Wszystko dąży do nieporządku, jeśli nic nie robisz. Pokój sam się nie posprząta. Lód sam się stopi. Porządek wymaga energii!"
         },
         {
           "slug": "emergencja",
@@ -1564,6 +1583,7 @@
           "name": "Dane treningowe",
           "explain": "Przykłady, na których uczy się program. Czego w nich nie było, tego zwykle nie umie.",
           "analogy": "Trenujesz tylko rzuty wolne. W meczu trafia się rzut karny i nagle nie wiesz, co robić.",
+          "hint": "Ćwiczysz tylko rzuty wolne. W meczu trafia się rzut karny i nagle nie wiesz, co robić.",
           "programming": "Program widział tylko psy na trawie. Pokazujesz psa na śniegu, a on się myli, bo nauczył się także trawy.",
           "question": "Program ma rozpoznawać pismo dzieci, a uczył się na piśmie dorosłych. Co pójdzie nie tak?",
           "task": "Z prowadzącym: nauczcie Teachable Machine odróżniać 2 przedmioty (nie twarze). Potem zmieńcie tło. Czy dalej działa?"
@@ -1616,7 +1636,8 @@
           "analogy": "Nawigacja mówi 'skręć w prawo', a tam jest jezioro. Kierowca patrzy na drogę, nie tylko na ekran.",
           "programming": "Kod od AI: przeczytaj każdą linię, uruchom, przetestuj. Nie umiesz wyjaśnić, co robi? Jeszcze nie jest twój.",
           "question": "AI odrobiła za ciebie zadanie i dostajesz piątkę. Co zyskujesz, a czego nie?",
-          "task": "Prowadzący rozdaje 5 odpowiedzi 'od AI', 2 z błędem. Znajdźcie błędy i zapiszcie, skąd wiecie, że to błędy."
+          "task": "Prowadzący rozdaje 5 odpowiedzi 'od AI', 2 z błędem. Znajdźcie błędy i zapiszcie, skąd wiecie, że to błędy.",
+          "clue": "AI pomaga, ale za wynik ręczy człowiek. Zanim czegoś użyjesz, uruchamiasz to, liczysz i szukasz drugiego źródła."
         }
       ]
     },
@@ -1671,6 +1692,7 @@
           "name": "Podszywanie się",
           "explain": "Ktoś udaje osobę lub firmę, której ufasz, żeby wyłudzić hasło albo pieniądze. W internecie to często phishing.",
           "analogy": "Wilk w przebraniu babci. Wygląda znajomo, ale coś się nie zgadza: za duże oczy, dziwna prośba.",
+          "hint": "Wilk w przebraniu babci. Wygląda znajomo, ale coś tu nie pasuje: za duże oczy, dziwna prośba.",
           "programming": "Adres 'super-gra.pl.darmowe-monety.example' NIE należy do 'super-gra.pl'. Liczy się to, co stoi na końcu nazwy, przed pierwszym '/'.",
           "question": "'Wygrałeś 1000 monet! Masz 5 minut, podaj hasło!' Które 3 rzeczy w tej wiadomości są podejrzane?",
           "task": "Zróbcie listę 5 sygnałów ostrzegawczych i plakat do sali. Dopiszcie: któremu dorosłemu powiem, gdy coś mnie zaniepokoi?"

@@ -59,6 +59,7 @@ Kod gier jest w `fundamenty/gry.js`. Pytania i karty są te same w grze i na str
 
 - `games`: opisy i zasady 5 gier,
 - `clue` przy pojęciu: własne pytanie do quizu, gdy wyjaśnienie z zasłoniętą nazwą nie ma sensu,
+- `hint` przy pojęciu: własna podpowiedź do quizu, gdy analogia z zasłoniętą nazwą nie ma sensu albo zdradza odpowiedź,
 - `forbidden` przy pojęciu: 3 zakazane słowa; pojęcie trafia wtedy do „Łańcucha pojęć”,
 - `systems`: zestawy do „Buduj system”, po 10 elementów i przykład,
 - `phenomena`: zjawiska do „Naukowca i programisty”.
@@ -66,6 +67,14 @@ Kod gier jest w `fundamenty/gry.js`. Pytania i karty są te same w grze i na str
 Postęp w fiszkach zapisuje się tylko w przeglądarce ucznia (`localStorage`), bez kont i danych osobowych.
 
 Starsze adresy działów (np. `/fundamenty/logika/`) przekierowują na nowe. Nie usuwaj ich, bo ktoś mógł już dostać taki link.
+
+## Testy
+
+    npm install
+    npm test
+
+Testy działają też na GitHubie: przy każdym PR-ze i przed publikacją. Gdy któryś nie przejdzie, strona się nie opublikuje.
+`scripts/gry-dzialanie.test.mjs` klika w gry tak jak uczeń. Potrzebuje do tego `jsdom`, jedynej zależności; sama strona nie ma żadnych.
 
 ## Stopnie i moduły
 
@@ -85,9 +94,8 @@ Linkujemy tylko do publicznych stron. Stopień bez modułu i bez publicznych
 materiałów pokazuje „Materiały na zajęciach”. Na razie bez linku do strony
 `/mapa` platformy, bo nie ma jeszcze publicznego adresu.
 
-Test `scripts/belt-map.test.mjs` (bez zależności) sprawdza stopnie,
-przypisanie modułów, linki i kontrast tekstu:
-`node --test scripts/*.test.mjs`.
+Test `scripts/belt-map.test.mjs` sprawdza stopnie, przypisanie modułów,
+linki i kontrast tekstu.
 
 | Moduł | Krok |
 |-------|------|

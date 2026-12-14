@@ -189,8 +189,10 @@ ${siblings.map((t) => `    <li><a href="../${t.slug}/"><span aria-hidden="true">
 export const stems = (text) => (text.replace(/\(.*?\)/g, "").toLowerCase().match(/\p{L}{3,}/gu) ?? [])
   .map((w) => w.slice(0, w.length > 5 ? -2 : w.length > 3 ? -1 : undefined));
 
-// Pytanie w quizie: wyjaśnienie z zasłoniętą nazwą albo własny tekst z pola clue.
-export const clue = (c) => c.clue ?? c.explain.replace(/\p{L}+/gu, (w) => stems(c.name).some((s) => w.toLowerCase().startsWith(s)) ? "____" : w);
+const hideName = (text, name) => text.replace(/\p{L}+/gu, (w) => stems(name).some((s) => w.toLowerCase().startsWith(s)) ? "____" : w);
+// Pytanie i podpowiedź w quizie: wyjaśnienie i analogia z zasłoniętą nazwą albo własny tekst z pól clue i hint.
+export const clue = (c) => c.clue ?? hideName(c.explain, c.name);
+export const hint = (c) => c.hint ?? hideName(c.analogy, c.name);
 
 function gamesPage({ games }) {
   return layout({
@@ -209,7 +211,7 @@ const sheets = {
   <h2>${esc(s.title)}</h2>
   <p class="names">${[...s.concepts].sort((a, b) => a.name.localeCompare(b.name, "pl")).map((c) => `<span>${esc(c.name)}</span>`).join(" ")}</p>
   <ol>
-${s.concepts.map((c) => `    <li data-name="${esc(c.name)}" data-slug="${c.slug}" data-explain="${esc(c.explain)}" data-hint="${esc(c.analogy)}">${esc(clue(c))}</li>`).join("\n")}
+${s.concepts.map((c) => `    <li data-name="${esc(c.name)}" data-slug="${c.slug}" data-explain="${esc(c.explain)}" data-hint="${esc(hint(c))}">${esc(clue(c))}</li>`).join("\n")}
   </ol>
 </section>`),
     `<section class="answers">

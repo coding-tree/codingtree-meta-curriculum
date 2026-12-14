@@ -31,18 +31,31 @@ test("every section has its own page with all its concepts", () => {
   }
 });
 
+test("every concept has all its texts", () => {
+  for (const s of content.sections)
+    for (const c of s.concepts)
+      for (const field of Object.keys(s.concepts[0]).filter((k) => !["slug", "clue", "hint", "forbidden", "movedFrom"].includes(k)))
+        assert.ok(String(c[field] ?? "").trim(), `${s.slug}#${c.slug}: ${field}`);
+});
+
 test("addresses use only a-z, 0-9 and hyphens", () => {
   for (const s of content.sections)
     for (const slug of [s.slug, ...s.concepts.map((c) => c.slug)]) assert.match(slug, /^[a-z0-9]+(-[a-z0-9]+)*$/);
 });
 
-test("every local link leads to a file", () => {
-  for (const [path, html] of Object.entries(pages)) {
-    for (const [, href] of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
-      if (/^https?:/.test(href)) continue;
-      let target = new URL(href, new URL(path, root));
-      if (target.href.endsWith("/")) target = new URL("index.html", target);
+test("every local link leads to a file, and to a place that exists in it", () => {
+  const read = (path) => readFileSync(new URL(path, root), "utf8");
+  const everyPage = { ...pages, "index.html": read("index.html"), "meta-struktura/index.html": read("meta-struktura/index.html") };
+  for (const [path, html] of Object.entries(everyPage)) {
+    for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      if (/^[a-z]+:/.test(href)) continue;
+      const target = new URL(href, new URL(path, root));
+      const place = target.hash.slice(1);
+      target.hash = "";
+      if (target.href.endsWith("/")) target.pathname += "index.html";
       assert.ok(existsSync(fileURLToPath(target)), `${path}: ${href}`);
+      // Gry nie mają miejsc o takim id: #logika wybiera tam dział z listy.
+      if (place) assert.match(readFileSync(target, "utf8"), new RegExp(`(id|option value)="${place}"`), `${path}: ${href}`);
     }
   }
 });
