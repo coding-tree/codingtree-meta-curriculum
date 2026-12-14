@@ -58,7 +58,12 @@
           "analogy": "Budowa domu w Minecrafcie: nie budujesz 'dom'. Budujesz: fundamenty → ściany → dach → drzwi → meble. Kawałek po kawałku.",
           "programming": "Duży program = wiele małych funkcji. Zamiast jednego kodu na 500 linii — 20 funkcji po 25 linii. Każda robi jedną rzecz.",
           "question": "Jak rozłożyłbyś problem 'zorganizuj urodziny' na 5 mniejszych zadań?",
-          "task": "Weź problem: 'stwórz grę w Scratch'. Rozłóż go na 8 podzadań. Dla każdego napisz jedno zdanie, co trzeba zrobić."
+          "task": "Weź problem: 'stwórz grę w Scratch'. Rozłóż go na 8 podzadań. Dla każdego napisz jedno zdanie, co trzeba zrobić.",
+          "forbidden": [
+            "kawałek",
+            "podzielić",
+            "problem"
+          ]
         },
         {
           "slug": "rozpoznawanie-wzorcow",
@@ -94,7 +99,12 @@
           "analogy": "Przepis: najpierw wbijesz jajka, potem smażysz. Nie odwrotnie! W grze: najpierw logujesz się, potem grasz. Kolejność = sekwencja.",
           "programming": "Kod wykonuje się linia po linii, od góry do dołu. Zamień dwie linie miejscami — program może się zepsuć!",
           "question": "Co się stanie, jeśli najpierw wlejesz mleko, a potem włożysz kubek? Kolejność ma znaczenie!",
-          "task": "Napisz algorytm 'mycie rąk' w 8 krokach. Wymieszaj je losowo. Kolega musi je ułożyć w poprawną sekwencję."
+          "task": "Napisz algorytm 'mycie rąk' w 8 krokach. Wymieszaj je losowo. Kolega musi je ułożyć w poprawną sekwencję.",
+          "forbidden": [
+            "kolejność",
+            "krok",
+            "po kolei"
+          ]
         },
         {
           "slug": "petla",
@@ -103,7 +113,12 @@
           "analogy": "Okrążenia w wyścigu: jedziesz tę samą trasę 3 razy. Nikt nie rysuje trzech torów, wystarczy licznik okrążeń.",
           "programming": "for i in range(10): print('Hop!') wypisze 'Hop!' 10 razy. W Scratch to blok 'powtórz 10 razy'. Pętla 'zawsze' nie kończy się sama.",
           "question": "Co robisz w kółko każdego dnia? Skąd wiesz, kiedy przestać: po liczbie razy czy po spełnionym warunku?",
-          "task": "Narysuj w Scratch kwadrat bez pętli, a potem z pętlą 'powtórz 4 razy'. Policz bloki. Co zmienisz, żeby powstał sześciokąt?"
+          "task": "Narysuj w Scratch kwadrat bez pętli, a potem z pętlą 'powtórz 4 razy'. Policz bloki. Co zmienisz, żeby powstał sześciokąt?",
+          "forbidden": [
+            "powtarzać",
+            "koło",
+            "znowu"
+          ]
         },
         {
           "slug": "algorytm",
@@ -113,7 +128,12 @@
           "programming": "Każdy program to algorytm. Sortowanie, wyszukiwanie Google, GPS — algorytmy!",
           "question": "Algorytm 'mycie zębów' — ile kroków? Czy ktoś inny wykona go tak samo?",
           "task": "W parach: algorytm 'kanapka' (10 kroków). Wymiana i DOSŁOWNE wykonanie. Co poszło nie tak?",
-          "movedFrom": "myslenie-matematyczne"
+          "movedFrom": "myslenie-matematyczne",
+          "forbidden": [
+            "przepis",
+            "krok",
+            "instrukcja"
+          ]
         },
         {
           "slug": "schemat-blokowy",
@@ -161,7 +181,8 @@
           "analogy": "Przełącznik światła: ON albo OFF. Drzwi: otwarte albo zamknięte. W grze: quest ukończony = True, nieukończony = False.",
           "programming": "W Pythonie to True albo False. Warunek wiek >= 18 zawsze daje jedno z dwóch. if wiek >= 18: print('Wchodzisz').",
           "question": "'Pada deszcz' — prawda czy fałsz? A 'ten film jest fajny' — czy to DA SIĘ określić jako prawdę/fałsz? Dlaczego nie?",
-          "task": "Napisz 10 stwierdzeń. Oznacz każde jako TRUE lub FALSE. Uwaga: 3 z nich muszą być takie, o które można się spierać — przedyskutujcie!"
+          "task": "Napisz 10 stwierdzeń. Oznacz każde jako TRUE lub FALSE. Uwaga: 3 z nich muszą być takie, o które można się spierać — przedyskutujcie!",
+          "clue": "Dwie możliwe odpowiedzi na pytanie, czy coś się zgadza. Nie ma nic pomiędzy. To fundament logiki i programowania."
         },
         {
           "slug": "oraz",
@@ -170,7 +191,8 @@
           "analogy": "Boss w grze jest nietykalny DOPÓKI tarcza jest aktywna I jest w trybie ataku. Wystarczy, że wyłączysz JEDNO z nich, i już możesz go zranić!",
           "programming": "if ma_klucz and drzwi == 'zamknięte': print('Otwieram'). Słowo 'and' znaczy ORAZ: obie rzeczy muszą być prawdą.",
           "question": "Żeby kupić bilet na film 16+: musisz mieć 16 lat I mieć pieniądze. Co jeśli masz jedno, ale nie drugie?",
-          "task": "Stwórz 'zamek logiczny': drzwi otwierają się TYLKO gdy przycisk A jest wciśnięty I przycisk B jest wciśnięty jednocześnie."
+          "task": "Stwórz 'zamek logiczny': drzwi otwierają się TYLKO gdy przycisk A jest wciśnięty I przycisk B jest wciśnięty jednocześnie.",
+          "clue": "Łączy dwa warunki tak, że oba muszą być spełnione jednocześnie."
         },
         {
           "slug": "lub",
@@ -179,7 +201,8 @@
           "analogy": "W grze dostajesz XP JEŚLI pokonasz wroga LUB ukończysz quest. Wystarczy jedno (ale oba też OK!).",
           "programming": "if klawisz == 'w' or klawisz == 'góra': y = y + 10. Słowo 'or' znaczy LUB: dwa sposoby na ten sam efekt.",
           "question": "'Mogę pójść do parku JEŚLI jest ładnie LUB mam parasol.' Kiedy NIE pójdziesz?",
-          "task": "Alarm w Scratch: duszek krzyczy JEŚLI dotyka czerwonego LUB dotyka granicy ekranu. Przetestuj oba warunki osobno i razem."
+          "task": "Alarm w Scratch: duszek krzyczy JEŚLI dotyka czerwonego LUB dotyka granicy ekranu. Przetestuj oba warunki osobno i razem.",
+          "clue": "Łączy dwa warunki tak, że wystarczy, gdy spełniony jest jeden z nich."
         },
         {
           "slug": "negacja",
@@ -188,7 +211,13 @@
           "analogy": "Tryb niewidzialności w grze: NOT widoczny = niewidzialny. Odwracasz stan.",
           "programming": "while not koniec_gry: graj(). Słowo 'not' znaczy NIE. Dopóki gra NIE jest skończona, graj dalej.",
           "question": "Zaprzecz: 'Wszystkie koty są czarne'. Czy wystarczy znaleźć jednego nieczarnego kota?",
-          "task": "Przycisk pauzy w grze: kliknięcie zmienia pauza = not pauza. True staje się False, a False staje się True. Zaimplementuj!"
+          "task": "Przycisk pauzy w grze: kliknięcie zmienia pauza = not pauza. True staje się False, a False staje się True. Zaimplementuj!",
+          "forbidden": [
+            "przeciwieństwo",
+            "odwrotnie",
+            "zaprzeczyć"
+          ],
+          "clue": "Odwraca sens: z prawdy robi fałsz, a z fałszu prawdę."
         },
         {
           "slug": "warunek",
@@ -197,7 +226,13 @@
           "analogy": "JEŚLI pada deszcz → weź parasol. JEŚLI wróg blisko → atakuj. JEŚLI głodny → jedz. Codziennie podejmujesz setki takich decyzji!",
           "programming": "if wynik >= 100: poziom = poziom + 1. JEŚLI masz co najmniej 100 punktów, TO przechodzisz na wyższy poziom.",
           "question": "Ile decyzji 'JEŚLI/TO' podjąłeś dzisiaj rano? Spróbuj policzyć — będzie ich więcej niż myślisz!",
-          "task": "Stwórz chatbota w Scratch: JEŚLI użytkownik pisze 'cześć' → odpowiedz 'hej!', JEŚLI 'jak się masz' → 'dobrze!', W PRZECIWNYM RAZIE → 'nie rozumiem'."
+          "task": "Stwórz chatbota w Scratch: JEŚLI użytkownik pisze 'cześć' → odpowiedz 'hej!', JEŚLI 'jak się masz' → 'dobrze!', W PRZECIWNYM RAZIE → 'nie rozumiem'.",
+          "forbidden": [
+            "jeśli",
+            "jeżeli",
+            "gdy"
+          ],
+          "clue": "Polecenie w programie, które sprawdza, czy coś jest prawdą, i dopiero wtedy coś robi."
         },
         {
           "slug": "implikacja",
@@ -206,7 +241,8 @@
           "analogy": "JEŚLI zdasz egzamin, TO dostaniesz rower. Ale jeśli NIE zdasz — może i tak dostaniesz (mama jest miła). Implikacja działa w jedną stronę!",
           "programming": "JEŚLI użytkownik jest adminem, TO ma dostęp do panelu. Ale sam dostęp NIE znaczy, że ktoś jest adminem — może to moderator, który też go dostał.",
           "question": "'JEŚLI pada, TO trawa jest mokra.' Trawa jest mokra — czy na pewno padało? (Może ktoś podlewał ogród!)",
-          "task": "Wymyśl 3 implikacje. Dla każdej sprawdźcie: czy działa w drugą stronę? (Zwykle nie!) To częsty błąd logiczny."
+          "task": "Wymyśl 3 implikacje. Dla każdej sprawdźcie: czy działa w drugą stronę? (Zwykle nie!) To częsty błąd logiczny.",
+          "clue": "Związek dwóch zdań, który działa w jedną stronę: gdy pierwsze jest prawdą, drugie też. Gdy pierwsze jest fałszem, o drugim nic nie wiemy."
         }
       ]
     },
@@ -236,7 +272,8 @@
           "analogy": "Ten sam bohater na dwóch ekranach: w walce widzisz HP i atak, w sklepie złoto i ekwipunek. Postać ta sama, ważne są inne rzeczy.",
           "programming": "Program szkolny zapisuje imię, klasę i oceny ucznia. Ulubionego koloru nie, bo do niczego go nie używa. Wybierasz tylko potrzebne dane.",
           "question": "Opisz swój rower: raz dla kupującego, raz dla policjanta, który szuka skradzionego roweru. Co się zmieniło w opisie?",
-          "task": "Wybierz jedną rzecz w sali. Opisz ją 3 cechami dla malarza i 3 cechami dla kogoś, kto ma ją przenieść. Porównajcie listy."
+          "task": "Wybierz jedną rzecz w sali. Opisz ją 3 cechami dla malarza i 3 cechami dla kogoś, kto ma ją przenieść. Porównajcie listy.",
+          "clue": "Pytanie na start: co jest mi teraz potrzebne, a co mogę świadomie pominąć? Odpowiedź zależy od celu."
         },
         {
           "slug": "symbol",
@@ -245,7 +282,12 @@
           "analogy": "Serduszko w grze to życie. Nikt nie myśli, że postać nosi w kieszeni serca. Prosty znak zastępuje skomplikowaną rzecz.",
           "programming": "Nazwa zmiennej to symbol: 'wynik' zastępuje liczbę w pamięci. Kolor też można zapisać symbolem: #ff0000 to czerwony.",
           "question": "Skąd wiesz, że trójkąt na przycisku znaczy 'odtwórz'? Czy ktoś, kto nigdy nie widział odtwarzacza, też by to wiedział?",
-          "task": "Wymyśl 5 symboli, które zastąpią polecenia: idź, skręć w lewo, skręć w prawo, podnieś, stop. Zapisz nimi trasę po sali. Kolega ją przechodzi."
+          "task": "Wymyśl 5 symboli, które zastąpią polecenia: idź, skręć w lewo, skręć w prawo, podnieś, stop. Zapisz nimi trasę po sali. Kolega ją przechodzi.",
+          "forbidden": [
+            "znak",
+            "oznaczać",
+            "ikona"
+          ]
         },
         {
           "slug": "kategoria-i-przyklad",
@@ -254,7 +296,8 @@
           "analogy": "W Minecrafcie 'creeper' to rodzaj moba: zielony, wybucha. Ten creeper za twoimi plecami to konkretny przykład, z własną pozycją i HP.",
           "programming": "Klasa to kategoria, obiekt to przykład. Klasa Pies mówi: każdy pies ma imię i wiek. Obiekt burek ma imię 'Burek' i wiek 4.",
           "question": "Pies, zwierzę, Burek, istota żywa. Ułóż od najbardziej konkretnego do najbardziej ogólnego. Co tracisz z każdym krokiem?",
-          "task": "W Scratch stwórz duszka 'wróg' i 5 klonów. Każdy klon ma własną szybkość i miejsce startu. Co jest wspólne, a co inne?"
+          "task": "W Scratch stwórz duszka 'wróg' i 5 klonów. Każdy klon ma własną szybkość i miejsce startu. Co jest wspólne, a co inne?",
+          "clue": "Para: nazwa tego, co wspólne dla wielu rzeczy ('pies'), i jedna konkretna rzecz (Burek)."
         },
         {
           "slug": "czarna-skrzynka",
@@ -263,7 +306,12 @@
           "analogy": "Automat z napojami: wrzucasz monetę, wciskasz numer, wypada puszka. Nie musisz znać mechanizmu, żeby się napić.",
           "programming": "Funkcja random() daje losową liczbę. Nie wiesz, jak ją wybiera, a i tak robisz z niej kostkę do gry. W Scratch tak działa własny blok.",
           "question": "Których urządzeń używasz codziennie, choć nie wiesz, jak działają? Czy to ci przeszkadza? Kiedy zaczyna przeszkadzać?",
-          "task": "W Scratch zrób własny blok 'narysuj kwadrat' z parametrem 'bok'. Daj go koledze. Niech narysuje nim 3 kwadraty bez zaglądania do środka."
+          "task": "W Scratch zrób własny blok 'narysuj kwadrat' z parametrem 'bok'. Daj go koledze. Niech narysuje nim 3 kwadraty bez zaglądania do środka.",
+          "forbidden": [
+            "samolot",
+            "środek",
+            "ukryty"
+          ]
         },
         {
           "slug": "interfejs",
@@ -272,7 +320,12 @@
           "analogy": "Pad do konsoli: te same przyciski działają w wielu grach. Uczysz się pada, a nie elektroniki w środku.",
           "programming": "Polecenie lista.sort() to interfejs. Programiści mogą zmienić sposób sortowania w środku, a twój kod dalej działa, bo polecenie jest to samo.",
           "question": "Dlaczego po przesiadce do innego samochodu kierowca dalej umie jechać? Co by było, gdyby każdy samochód miał inne pedały?",
-          "task": "Zaprojektuj pilota do robota: najwyżej 5 przycisków. Kolega gra robota i reaguje tylko na nie. Czego nie da się zrobić? Popraw pilota."
+          "task": "Zaprojektuj pilota do robota: najwyżej 5 przycisków. Kolega gra robota i reaguje tylko na nie. Czego nie da się zrobić? Popraw pilota.",
+          "forbidden": [
+            "przycisk",
+            "ekran",
+            "menu"
+          ]
         },
         {
           "slug": "poziomy-abstrakcji",
@@ -316,7 +369,12 @@
           "analogy": "Postać w grze wpada pod podłogę albo utyka w ścianie. Twórcy tego nie chcieli. To bug!",
           "programming": "Słowo 'bug' znaczy 'robak'. W 1947 roku w komputerze Mark II naprawdę znaleziono ćmę i wklejono ją do dziennika.",
           "question": "Jaki najśmieszniejszy bug udało ci się zobaczyć w grze? Co program zrobił, a co miał zrobić?",
-          "task": "W parach: jedna osoba psuje jedną rzecz w projekcie w Scratch. Druga opisuje: co miało się dziać i co się dzieje. Potem naprawia."
+          "task": "W parach: jedna osoba psuje jedną rzecz w projekcie w Scratch. Druga opisuje: co miało się dziać i co się dzieje. Potem naprawia.",
+          "forbidden": [
+            "pomyłka",
+            "zepsuty",
+            "naprawić"
+          ]
         },
         {
           "slug": "komunikat-o-bledzie",
@@ -361,7 +419,12 @@
           "analogy": "Przed lotem pilot zawsze przechodzi tę samą listę kontrolną. Nawet jeśli wczoraj wszystko działało.",
           "programming": "assert podwoj(5) == 10. Jeśli wyjdzie co innego, Python od razu to zgłosi. Test pilnuje, żeby poprawka nie zepsuła czegoś innego.",
           "question": "Naprawiasz skok postaci, a psuje się bieganie. Jak zauważyć to od razu, a nie po tygodniu?",
-          "task": "Zrób listę 5 testów swojej gry: 'robię X, powinno stać się Y'. Zmień coś w grze i przejdź całą listę jeszcze raz."
+          "task": "Zrób listę 5 testów swojej gry: 'robię X, powinno stać się Y'. Zmień coś w grze i przejdź całą listę jeszcze raz.",
+          "forbidden": [
+            "sprawdzić",
+            "klasówka",
+            "szkoła"
+          ]
         },
         {
           "slug": "gumowa-kaczka",
@@ -370,7 +433,12 @@
           "analogy": "Opowiadasz koledze, jak szukasz kluczy, i nagle: 'Czekaj, przecież mam je w kurtce!'. Samo mówienie pomogło.",
           "programming": "Programiści naprawdę stawiają kaczkę na biurku. Mówisz, co każda linia MA robić, i porównujesz z tym, co robi.",
           "question": "Dlaczego tłumaczenie na głos działa lepiej niż czytanie po cichu?",
-          "task": "Wybierz przedmiot, który będzie twoją kaczką. Wytłumacz mu swój projekt blok po bloku. Zapisz jedną rzecz, którą udało ci się zauważyć."
+          "task": "Wybierz przedmiot, który będzie twoją kaczką. Wytłumacz mu swój projekt blok po bloku. Zapisz jedną rzecz, którą udało ci się zauważyć.",
+          "forbidden": [
+            "ptak",
+            "wanna",
+            "mówić"
+          ]
         }
       ]
     },
@@ -414,7 +482,12 @@
           "analogy": "Inventory = zbiór przedmiotów. Friendlist = zbiór znajomych. Playlist = zbiór piosenek.",
           "programming": "owoce = {'jabłko', 'banan'} to zbiór (set). Dodasz jabłko drugi raz i nic się nie zmieni: w zbiorze nic się nie powtarza.",
           "question": "Do ilu zbiorów jednocześnie należysz? (uczniowie, Polacy, ludzie, ssaki...)",
-          "task": "3 listy: owoce, warzywa, napoje. Losuj 10 produktów — przypisz do zbioru. Sprawdź!"
+          "task": "3 listy: owoce, warzywa, napoje. Losuj 10 produktów — przypisz do zbioru. Sprawdź!",
+          "forbidden": [
+            "grupa",
+            "kolekcja",
+            "element"
+          ]
         },
         {
           "slug": "element",
@@ -432,7 +505,12 @@
           "analogy": "Sokowirówka: WEJŚCIE (owoc) → PROCES (mielenie) → WYJŚCIE (sok). Zawsze tak samo.",
           "programming": "def podwoj(x): return x * 2. Dla 5 zawsze wyjdzie 10, a dla 100 zawsze 200. Przewidywalne!",
           "question": "Jakie funkcje wykonujesz codziennie? Co jest wejściem i wyjściem?",
-          "task": "3 maszyny-funkcje: podwaja, dodaje 10, neguje. Połącz w łańcuch! Co wejdzie jako 5?"
+          "task": "3 maszyny-funkcje: podwaja, dodaje 10, neguje. Połącz w łańcuch! Co wejdzie jako 5?",
+          "forbidden": [
+            "maszyna",
+            "wejście",
+            "wynik"
+          ]
         },
         {
           "slug": "dowod",
@@ -441,7 +519,12 @@
           "analogy": "'Ten miecz jest najlepszy' — przetestowałeś raz? Z każdym wrogiem i zbroją? To dopiero dowód.",
           "programming": "Testy: sprawdzasz funkcję dla WIELU przypadków. Im więcej, tym mniejsza szansa na błąd, ale to jeszcze nie dowód.",
           "question": "'Wszystkie łabędzie są białe.' Ile musisz zobaczyć, żeby udowodnić? A ile czarnych, żeby obalić?",
-          "task": "Napisz funkcję. 10 testów. Wszystkie OK? To mocna poszlaka, ale nie dowód. Spróbuj znaleźć jedenasty test, który ją zepsuje!"
+          "task": "Napisz funkcję. 10 testów. Wszystkie OK? To mocna poszlaka, ale nie dowód. Spróbuj znaleźć jedenasty test, który ją zepsuje!",
+          "forbidden": [
+            "prawda",
+            "udowodnić",
+            "osobisty"
+          ]
         },
         {
           "slug": "zalozenie",
@@ -468,7 +551,8 @@
           "analogy": "Do bossa potrzebujesz klucza, więc klucz jest KONIECZNY. Ale sam klucz nie wystarczy, żeby wygrać walkę.",
           "programming": "Liczba dzieli się przez 4? To wystarczy, żeby była parzysta. Ale nie jest konieczne: 6 jest parzyste, a przez 4 się nie dzieli.",
           "question": "Kwadrat ma 4 równe boki. Czy 4 równe boki wystarczą, żeby figura była kwadratem? Poszukaj innej takiej figury.",
-          "task": "Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację."
+          "task": "Wypisz 5 warunków wygranej w swojej grze. Przy każdym zaznacz: konieczny, wystarczający, oba czy żaden. Sprawdź w grze, czy masz rację.",
+          "clue": "Dwie różne rzeczy: coś, bez czego się nie uda, i coś, co samo załatwia sprawę."
         }
       ]
     },
@@ -512,7 +596,12 @@
           "analogy": "W grach masz pasek energii / many / staminy. Jak się skończy — nie możesz nic robić. Jedzenie = twoje 'ładowanie energii'.",
           "programming": "W grze: jeśli energia > 0, postać może biegać. Jeśli 0 — stoi. Energia to zmienna, która decyduje, co możesz zrobić.",
           "question": "Skąd telefon bierze energię? A ty? A Słońce?",
-          "task": "Postać ma 100 energii. Każdy ruch kosztuje 5. Gdy 0 → mówi 'Muszę odpocząć!' i stoi 3 sekundy."
+          "task": "Postać ma 100 energii. Każdy ruch kosztuje 5. Gdy 0 → mówi 'Muszę odpocząć!' i stoi 3 sekundy.",
+          "forbidden": [
+            "prąd",
+            "siła",
+            "bateria"
+          ]
         },
         {
           "slug": "ruch",
@@ -521,7 +610,12 @@
           "analogy": "Ruch joystickiem = zmiana pozycji postaci. W Minecrafcie WASD zmienia twoje x, y, z.",
           "programming": "W Scratch: 'zmień x o 10' = ruch. To zmiana liczby (pozycji) w czasie.",
           "question": "Czy Ziemia się rusza? Czy siedzisz nieruchomo? (Na równiku Ziemia kręci się z prędkością ~1670 km/h, a w Polsce ~1000 km/h!)",
-          "task": "Animacja piłki, która odbija się od ścian. Użyj zmiennych prędkośćX i prędkośćY."
+          "task": "Animacja piłki, która odbija się od ścian. Użyj zmiennych prędkośćX i prędkośćY.",
+          "forbidden": [
+            "poruszać",
+            "jechać",
+            "szybko"
+          ]
         },
         {
           "slug": "zmiana",
@@ -550,7 +644,12 @@
           "analogy": "Klocki LEGO. Z kilku podstawowych klocków budujesz dom, samochód, smoka. Atomy to LEGO przyrody.",
           "programming": "'Atomy' kodu to podstawowe typy: liczba, tekst, prawda/fałsz. Z nich budujesz wszystko.",
           "question": "Z ilu atomów się składasz? (~7 000 000 000 000 000 000 000 000 000!)",
-          "task": "3 typy 'atomów' (kolorowe kółka). Przeciągnij obok siebie → tworzą molekuły (woda = 2 niebieskie + 1 czerwone)."
+          "task": "3 typy 'atomów' (kolorowe kółka). Przeciągnij obok siebie → tworzą molekuły (woda = 2 niebieskie + 1 czerwone).",
+          "forbidden": [
+            "mały",
+            "cząstka",
+            "bomba"
+          ]
         },
         {
           "slug": "czastka",
@@ -630,7 +729,12 @@
           "analogy": "Szafka z twoim nazwiskiem. Dziś kurtka, jutro plecak. Szafka ta sama, zawartość inna.",
           "programming": "temperatura = 22, a potem temperatura = temperatura - 4. Nazwa ta sama, w środku jest już 18. Dlatego 'zmienna'!",
           "question": "Jakie zmienne zmieniają się w ciągu dnia? (głód, temperatura, bateria telefonu...)",
-          "task": "3 zmienne: głód, energia, radość. Co sekundę głód rośnie, energia maleje. 'Jedz' → głód -20, energia +10."
+          "task": "3 zmienne: głód, energia, radość. Co sekundę głód rośnie, energia maleje. 'Jedz' → głód -20, energia +10.",
+          "forbidden": [
+            "pudełko",
+            "wartość",
+            "zmieniać"
+          ]
         },
         {
           "slug": "kwantyzacja",
@@ -648,7 +752,8 @@
           "analogy": "Rampa vs schody. Rampa = ciągłość. Schody = porcje (tylko konkretne poziomy).",
           "programming": "Animacja 60fps = wygląda ciągle, ale to 60 osobnych klatek! Komputer udaje ciągłość porcjami.",
           "question": "Czas płynie ciągle czy w porcjach? A film? (24 klatki/s!)",
-          "task": "Dwa duszki z A do B. Jeden płynnie (+1px/klatkę). Drugi skacze co 0.5s o 30px. Który naturalniejszy?"
+          "task": "Dwa duszki z A do B. Jeden płynnie (+1px/klatkę). Drugi skacze co 0.5s o 30px. Który naturalniejszy?",
+          "clue": "Dwa sposoby zmieniania się: płynnie, jak temperatura, albo skokowo, jak piętra w budynku."
         }
       ]
     },
@@ -686,7 +791,12 @@
           "analogy": "Włącznik światła ma dwa stany. Jeden włącznik to jeden bit. Osiem włączników daje już 256 układów!",
           "programming": "Osiem bitów to bajt. Zmienna pauza = True potrzebuje tylko jednej odpowiedzi: tak albo nie. Tyle mieści jeden bit.",
           "question": "Ile różnych wiadomości wyślesz jedną latarką (świeci / nie świeci)? A dwiema? A trzema?",
-          "task": "Ustalcie w parach kod z 3 bitów (ręka w górze = 1, w dole = 0) dla 8 słów. Przekażcie sobie trzy słowa bez mówienia."
+          "task": "Ustalcie w parach kod z 3 bitów (ręka w górze = 1, w dole = 0) dla 8 słów. Przekażcie sobie trzy słowa bez mówienia.",
+          "forbidden": [
+            "zero",
+            "jeden",
+            "komputer"
+          ]
         },
         {
           "slug": "kod-binarny",
@@ -704,7 +814,8 @@
           "analogy": "Szyfr z numerami: A=1, B=2, C=3. Kto zna tabelę, ten odczyta wiadomość. Komputery mają jedną wspólną tabelę: Unicode.",
           "programming": "ord('A') w Pythonie daje 65, a chr(66) daje 'B'. Polskie 'Ż' ma numer 379, a emoji numery powyżej stu tysięcy.",
           "question": "Czasem zamiast 'ż' widać krzaczki. Co mogło pójść nie tak, skoro litery to numery z tabeli?",
-          "task": "Zapisz swoje imię numerami z ord(). Daj je koledze, niech odczyta je przez chr()."
+          "task": "Zapisz swoje imię numerami z ord(). Daj je koledze, niech odczyta je przez chr().",
+          "clue": "Komputer nie zna liter. Każda litera, cyfra i emoji ma swój numer, i to on jest zapisywany."
         },
         {
           "slug": "piksel",
@@ -713,7 +824,12 @@
           "analogy": "Budujesz obrazek z kolorowych bloków w Minecrafcie. Z bliska widać kwadraty, z daleka widać smoka.",
           "programming": "Kolor piksela to trzy liczby od 0 do 255: czerwony, zielony, niebieski. (255, 0, 0) to czerwony, (0, 0, 0) to czarny.",
           "question": "Dlaczego mocno powiększone zdjęcie robi się kwadratowe? Czy da się dołożyć szczegóły, których nie było?",
-          "task": "Na kartce w kratkę narysuj obrazek 8x8, tylko czarne i białe pola. Zapisz go zerami i jedynkami. Kolega rysuje go z samych liczb."
+          "task": "Na kartce w kratkę narysuj obrazek 8x8, tylko czarne i białe pola. Zapisz go zerami i jedynkami. Kolega rysuje go z samych liczb.",
+          "forbidden": [
+            "punkt",
+            "ekran",
+            "obraz"
+          ]
         },
         {
           "slug": "typ-danych",
@@ -731,7 +847,12 @@
           "analogy": "Kolejka do zjeżdżalni: wiadomo, kto jest pierwszy, a kto ostatni. Ktoś może dojść na koniec albo zrezygnować.",
           "programming": "gracze = ['Ola', 'Kuba', 'Iga']. W Pythonie liczymy od zera, więc gracze[0] to Ola. W Scratch pierwsze miejsce ma numer 1.",
           "question": "Masz 100 wyników z gry. Dlaczego jedna lista jest lepsza niż 100 osobnych zmiennych?",
-          "task": "Zrób w Scratch listę 'najlepsze wyniki'. Po każdej grze dodaj wynik. Wyświetl, ile jest wyników i który jest największy."
+          "task": "Zrób w Scratch listę 'najlepsze wyniki'. Po każdej grze dodaj wynik. Wyświetl, ile jest wyników i który jest największy.",
+          "forbidden": [
+            "zakupy",
+            "kolejka",
+            "spis"
+          ]
         },
         {
           "slug": "tabela",
@@ -769,7 +890,12 @@
           "analogy": "Zasięg WiFi routera to pole. Im dalej — tym słabszy sygnał. Magnes przyciąga spinacze, ale nie z drugiego pokoju.",
           "programming": "W grze: 'jeśli odległość A-B < 100 pikseli, to A wpływa na B'. To programujesz pole!",
           "question": "Jakie niewidzialne 'pola' działają wokół ciebie teraz? (WiFi, grawitacja, ciepło...)",
-          "task": "'Magnes' — duszek przyciąga inne obiekty, gdy bliżej niż 150px. Im bliżej, tym mocniej."
+          "task": "'Magnes' — duszek przyciąga inne obiekty, gdy bliżej niż 150px. Im bliżej, tym mocniej.",
+          "forbidden": [
+            "zasięg",
+            "obszar",
+            "magnes"
+          ]
         },
         {
           "slug": "sila",
@@ -778,7 +904,12 @@
           "analogy": "Kopnięcie piłki = siła. Hamulec = siła. W grach: boost, gravity, knockback — to siły.",
           "programming": "Siła to zmiana prędkości: prędkość = prędkość + siła. Gravity to siła ciągnąca w dół co klatkę.",
           "question": "Dlaczego kopnięta piłka w końcu się zatrzymuje? Jakie siły na nią działają?",
-          "task": "Platformówka z grawitacją: co klatkę prędkośćY -= 1. Spacja = skok (prędkośćY = +15)."
+          "task": "Platformówka z grawitacją: co klatkę prędkośćY -= 1. Spacja = skok (prędkośćY = +15).",
+          "forbidden": [
+            "mocny",
+            "pchać",
+            "mięśnie"
+          ]
         },
         {
           "slug": "oddzialywanie",
@@ -798,7 +929,31 @@
           "question": "Jakie jest źródło dźwięku, który teraz słyszysz? A źródło prądu w gniazdku?",
           "task": "'Emiter cząstek' — duszek co 0.5s tworzy klona lecącego w losowym kierunku."
         }
-      ]
+      ],
+      "project": {
+        "slug": "pole-wplywu",
+        "title": "Zbuduj to w Scratchu: Pole wpływu",
+        "desc": "Interaktywna symulacja — obiekty wpływają na siebie w zależności od odległości.",
+        "steps": [
+          "Stwórz 'Źródło' — nieruchomy duszek w centrum",
+          "10 'cząstek' (klonów) poruszających się losowo",
+          "POLE: bliżej niż 150px → przyciąganie",
+          "Suwak 'siła pola' (1-10) — im wyższa, tym mocniej ciągnie",
+          "Drugie Źródło, które ODPYCHA",
+          "Bonus: kolor cząstek zależny od odległości (zielony → żółty → czerwony)"
+        ],
+        "concepts": [
+          "swiat-i-rzeczy/obiekt",
+          "oddzialywania-i-wplyw/pole",
+          "oddzialywania-i-wplyw/sila",
+          "oddzialywania-i-wplyw/oddzialywanie",
+          "oddzialywania-i-wplyw/zrodlo",
+          "wlasnosci-i-liczby/zmienna",
+          "zasady-i-reguly/zaleznosc",
+          "procesy-i-zmiany/wejscie-wyjscie",
+          "struktury-i-systemy/system"
+        ]
+      }
     },
     {
       "slug": "zasady-i-reguly",
@@ -849,7 +1004,13 @@
           "analogy": "Kliknąłeś 'Kup' (przyczyna) → straciłeś złoto, dostałeś przedmiot (skutek).",
           "programming": "W Scratch: 'kiedy klawisz spacja naciśnięty' (przyczyna), 'zmień y o 50' (skutek). Program to łańcuch przyczyn i skutków.",
           "question": "Padasz na rowerze. Jakie przyczyny? Jakie skutki? Czy skutek może być przyczyną kolejnej rzeczy?",
-          "task": "Łańcuch domina: 5 duszków w rzędzie. Popchnij pierwszego → uderza drugiego → itd."
+          "task": "Łańcuch domina: 5 duszków w rzędzie. Popchnij pierwszego → uderza drugiego → itd.",
+          "forbidden": [
+            "dlatego",
+            "powód",
+            "domino"
+          ],
+          "clue": "Coś się stało i z tego powodu stało się coś innego. Jak kostki domina."
         }
       ]
     },
@@ -875,7 +1036,12 @@
           "analogy": "Linia produkcyjna: surowiec → obróbka → produkt → sklep. Quest flow: NPC → zadanie → walka → nagroda.",
           "programming": "Dane płyną przez program: input() → obliczenia → print(). Wpływają, zmieniają się i wypływają.",
           "question": "Jak 'przepływa' paczka z internetu do twoich drzwi?",
-          "task": "Fabryka: kółko wchodzi z lewej → zmienia kolor → zmienia kształt → wychodzi z prawej."
+          "task": "Fabryka: kółko wchodzi z lewej → zmienia kolor → zmienia kształt → wychodzi z prawej.",
+          "forbidden": [
+            "woda",
+            "rzeka",
+            "płynąć"
+          ]
         },
         {
           "slug": "sygnal",
@@ -884,7 +1050,12 @@
           "analogy": "Powiadomienie na telefonie = sygnał. Dzwonek w szkole = sygnał. Mówi: REAGUJ!",
           "programming": "W Scratch blok 'nadaj wiadomość' wysyła sygnał, a 'kiedy otrzymam wiadomość' na niego czeka. Kliknięcie myszy to też sygnał.",
           "question": "Ile sygnałów odebrałeś w ciągu ostatniej godziny?",
-          "task": "Spacja → duszek 1 wysyła komunikat → duszek 2 skacze → duszek 3 zmienia kolor. Łańcuch sygnałów!"
+          "task": "Spacja → duszek 1 wysyła komunikat → duszek 2 skacze → duszek 3 zmienia kolor. Łańcuch sygnałów!",
+          "forbidden": [
+            "informacja",
+            "dzwonek",
+            "wysłać"
+          ]
         },
         {
           "slug": "reakcja",
@@ -902,7 +1073,8 @@
           "analogy": "Timelapse: kwiat kwitnie w 10 sekund, a normalnie trwa to dni. Zmiana jest ta sama, inne jest tempo.",
           "programming": "Animacja w Scratch: 'zawsze', a w środku 'następny kostium' i 'czekaj 0.1 sekundy'. Co chwilę zmienia się jedna mała rzecz.",
           "question": "Co zmienia się szybko (mrugnięcie: 0.3s)? Co wolno (góry: mm/rok)?",
-          "task": "Wykres życia rośliny: ziarno → kiełek → roślina → kwiat → owoc. Animuj wzrost."
+          "task": "Wykres życia rośliny: ziarno → kiełek → roślina → kwiat → owoc. Animuj wzrost.",
+          "clue": "Tu liczy się tempo: rzeczy rosną, maleją, przyspieszają i zwalniają. Eksplozja trwa chwilę, rdzewienie lata."
         },
         {
           "slug": "wejscie-wyjscie",
@@ -911,7 +1083,8 @@
           "analogy": "Ty: wejście = jedzenie, powietrze, informacje. Wyjście = energia, ruchy, słowa.",
           "programming": "Input: klawiatura, mysz. Output: ekran, głośnik. input() → przetwarzanie → print().",
           "question": "Jakie wejścia i wyjścia ma pralka? A szkoła?",
-          "task": "Czarna skrzynka: program przyjmuje liczbę, zwraca wynik. Kolega zgaduje CO robi twój program!"
+          "task": "Czarna skrzynka: program przyjmuje liczbę, zwraca wynik. Kolega zgaduje CO robi twój program!",
+          "clue": "To, co wpada do systemu, i to, co z niego wypada. Każdy system ma oba."
         }
       ]
     },
@@ -931,7 +1104,12 @@
           "analogy": "Otwierasz skrzynię z łupem. Wiesz, co MOŻE w niej być, ale nie wiesz, co dostaniesz.",
           "programming": "random.randint(1, 6) w Pythonie działa jak rzut kostką. W Scratch to blok 'losuj liczbę od 1 do 6'.",
           "question": "Pięć razy z rzędu wypadł orzeł. Czy teraz 'musi' wypaść reszka? Skąd moneta miałaby o tym wiedzieć?",
-          "task": "Napisz na kartce 20 'losowych' rzutów monetą z głowy. Potem rzuć naprawdę 20 razy. Porównaj: gdzie są dłuższe serie?"
+          "task": "Napisz na kartce 20 'losowych' rzutów monetą z głowy. Potem rzuć naprawdę 20 razy. Porównaj: gdzie są dłuższe serie?",
+          "forbidden": [
+            "kostka",
+            "przypadek",
+            "przewidzieć"
+          ]
         },
         {
           "slug": "szansa",
@@ -958,7 +1136,12 @@
           "analogy": "Gracz ma średnio 10 punktów na mecz. Może zawsze zdobywa 10, a może raz 0, raz 20. Średnia tego nie powie.",
           "programming": "srednia = sum(punkty) / len(punkty). Dodaj wszystkie, podziel przez liczbę elementów listy.",
           "question": "Czterech kolegów ma po 10 zł, a piąty 1000 zł. Średnia to 208 zł. Czy to dobrze opisuje tę grupę?",
-          "task": "Zmierzcie, ile sekund każdy wytrzyma na jednej nodze. Policzcie średnią. Ile osób ma wynik naprawdę blisko średniej?"
+          "task": "Zmierzcie, ile sekund każdy wytrzyma na jednej nodze. Policzcie średnią. Ile osób ma wynik naprawdę blisko średniej?",
+          "forbidden": [
+            "dodać",
+            "dzielić",
+            "ocena"
+          ]
         },
         {
           "slug": "probka",
@@ -1024,7 +1207,12 @@
           "analogy": "Drużyna: tank, healer, DPS — każdy robi co innego, razem pokonują bossa.",
           "programming": "Gra online: program na telefonie, serwer i zapisane wyniki. Usuń jedną część i całość przestaje działać.",
           "question": "Twoje ciało to system. Jakie podsystemy masz? Co jeśli jeden przestanie działać?",
-          "task": "Ekosystem: trawa rośnie, króliki jedzą trawę, lisy jedzą króliki. Obserwuj równowagę!"
+          "task": "Ekosystem: trawa rośnie, króliki jedzą trawę, lisy jedzą króliki. Obserwuj równowagę!",
+          "forbidden": [
+            "całość",
+            "część",
+            "razem"
+          ]
         },
         {
           "slug": "stan",
@@ -1033,7 +1221,12 @@
           "analogy": "Save game = zapisany stan. Pozycja, HP, ekwipunek, pora dnia — wszystko w jednym 'zdjęciu'.",
           "programming": "Stan programu to wartości wszystkich zmiennych w tej chwili: zycia = 2, poziom = 5, pauza = False. Zmień jedną i gra jest w innym stanie.",
           "question": "Jaki jest twój 'stan' teraz? Ile zmiennych potrzebujesz, żeby go opisać?",
-          "task": "Sygnalizator: CZERWONY → CZERWONY + ŻÓŁTY → ZIELONY → ŻÓŁTY → CZERWONY. Zmiana co 3s. Maszyna stanów!"
+          "task": "Sygnalizator: CZERWONY → CZERWONY + ŻÓŁTY → ZIELONY → ŻÓŁTY → CZERWONY. Zmiana co 3s. Maszyna stanów!",
+          "forbidden": [
+            "teraz",
+            "zapis",
+            "zdjęcie"
+          ]
         },
         {
           "slug": "konfiguracja",
@@ -1086,7 +1279,12 @@
           "analogy": "Internet = sieć komputerów. Instagram = sieć ludzi. Mózg = sieć neuronów.",
           "programming": "znajomi = {'Ola': ['Kuba', 'Iga'], 'Kuba': ['Ola']}. Ludzie to punkty, a znajomości to połączenia. Taka sieć to graf. Mapa ulic też nim jest.",
           "question": "Gdyby 1 serwer się zepsuł — czy cały internet przestałby działać? Dlaczego nie?",
-          "task": "6 'komputerów' połączonych liniami. Wyślij 'wiadomość' od jednego do drugiego — musi znaleźć drogę!"
+          "task": "6 'komputerów' połączonych liniami. Wyślij 'wiadomość' od jednego do drugiego — musi znaleźć drogę!",
+          "forbidden": [
+            "internet",
+            "pająk",
+            "połączyć"
+          ]
         },
         {
           "slug": "polaczenie",
@@ -1124,7 +1322,12 @@
           "analogy": "Huśtawka z dwiema osobami o tej samej wadze — stoi prosto. W Minecrafcie: piston pcha blok, a drugi pcha z drugiej strony — blok stoi w miejscu.",
           "programming": "Gra: HP bohatera = 100. Co sekundę traci 2 HP (trucizna), ale regeneruje 2 HP (mikstura). HP nie spada i nie rośnie — równowaga!",
           "question": "Przeciąganie liny: obie drużyny ciągną z całych sił, a lina stoi w miejscu. Dlaczego? Co się stanie, gdy jedna osoba puści?",
-          "task": "Zbiornik ma 50 litrów. Zrób dwa suwaki: 'dopływ' i 'odpływ'. Znajdź 3 ustawienia, przy których poziom wody stoi w miejscu. Co mają wspólnego?"
+          "task": "Zbiornik ma 50 litrów. Zrób dwa suwaki: 'dopływ' i 'odpływ'. Znajdź 3 ustawienia, przy których poziom wody stoi w miejscu. Co mają wspólnego?",
+          "forbidden": [
+            "waga",
+            "huśtawka",
+            "przewrócić"
+          ]
         },
         {
           "slug": "homeostaza",
@@ -1142,7 +1345,12 @@
           "analogy": "Mikrofon zbliżony do głośnika: dźwięk → głośnik → mikrofon → głośnik → jeszcze głośniej → PISZCZENIE! To sprzężenie zwrotne dodatnie. Termostat to sprzężenie ujemne — hamuje zmianę.",
           "programming": "W pętli nowe x zależy od starego x. x = x * 1.1 rośnie coraz szybciej (dodatnie). x = x * 0.9 maleje coraz wolniej (ujemne).",
           "question": "Kula śnieżna tocząc się po śniegu rośnie — im większa, tym więcej śniegu zbiera, tym szybciej rośnie. Jakie to sprzężenie? Gdzie się kończy?",
-          "task": "Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę ginie z głodu populacja × populacja / 1000, więc im większy tłok, tym większa część (ujemne — stabilizacja). Zacznij od 10 królików. Porównaj wykresy!"
+          "task": "Dwa eksperymenty: 1) populacja królików rośnie o 10% co turę (dodatnie — eksplozja!), 2) populacja rośnie o 10%, ale co turę ginie z głodu populacja × populacja / 1000, więc im większy tłok, tym większa część (ujemne — stabilizacja). Zacznij od 10 królików. Porównaj wykresy!",
+          "forbidden": [
+            "wracać",
+            "mikrofon",
+            "wynik"
+          ]
         },
         {
           "slug": "feedback-ujemny",
@@ -1222,7 +1430,12 @@
           "analogy": "Mapa w grze to model świata. Nie ma każdego drzewa — ma ważne punkty.",
           "programming": "Klasa to model obiektu. Klasa 'Gracz' opisuje tylko cechy ważne w grze (HP, pozycja).",
           "question": "Globus to model Ziemi. Co pomija? Czy istnieje idealny model?",
-          "task": "Model pogody: 3 zmienne (temperatura, wiatr, chmury). Na ich podstawie duszek mówi prognozę."
+          "task": "Model pogody: 3 zmienne (temperatura, wiatr, chmury). Na ich podstawie duszek mówi prognozę.",
+          "forbidden": [
+            "mapa",
+            "uproszczony",
+            "samolot"
+          ]
         },
         {
           "slug": "opis",
@@ -1287,7 +1500,12 @@
           "analogy": "A/B testing: deweloper daje 50% graczy nową broń. Sprawdza czy grają dłużej. Eksperyment!",
           "programming": "'Co się stanie jeśli podam -1?' Uruchamiasz, obserwujesz, uczysz się.",
           "question": "Jak sprawdzisz, czy rośliny rosną szybciej z muzyką? Zaprojektuj eksperyment.",
-          "task": "Czy for jest szybszy od while? Zmierz czas 1000 iteracji obu. Zapisz wynik."
+          "task": "Czy for jest szybszy od while? Zmierz czas 1000 iteracji obu. Zapisz wynik.",
+          "forbidden": [
+            "doświadczenie",
+            "laboratorium",
+            "próbować"
+          ]
         },
         {
           "slug": "hipoteza",
@@ -1296,7 +1514,12 @@
           "analogy": "Przed bossem: 'chyba jest słaby na ogień'. Hipoteza. Testujesz w walce.",
           "programming": "Przed debugowaniem: 'chyba błąd w pętli'. Dodajesz print() → sprawdzasz.",
           "question": "Wymyśl hipotezę o tym pokoju, którą sprawdzisz w 2 minuty.",
-          "task": "Hipoteza: 'im szybszy duszek, tym trudniej go kliknąć'. Gra testująca! 3 prędkości, mierz czas."
+          "task": "Hipoteza: 'im szybszy duszek, tym trudniej go kliknąć'. Gra testująca! 3 prędkości, mierz czas.",
+          "forbidden": [
+            "przypuszczenie",
+            "sprawdzić",
+            "myśleć"
+          ]
         },
         {
           "slug": "model-standardowy",
@@ -1379,7 +1602,12 @@
           "analogy": "Zamawiasz pizzę. 'Poproszę coś dobrego' i 'dużą margheritę bez oliwek' to dwa różne zamówienia.",
           "programming": "Zamiast 'napisz grę': 'Wyjaśnij krok po kroku, jak w Scratch zrobić skok. Nie podawaj gotowego projektu'.",
           "question": "O czym nie warto pisać do AI? (Podpowiedź: hasła, adres, sekrety twoje i kolegów.)",
-          "task": "Jedna osoba ma prosty rysunek i pisze polecenie. Druga rysuje tylko z niego. Poprawcie polecenie i spróbujcie jeszcze raz."
+          "task": "Jedna osoba ma prosty rysunek i pisze polecenie. Druga rysuje tylko z niego. Poprawcie polecenie i spróbujcie jeszcze raz.",
+          "forbidden": [
+            "napisać",
+            "pytanie",
+            "czat"
+          ]
         },
         {
           "slug": "sprawdzanie-odpowiedzi",
@@ -1408,7 +1636,12 @@
           "analogy": "Jeden klucz do domu, roweru i szafki. Zgubisz go raz i tracisz wszystko. Dlatego każde konto ma mieć własne hasło.",
           "programming": "Każda dodatkowa mała litera (bez polskich znaków) daje 26 razy więcej możliwości. Cztery litery więcej to prawie 457 000 razy więcej.",
           "question": "Co łatwiej zapamiętać, a trudniej zgadnąć: 'K0t!' czy cztery przypadkowe słowa połączone razem?",
-          "task": "Wymyśl PRZYKŁADOWE hasło z 4 przypadkowych słów i historyjkę, która je łączy. Nie używaj go nigdzie i nie mów prawdziwych haseł."
+          "task": "Wymyśl PRZYKŁADOWE hasło z 4 przypadkowych słów i historyjkę, która je łączy. Nie używaj go nigdzie i nie mów prawdziwych haseł.",
+          "forbidden": [
+            "sekret",
+            "logować",
+            "konto"
+          ]
         },
         {
           "slug": "dane-osobowe",
@@ -1426,7 +1659,12 @@
           "analogy": "Wysyłasz pudełko zamknięte na kłódkę. Listonosz je niesie, ale nie zajrzy do środka.",
           "programming": "Szyfr Cezara przesuwa litery: przy kluczu 3 'A' staje się 'D'. Prawdziwe szyfry są dużo trudniejsze. Używa ich strona z 'https'.",
           "question": "Szyfr Cezara ma tylko 25 użytecznych kluczy (dla 26 liter). Ile czasu zajmie komputerowi sprawdzenie wszystkich?",
-          "task": "Zaszyfruj wiadomość szyfrem Cezara i podaj ją bez klucza. Czy kolega ją złamie? Potem napiszcie program, który sprawdza wszystkie klucze."
+          "task": "Zaszyfruj wiadomość szyfrem Cezara i podaj ją bez klucza. Czy kolega ją złamie? Potem napiszcie program, który sprawdza wszystkie klucze.",
+          "forbidden": [
+            "klucz",
+            "tajny",
+            "kod"
+          ]
         },
         {
           "slug": "podszywanie-sie",
@@ -1469,50 +1707,81 @@
   ],
   "games": [
     {
-      "title": "🎲 Łańcuch pojęć",
-      "players": "4-15 osób, 2 drużyny",
-      "time": "15 min",
-      "rules": "Losujecie kartę z pojęciem. 60 sekund na wyjaśnienie BEZ nazwy i 3 słów zakazanych. Odgadnięte = 1 pkt. Bonus: analogia z programowania = +1 pkt!",
-      "materials": "Karty z pojęciami, timer"
+      "slug": "co-to-za-pojecie",
+      "icon": "❓",
+      "title": "Co to za pojęcie?",
+      "color": "#5c6bc0",
+      "dim": "#e8eaf6",
+      "desc": "Czytasz wyjaśnienie i wybierasz pojęcie, które do niego pasuje.",
+      "solo": "Wybierz dział i odpowiadaj. Jeśli utkniesz, weź podpowiedź. Na końcu powtórzysz to, co poszło źle.",
+      "group": {
+        "players": "2-30 osób, drużyny",
+        "time": "10 min",
+        "rules": "Wyświetlcie grę na dużym ekranie. Każda drużyna pisze odpowiedź na kartce i wszyscy pokazują ją naraz. Dobra odpowiedź to 1 punkt."
+      },
+      "print": "Arkusz dla każdego działu: wpisz pojęcia z ramki przy wyjaśnieniach. Odpowiedzi są na ostatniej stronie."
     },
     {
-      "title": "🧩 Buduj system",
-      "players": "3-5 osób / grupa",
-      "time": "20 min",
-      "rules": "10 losowych elementów (router, żarówka, bateria...). Ułóżcie SYSTEM: narysujcie połączenia, opiszcie przepływ, I/O. Prezentacja + głosowanie.",
-      "materials": "Kartki z elementami, duże arkusze, markery"
+      "slug": "fiszki",
+      "icon": "🃏",
+      "title": "Fiszki",
+      "color": "#00897b",
+      "dim": "#e0f2f1",
+      "desc": "Przypominasz sobie, co znaczy pojęcie, i sprawdzasz, czy dobrze pamiętasz.",
+      "solo": "Powiedz na głos, co znaczy pojęcie, i dopiero wtedy odsłoń wyjaśnienie. To, czego jeszcze nie umiesz, wróci na końcu. Postęp zapisuje się tylko w tej przeglądarce.",
+      "group": {
+        "players": "2 osoby na talię",
+        "time": "10 min",
+        "rules": "Jedna osoba czyta pojęcie, druga je wyjaśnia. Po 5 fiszkach zamiana."
+      },
+      "print": "Wytnij paski i zegnij je na pół: z jednej strony pojęcie, z drugiej wyjaśnienie."
     },
     {
-      "title": "🔬 Naukowiec vs Programista",
-      "players": "Cała klasa, 2 drużyny",
-      "time": "15 min",
-      "rules": "Zjawisko (np. piłka odbija się). 'Naukowcy' wyjaśniają naukowo (siła, energia). 'Programiści' opisują jak to zakodować (zmienne, warunki). Punkty za użycie pojęć z lekcji!",
-      "materials": "Lista zjawisk, tablica"
+      "slug": "lancuch-pojec",
+      "icon": "🎲",
+      "title": "Łańcuch pojęć",
+      "color": "#c8480c",
+      "dim": "#fdeee3",
+      "desc": "Wyjaśniasz pojęcie bez jego nazwy i bez trzech zakazanych słów.",
+      "solo": "Napisz własne wyjaśnienie. Gra pilnuje zakazanych słów, a potem pokaże nasze wyjaśnienie do porównania.",
+      "group": {
+        "players": "4-15 osób, 2 drużyny",
+        "time": "15 min",
+        "rules": "Jedna osoba bierze telefon albo kartę i wyjaśnia pojęcia swojej drużynie przez 60 sekund. Nie wolno użyć nazwy ani zakazanych słów. Odgadnięte pojęcie to 1 punkt, a analogia z programowania to dodatkowy punkt."
+      },
+      "print": "Wytnij karty i potasuj. Potrzebny jest też stoper."
+    },
+    {
+      "slug": "buduj-system",
+      "icon": "🧩",
+      "title": "Buduj system",
+      "color": "#8e24aa",
+      "dim": "#f6e8f9",
+      "desc": "Z 10 elementów układasz działający system i rysujesz, co z czym się łączy.",
+      "solo": "Narysuj elementy na kartce i połącz je strzałkami. Zaznacz, co wchodzi do systemu, a co z niego wychodzi. Potem porównaj z przykładem. Twój system może być inny.",
+      "group": {
+        "players": "3-5 osób w grupie",
+        "time": "20 min",
+        "rules": "Każda grupa dostaje zestaw 10 elementów i układa z nich system: rysuje połączenia, opisuje przepływ, wejścia i wyjścia. Na koniec grupy pokazują swoje systemy i głosują na najlepszy."
+      },
+      "print": "Wytnij elementy, każdy zestaw osobno. Przygotuj duży arkusz i markery. Przykładowe rozwiązania są na ostatniej stronie."
+    },
+    {
+      "slug": "naukowiec-i-programista",
+      "icon": "🔬",
+      "title": "Naukowiec i programista",
+      "color": "#0277bd",
+      "dim": "#e1f1fb",
+      "desc": "Jedno zjawisko wyjaśniasz na dwa sposoby: jak działa i jak je zaprogramować.",
+      "solo": "Najpierw wyjaśnij zjawisko jak naukowiec, potem zaplanuj je jak programista. Dopiero wtedy odsłoń przykładowe odpowiedzi.",
+      "group": {
+        "players": "cała grupa, 2 drużyny",
+        "time": "15 min",
+        "rules": "Naukowcy wyjaśniają, dlaczego zjawisko się dzieje. Programiści mówią, jak je zakodować. Za każde dobrze użyte pojęcie drużyna dostaje 1 punkt. Po każdym zjawisku zamiana ról."
+      },
+      "print": "Wytnij paski i zegnij je na pół: z jednej strony zjawisko, z drugiej odpowiedzi dla osoby prowadzącej."
     }
   ],
-  "project": {
-    "title": "🚀 Symulacja 'Pole wpływu'",
-    "desc": "Interaktywna symulacja — obiekty wpływają na siebie w zależności od odległości.",
-    "steps": [
-      "Stwórz 'Źródło' — nieruchomy duszek w centrum",
-      "10 'cząstek' (klonów) poruszających się losowo",
-      "POLE: bliżej niż 150px → przyciąganie",
-      "Suwak 'siła pola' (1-10) — im wyższa, tym mocniej ciągnie",
-      "Drugie Źródło, które ODPYCHA",
-      "Bonus: kolor cząstek zależny od odległości (zielony → żółty → czerwony)"
-    ],
-    "concepts": [
-      "obiekt",
-      "pole",
-      "siła",
-      "oddziaływanie",
-      "źródło",
-      "zmienna",
-      "zależność",
-      "I/O",
-      "system"
-    ]
-  },
   "presentations": {
     "algorytmy-pl": {
       "title": "Krok po Kroku",
@@ -1578,5 +1847,159 @@
       "title": "Języki Programowania",
       "level": "15-19 lat"
     }
-  }
+  },
+  "systems": [
+    {
+      "title": "Inteligentna lampa",
+      "elements": [
+        "żarówka",
+        "czujnik ruchu",
+        "czujnik światła",
+        "bateria",
+        "panel słoneczny",
+        "przewód",
+        "przełącznik",
+        "telefon",
+        "router",
+        "program"
+      ],
+      "example": "Panel słoneczny ładuje baterię, a bateria przewodem zasila żarówkę. Czujniki ruchu i światła wysyłają sygnały do programu. Gdy jest ciemno i ktoś idzie, program włącza żarówkę. Telefon przez router zmienia ustawienia, a przełącznik wyłącza wszystko ręcznie. Wejście: ruch i światło. Wyjście: świecenie."
+    },
+    {
+      "title": "Gra online",
+      "elements": [
+        "gracz",
+        "pad",
+        "konsola",
+        "ekran",
+        "głośnik",
+        "router",
+        "serwer",
+        "baza wyników",
+        "drugi gracz",
+        "zegar"
+      ],
+      "example": "Gracz naciska pad, a konsola wysyła ruch przez router na serwer. Serwer łączy go z ruchem, który przysłał drugi gracz, pilnuje czasu na zegarze i zapisuje punkty w bazie wyników. Konsola pokazuje wynik na ekranie i gra dźwięk z głośnika. Wejście: przyciski. Wyjście: obraz i dźwięk."
+    },
+    {
+      "title": "Akwarium",
+      "elements": [
+        "ryba",
+        "woda",
+        "roślina",
+        "lampa",
+        "filtr",
+        "pompa",
+        "grzałka",
+        "termometr",
+        "karma",
+        "człowiek"
+      ],
+      "example": "Człowiek daje karmę rybie. Pompa przepycha wodę przez filtr, który ją czyści. Roślina dzięki lampie wytwarza tlen dla ryby. Termometr mierzy wodę i gdy jest za zimno, włącza się grzałka, a gdy dość ciepło, wyłącza. To sprzężenie zwrotne ujemne. Wejście: karma, światło, prąd. Wyjście: ciepło i zanieczyszczenia w filtrze."
+    },
+    {
+      "title": "Szkolna stacja pogody",
+      "elements": [
+        "termometr",
+        "deszczomierz",
+        "wiatromierz",
+        "mikrokomputer",
+        "bateria",
+        "karta pamięci",
+        "antena",
+        "komputer w klasie",
+        "wykres",
+        "uczeń"
+      ],
+      "example": "Termometr, deszczomierz i wiatromierz wysyłają pomiary do mikrokomputera, który działa na baterię. Mikrokomputer zapisuje je na karcie pamięci i wysyła przez antenę do komputera w klasie. Komputer rysuje wykres, a uczeń sprawdza, czy brać kurtkę. Wejście: temperatura, deszcz, wiatr. Wyjście: wykres."
+    },
+    {
+      "title": "Automat z napojami",
+      "elements": [
+        "moneta",
+        "czytnik monet",
+        "klawiatura",
+        "licznik pieniędzy",
+        "silnik",
+        "puszka",
+        "lodówka",
+        "wyświetlacz",
+        "czujnik puszek",
+        "klient"
+      ],
+      "example": "Klient wrzuca monetę, czytnik ją rozpoznaje, a licznik dodaje pieniądze. Klient wybiera numer na klawiaturze. Jeśli pieniędzy wystarczy i czujnik widzi puszkę, silnik ją wypycha. Jeśli nie, wyświetlacz pokazuje komunikat. Lodówka cały czas chłodzi puszki. Wejście: moneta i numer. Wyjście: puszka i komunikat."
+    }
+  ],
+  "phenomena": [
+    {
+      "title": "Piłka odbija się od podłogi",
+      "science": "Przy uderzeniu piłka się ściska, a potem rozpręża i odpycha od podłogi. Za każdym razem traci trochę energii, więc odbija się coraz niżej.",
+      "code": "Zmienna prędkość_y. Co klatkę odejmij grawitację. Jeśli piłka dotyka podłogi, zmień znak prędkości i pomnóż ją przez 0.8."
+    },
+    {
+      "title": "Lód topi się w szklance",
+      "science": "Ciepło z otoczenia przechodzi do lodu. Cząsteczki drgają coraz mocniej, aż przestają trzymać się w sztywnym układzie.",
+      "code": "Zmienna lód = 100. Powtarzaj: jeśli temperatura jest większa od 0, zmniejsz lód. Gdy lód = 0, zmień kostium na wodę."
+    },
+    {
+      "title": "Dzień zmienia się w noc",
+      "science": "Ziemia obraca się wokół własnej osi w około 24 godziny, więc raz jesteśmy po stronie Słońca, raz po przeciwnej.",
+      "code": "Zmienna godzina rośnie w pętli od 0 do 23 i wraca do 0. Jeśli jest między 6 a 20, pokaż jasne tło, w przeciwnym razie ciemne."
+    },
+    {
+      "title": "Magnes przyciąga spinacz",
+      "science": "Wokół magnesu jest pole magnetyczne. Działa na żelazo w spinaczu siłą, która rośnie, gdy spinacz jest bliżej.",
+      "code": "Zmierz odległość do magnesu. Jeśli jest mniejsza niż 150, przesuń spinacz w jego stronę. Im bliżej, tym większy krok."
+    },
+    {
+      "title": "Echo w górach",
+      "science": "Dźwięk to fala. Odbija się od skały i wraca, a że potrzebuje na to czasu, słyszysz go drugi raz.",
+      "code": "Nagraj dźwięk. Czekaj tyle, ile trwa droga tam i z powrotem. Zagraj go jeszcze raz, ciszej."
+    },
+    {
+      "title": "Plotka rozchodzi się po szkole",
+      "science": "Każda osoba mówi kilku następnym, więc wiedzących przybywa coraz szybciej. To sprzężenie zwrotne dodatnie. Zwalnia, gdy prawie wszyscy już wiedzą.",
+      "code": "Lista osób, które wiedzą. W pętli każda z nich dodaje do listy dwie losowe osoby. Zatrzymaj, gdy na liście są wszyscy."
+    },
+    {
+      "title": "Cień jest długi wieczorem",
+      "science": "Słońce jest wtedy nisko, światło pada pod małym kątem i człowiek zasłania dłuższy kawałek ziemi.",
+      "code": "Długość cienia zależy od zmiennej wysokość_słońca: im jest mniejsza, tym większą długość ustaw."
+    },
+    {
+      "title": "Rower hamuje",
+      "science": "Klocki trą o koło. Tarcie zamienia energię ruchu w ciepło, więc rower zwalnia.",
+      "code": "Jeśli hamulec jest wciśnięty, co klatkę zmniejsz prędkość. Jeśli prędkość jest mniejsza od 0, ustaw 0."
+    },
+    {
+      "title": "Roślina rośnie w stronę okna",
+      "science": "Po ciemniejszej stronie łodyga rośnie szybciej, więc wygina się do światła.",
+      "code": "W pętli porównaj światło z lewej i z prawej. Obróć łodygę o 1 stopień w jaśniejszą stronę i dodaj kawałek."
+    },
+    {
+      "title": "Woda wrze w czajniku",
+      "science": "Grzałka dostarcza energię. Około 100 stopni woda zamienia się w parę w całej objętości i powstają bąble.",
+      "code": "Powtarzaj aż temperatura = 100: zwiększ temperaturę o 1. Potem twórz klony bąbli i wyłącz grzałkę."
+    },
+    {
+      "title": "Kostka do gry",
+      "science": "O wyniku decydują drobne różnice w rzucie, których nie umiemy zmierzyć, więc jest dla nas losowy. Każda ścianka ma szansę 1 na 6.",
+      "code": "Wylosuj liczbę od 1 do 6. Rzuć tysiąc razy, policz wyniki na liście i sprawdź, czy każdy wypada podobnie często."
+    },
+    {
+      "title": "Huśtawka się waha",
+      "science": "Grawitacja ciągnie ją do najniższego punktu, ale rozpędzona mija go i leci dalej. To oscylacja. Bez popychania tarcie w końcu ją zatrzyma.",
+      "code": "Co klatkę zmień prędkość o małą część wychylenia, ale w przeciwną stronę. Potem dodaj prędkość do wychylenia."
+    },
+    {
+      "title": "Balon klei się do ściany",
+      "science": "Po potarciu balon zbiera elektrony i ma ładunek ujemny. Odpycha elektrony w ścianie, więc bliżej zostaje ładunek dodatni, który go przyciąga.",
+      "code": "Zmienna ładunek rośnie, gdy pocierasz balon myszką. Jeśli ładunek > 10 i balon dotyka ściany, zatrzymaj go tam."
+    },
+    {
+      "title": "Korek na ulicy",
+      "science": "Jeden kierowca hamuje, następny musi zahamować trochę mocniej i zwolnienie przesuwa się do tyłu. Korek powstaje, choć nikt go nie planował. To emergencja.",
+      "code": "Każde auto to klon. Jeśli odległość do auta z przodu jest mała, zwolnij, w przeciwnym razie przyspiesz. Korek pojawi się sam."
+    }
+  ]
 }

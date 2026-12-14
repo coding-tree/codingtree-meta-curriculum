@@ -4,80 +4,47 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Coding Tree — Curriculum Map</title>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fundamenty/styl.css">
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
+/* Kolory poziomów; reszta wyglądu jest w fundamenty/styl.css. */
 :root {
-  --bg: #0a0e17;
-  --card: #111827;
-  --card-hover: #1a2234;
-  --border: #1e293b;
-  --green-dim: #064e3b;
-  --green: #10b981;
-  --green-bright: #34d399;
-  --cyan: #06b6d4;
-  --cyan-dim: #0e4f5c;
-  --amber: #f59e0b;
-  --amber-dim: #713f12;
-  --violet: #8b5cf6;
-  --violet-dim: #3b1f7a;
-  --rose: #f43f5e;
-  --rose-dim: #6b1a2a;
-  --text: #e2e8f0;
-  --text-muted: #94a3b8;
-  --text-dim: #8592a6;
-  --green-text: #6ee7b7;
-  --cyan-text: #67e8f9;
-  --amber-text: #fcd34d;
-  --violet-text: #c4b5fd;
-  --trunk: #365314;
+  --bg: #ffffff;
+  --card: #f4f5fa;
+  --border: #dfe2ea;
+  --text: #1d2233;
+  --text-muted: #565d73;
+  --text-dim: #565d73;
+  --green: #0f9d6b;
+  --green-dim: #d9f2e6;
+  --green-text: #046c4e;
+  --cyan: #0891b2;
+  --cyan-dim: #d8f0f6;
+  --cyan-text: #0b6275;
+  --amber: #d98300;
+  --amber-dim: #fdebcd;
+  --amber-text: #844700;
+  --violet: #7c4ddb;
+  --violet-dim: #ebe4fc;
+  --violet-text: #5b35b5;
 }
-
-body { background: var(--bg); font-family: 'Outfit', sans-serif; color: var(--text); }
+button { font: inherit; }
 </style>
 </head>
-<body>
+<body style="--deep: #1f6b3b; --dim: #e4f3e8">
+<div class="site"><div class="wrap">
+  <a class="home" href="../">Coding Tree</a>
+  <nav aria-label="Meta Curriculum">
+    <a href="./" aria-current="true">Mapa pasów</a>
+    <a href="../fundamenty/">Fundamenty</a>
+  </nav>
+</div></div>
 <div id="root"></div>
 <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
 <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 <script type="text/babel">
 const { useState, useRef, useEffect } = React;
-
-const STYLE = `
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
-:root {
-  --bg: #0a0e17;
-  --card: #111827;
-  --card-hover: #1a2234;
-  --border: #1e293b;
-  --green-dim: #064e3b;
-  --green: #10b981;
-  --green-bright: #34d399;
-  --cyan: #06b6d4;
-  --cyan-dim: #0e4f5c;
-  --amber: #f59e0b;
-  --amber-dim: #713f12;
-  --violet: #8b5cf6;
-  --violet-dim: #3b1f7a;
-  --rose: #f43f5e;
-  --rose-dim: #6b1a2a;
-  --text: #e2e8f0;
-  --text-muted: #94a3b8;
-  --text-dim: #8592a6;
-  --green-text: #6ee7b7;
-  --cyan-text: #67e8f9;
-  --amber-text: #fcd34d;
-  --violet-text: #c4b5fd;
-  --trunk: #365314;
-}
-
-body { background: var(--bg); font-family: 'Outfit', sans-serif; color: var(--text); }
-`;
 
 /* ─── DATA: Moduły i ścieżki ─── */
 
@@ -259,10 +226,10 @@ const MODULES = [
 ];
 
 const LEVEL_COLORS = {
-  explorer: { main: "var(--green)", dim: "var(--green-dim)", bright: "var(--green-bright)", text: "var(--green-text)" },
-  builder: { main: "var(--cyan)", dim: "var(--cyan-dim)", bright: "var(--cyan)", text: "var(--cyan-text)" },
-  creator: { main: "var(--amber)", dim: "var(--amber-dim)", bright: "var(--amber)", text: "var(--amber-text)" },
-  developer: { main: "var(--violet)", dim: "var(--violet-dim)", bright: "var(--violet)", text: "var(--violet-text)" },
+  explorer: { main: "var(--green)", dim: "var(--green-dim)", text: "var(--green-text)" },
+  builder: { main: "var(--cyan)", dim: "var(--cyan-dim)", text: "var(--cyan-text)" },
+  creator: { main: "var(--amber)", dim: "var(--amber-dim)", text: "var(--amber-text)" },
+  developer: { main: "var(--violet)", dim: "var(--violet-dim)", text: "var(--violet-text)" },
 };
 
 /* ─── DATA: Stopnie i ścieżki boczne ───
@@ -459,7 +426,7 @@ const StepTag = ({ mod }) => {
       data-step={mod.step}
       style={{
         display: "inline-block", maxWidth: "100%",
-        fontSize: 11, color: "var(--text-muted)",
+        fontSize: 14, color: "var(--text-muted)",
         border: "1px solid var(--border)", background: "var(--bg)",
         padding: "2px 8px", borderRadius: 6, overflowWrap: "break-word",
       }}
@@ -494,10 +461,10 @@ const ModuleButton = ({ mod, isSelected, onClick }) => {
         background: colors.dim, color: "var(--text)",
         border: `2px solid ${isSelected ? colors.main : "transparent"}`,
         borderRadius: 10, padding: "8px 12px", cursor: "pointer",
-        fontFamily: "'Outfit', sans-serif", fontSize: 13, fontWeight: 500, textAlign: "left",
+        fontSize: 15, fontWeight: 600, textAlign: "left",
       }}
     >
-      <span style={{ fontFamily: "'Fira Code', monospace", fontSize: 12, color: colors.text, marginRight: 8 }}>{mod.id}</span>
+      <span style={{ fontSize: 15, color: colors.text, marginRight: 8 }}>{mod.id}</span>
       {mod.title} <span aria-hidden="true">{isSelected ? "▴" : "▾"}</span>
     </button>
   );
@@ -516,12 +483,12 @@ const StepRow = ({ step, selected, onSelect }) => {
         <div style={{ display: "flex", gap: 14, alignItems: "center" }}>
           {step.belt && <BeltSwatch belt={step.belt} />}
           <div style={{ minWidth: 0 }}>
-            <h3 style={{ fontSize: 16, fontWeight: 600 }}>{step.name}</h3>
-            {step.skill && <div style={{ fontSize: 14, color: "var(--text-muted)" }}>{step.skill}</div>}
+            <h3 style={{ fontSize: 20 }}>{step.name}</h3>
+            {step.skill && <div style={{ fontSize: 16, color: "var(--text-muted)" }}>{step.skill}</div>}
           </div>
         </div>
         {step.tools && (
-          <div style={{ fontSize: 12, color: "var(--text-dim)", marginTop: 10, lineHeight: 1.5 }}>
+          <div style={{ fontSize: 15, color: "var(--text-dim)", marginTop: 10, lineHeight: 1.5 }}>
             Narzędzia: {step.tools.join(", ")}
           </div>
         )}
@@ -536,7 +503,7 @@ const StepRow = ({ step, selected, onSelect }) => {
           <div style={{ display: "flex", flexWrap: "wrap", gap: "4px 16px", marginTop: 12 }}>
             {step.materials.map(item => (
               <a key={item.url} href={item.url} target="_blank" rel="noopener" style={{
-                fontSize: 13, color: "var(--cyan-text)", padding: "4px 0",
+                fontSize: 16, fontWeight: 700, color: "var(--deep)", textUnderlineOffset: 3, padding: "4px 0",
               }}>
                 {item.title} <span aria-hidden="true">↗</span>
               </a>
@@ -544,7 +511,7 @@ const StepRow = ({ step, selected, onSelect }) => {
           </div>
         )}
         {modules.length === 0 && step.materials.length === 0 && (
-          <div style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 12 }}>Materiały na zajęciach</div>
+          <div style={{ fontSize: 15, color: "var(--text-muted)", marginTop: 12 }}>Materiały na zajęciach</div>
         )}
       </div>
       {selectedMod && <Details mod={selectedMod} onClose={() => onSelect(selectedMod.id)} />}
@@ -572,7 +539,7 @@ const DetailPanel = ({ mod, onClose }) => {
   const Section = ({ title, children }) => (
     <div style={{ marginBottom: 22 }}>
       <div style={{
-        fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1.5,
+        fontSize: 14, fontWeight: 700,
         color: colors.text, marginBottom: 8,
       }}>
         {title}
@@ -592,28 +559,28 @@ const DetailPanel = ({ mod, onClose }) => {
     }}>
       <div style={{
         position: "absolute", top: 0, left: 0, right: 0, height: 4,
-        background: `linear-gradient(90deg, ${colors.main}, ${colors.bright || colors.main})`,
+        background: colors.main,
       }} />
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 20 }}>
         <div>
           <div style={{ display: "flex", gap: 10, alignItems: "center", marginBottom: 6 }}>
             <span style={{
-              fontFamily: "'Fira Code', monospace", fontSize: 13, fontWeight: 500,
+              fontSize: 15, fontWeight: 600,
               color: colors.text, background: colors.dim,
               padding: "4px 10px", borderRadius: 6,
             }}>
               {mod.id}
             </span>
             <span style={{
-              fontSize: 11, background: colors.dim, color: colors.text,
+              fontSize: 14, background: colors.dim, color: colors.text,
               padding: "3px 8px", borderRadius: 6,
             }}>
               {level.icon} {level.label} ({level.age} lat)
             </span>
           </div>
           <h2 style={{ fontSize: 24, fontWeight: 700, marginBottom: 4 }}>{mod.title}</h2>
-          <div style={{ fontSize: 14, color: "var(--text-muted)" }}>{mod.subtitle}</div>
+          <div style={{ fontSize: 16, color: "var(--text-muted)" }}>{mod.subtitle}</div>
         </div>
         <button
           type="button"
@@ -622,7 +589,7 @@ const DetailPanel = ({ mod, onClose }) => {
           style={{
             background: "var(--border)", border: "none", borderRadius: 8,
             width: 32, height: 32, cursor: "pointer", color: "var(--text-muted)",
-            fontSize: 18, display: "flex", alignItems: "center", justifyContent: "center",
+            fontSize: 26, display: "flex", alignItems: "center", justifyContent: "center",
           }}
         >×</button>
       </div>
@@ -638,13 +605,13 @@ const DetailPanel = ({ mod, onClose }) => {
           <div key={i} style={{
             background: "var(--bg)", borderRadius: 10, padding: "10px 14px", flex: "1 1 120px",
           }}>
-            <div style={{ fontSize: 10, color: "var(--text-dim)", textTransform: "uppercase", letterSpacing: 1, marginBottom: 4 }}>{item.label}</div>
-            <div style={{ fontSize: 14, fontWeight: 500 }}>{item.value}</div>
+            <div style={{ fontSize: 14, color: "var(--text-dim)", marginBottom: 4 }}>{item.label}</div>
+            <div style={{ fontSize: 16, fontWeight: 600 }}>{item.value}</div>
           </div>
         ))}
       </div>
 
-      <div style={{ fontSize: 14, color: "var(--text-muted)", lineHeight: 1.7, marginBottom: 22 }}>
+      <div style={{ fontSize: 16, color: "var(--text-muted)", lineHeight: 1.7, marginBottom: 22 }}>
         {mod.summary}
       </div>
 
@@ -652,7 +619,7 @@ const DetailPanel = ({ mod, onClose }) => {
         <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
           {mod.skills.map((skill, i) => (
             <span key={i} style={{
-              fontSize: 12, background: colors.dim, color: colors.text,
+              fontSize: 15, background: colors.dim, color: colors.text,
               padding: "5px 10px", borderRadius: 8,
             }}>
               {skill}
@@ -665,7 +632,7 @@ const DetailPanel = ({ mod, onClose }) => {
         <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
           {mod.tools.map((tool, i) => (
             <span key={i} style={{
-              fontSize: 12, background: "var(--bg)", color: "var(--text)",
+              fontSize: 15, background: "var(--bg)", color: "var(--text)",
               padding: "5px 10px", borderRadius: 8, border: "1px solid var(--border)",
             }}>
               {tool}
@@ -678,7 +645,7 @@ const DetailPanel = ({ mod, onClose }) => {
         <div style={{
           background: "var(--bg)", borderRadius: 10, padding: 14,
           borderLeft: `3px solid ${colors.main}`,
-          fontSize: 13, lineHeight: 1.6, color: "var(--text)",
+          fontSize: 15, lineHeight: 1.6, color: "var(--text)",
         }}>
           🎯 {mod.project}
         </div>
@@ -689,7 +656,7 @@ const DetailPanel = ({ mod, onClose }) => {
           {mod.outcomes.map((outcome, i) => (
             <div key={i} style={{
               display: "flex", gap: 8, alignItems: "flex-start",
-              fontSize: 13, color: "var(--text-muted)", lineHeight: 1.5,
+              fontSize: 15, color: "var(--text-muted)", lineHeight: 1.5,
             }}>
               <span style={{ color: colors.text, flexShrink: 0 }}>✓</span>
               {outcome}
@@ -705,7 +672,7 @@ const DetailPanel = ({ mod, onClose }) => {
               const next = MODULES.find(m => m.id === id);
               return next ? (
                 <span key={id} style={{
-                  fontSize: 12, background: LEVEL_COLORS[next.level].dim,
+                  fontSize: 15, background: LEVEL_COLORS[next.level].dim,
                   color: LEVEL_COLORS[next.level].text,
                   padding: "5px 10px", borderRadius: 8,
                 }}>
@@ -738,30 +705,21 @@ function CodingTreeMap() {
   }, 0);
 
   return (
-    <div style={{ minHeight: "100vh", background: "var(--bg)", fontFamily: "'Outfit', sans-serif", color: "var(--text)" }}>
-      <style>{STYLE}</style>
-
-      {/* Header */}
-      <div style={{
-        padding: "32px 24px 24px",
-        borderBottom: "1px solid var(--border)",
-        background: "linear-gradient(180deg, #0f1a2e 0%, var(--bg) 100%)",
-      }}>
-        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8 }}>
-            <span style={{ fontSize: 32 }}>🌳</span>
-            <h1 style={{ fontSize: 28, fontWeight: 800, letterSpacing: -0.5 }}>
-              Coding Tree
-              <span style={{ color: "var(--green)", marginLeft: 8 }}>Curriculum Map</span>
-            </h1>
-          </div>
-          <p style={{ fontSize: 14, color: "var(--text-muted)", maxWidth: 600, lineHeight: 1.6 }}>
+    <>
+      <header><div className="wrap">
+        <span className="icon" aria-hidden="true">🌳</span>
+        <div>
+          <h1>Curriculum Map</h1>
+          <p>
             Droga od Baby Bird do czarnego pasa dla grup 9-17 lat.{" "}
-            {RANKS.length} stopni • {SIDE_PATHS.length} ścieżki boczne • {MODULES.length} modułów (~{totalWeeks} tygodni)
+            {RANKS.length} stopni, {SIDE_PATHS.length} ścieżki boczne, {MODULES.length} modułów (~{totalWeeks} tygodni)
           </p>
+        </div>
+      </div></header>
 
+      <main className="wrap">
           {/* Stats row */}
-          <div style={{ display: "flex", gap: 12, marginTop: 18, flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
             {levelGroups.map(lg => (
               <div key={lg.id} style={{
                 background: LEVEL_COLORS[lg.id].dim,
@@ -769,10 +727,10 @@ function CodingTreeMap() {
                 display: "flex", alignItems: "center", gap: 8,
               }}>
                 <span>{lg.icon}</span>
-                <span style={{ fontSize: 13, fontWeight: 600, color: LEVEL_COLORS[lg.id].text }}>
+                <span style={{ fontSize: 15, fontWeight: 600, color: LEVEL_COLORS[lg.id].text }}>
                   {lg.label}
                 </span>
-                <span style={{ fontSize: 11, color: "var(--text)" }}>
+                <span style={{ fontSize: 14, color: "var(--text)" }}>
                   {lg.age} lat • {lg.ranks.length} stopnie
                 </span>
               </div>
@@ -780,7 +738,7 @@ function CodingTreeMap() {
           </div>
 
           {/* View toggle */}
-          <div style={{ display: "flex", gap: 4, marginTop: 16 }}>
+          <div style={{ display: "flex", gap: 8, margin: "20px 0 32px" }}>
             {[
               { id: "map", label: "🗺 Mapa pasów" },
               { id: "list", label: "📋 Lista modułów" },
@@ -791,21 +749,17 @@ function CodingTreeMap() {
                 aria-pressed={viewMode === v.id}
                 onClick={() => setViewMode(v.id)}
                 style={{
-                  background: viewMode === v.id ? "var(--card)" : "transparent",
-                  border: `1px solid ${viewMode === v.id ? "var(--border)" : "transparent"}`,
+                  background: viewMode === v.id ? "var(--deep)" : "var(--dim)",
+                  border: "none", minHeight: 44,
                   borderRadius: 8, padding: "7px 14px",
-                  fontSize: 13, color: viewMode === v.id ? "var(--text)" : "var(--text-dim)",
-                  cursor: "pointer", fontFamily: "'Outfit', sans-serif", fontWeight: 500,
+                  fontSize: 15, color: viewMode === v.id ? "#fff" : "var(--deep)",
+                  cursor: "pointer", fontWeight: 700,
                 }}
               >
                 {v.label}
               </button>
             ))}
           </div>
-        </div>
-      </div>
-
-      <div style={{ maxWidth: 1100, margin: "0 auto", padding: "24px 24px 60px" }}>
 
         {viewMode === "map" ? (
           /* ─── MAP VIEW ─── */
@@ -819,10 +773,10 @@ function CodingTreeMap() {
                 }}>
                   <span style={{ fontSize: 24 }}>{lg.icon}</span>
                   <div>
-                    <h2 style={{ fontSize: 18, fontWeight: 700, color: LEVEL_COLORS[lg.id].text }}>
+                    <h2 style={{ fontSize: 26, fontWeight: 700, color: LEVEL_COLORS[lg.id].text }}>
                       Poziom {levelIdx + 1}: {lg.label}
                     </h2>
-                    <div style={{ fontSize: 12, color: "var(--text-dim)" }}>
+                    <div style={{ fontSize: 15, color: "var(--text-dim)" }}>
                       Wiek {lg.age} lat • {lg.ranks.length} stopnie
                     </div>
                   </div>
@@ -851,8 +805,8 @@ function CodingTreeMap() {
 
             <div>
               <div style={{ marginBottom: 16, paddingBottom: 12, borderBottom: "1px solid var(--border)" }}>
-                <h2 style={{ fontSize: 18, fontWeight: 700 }}>Ścieżki boczne</h2>
-                <div style={{ fontSize: 12, color: "var(--text-dim)" }}>Dla chętnych, obok drogi pasów</div>
+                <h2 style={{ fontSize: 26, fontWeight: 700 }}>Ścieżki boczne</h2>
+                <div style={{ fontSize: 15, color: "var(--text-dim)" }}>Dla chętnych, obok drogi pasów</div>
               </div>
               <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                 {SIDE_PATHS.map(path => (
@@ -875,7 +829,7 @@ function CodingTreeMap() {
                   aria-expanded={selected === mod.id}
                   onClick={() => toggle(mod.id)}
                   style={{
-                    width: "100%", textAlign: "left", color: "var(--text)", fontFamily: "'Outfit', sans-serif",
+                    width: "100%", textAlign: "left", color: "var(--text)",
                     background: selected === mod.id ? colors.dim : "var(--card)",
                     border: `1px solid ${selected === mod.id ? colors.main : "var(--border)"}`,
                     borderRadius: 12, padding: "14px 18px",
@@ -884,25 +838,25 @@ function CodingTreeMap() {
                   }}
                 >
                   <span style={{
-                    fontFamily: "'Fira Code', monospace", fontSize: 13, fontWeight: 600,
+                    fontSize: 15, fontWeight: 600,
                     color: colors.text, background: colors.dim,
                     padding: "4px 10px", borderRadius: 6, flexShrink: 0,
                   }}>
                     {mod.id}
                   </span>
                   <div style={{ flex: "1 1 180px", minWidth: 0 }}>
-                    <div style={{ fontSize: 15, fontWeight: 600 }}>{mod.title}</div>
-                    <div style={{ fontSize: 12, color: "var(--text-dim)" }}>{mod.subtitle}</div>
+                    <div style={{ fontSize: 17, fontWeight: 600 }}>{mod.title}</div>
+                    <div style={{ fontSize: 15, color: "var(--text-dim)" }}>{mod.subtitle}</div>
                     <div style={{ marginTop: 6 }}><StepTag mod={mod} /></div>
                   </div>
                   <div style={{ display: "flex", gap: 8, flexShrink: 0, alignItems: "center" }}>
                     <span style={{
-                      fontSize: 10, background: colors.dim, color: colors.text,
+                      fontSize: 14, background: colors.dim, color: colors.text,
                       padding: "3px 8px", borderRadius: 6,
                     }}>
                       {level.icon} {level.label}
                     </span>
-                    <span style={{ fontSize: 11, color: "var(--text-dim)" }}>{mod.duration}</span>
+                    <span style={{ fontSize: 14, color: "var(--text-dim)" }}>{mod.duration}</span>
                   </div>
                 </button>
                 {selected === mod.id && <Details mod={mod} onClose={() => toggle(mod.id)} />}
@@ -917,7 +871,7 @@ function CodingTreeMap() {
           marginTop: 40, padding: 24,
           background: "var(--card)", borderRadius: 16, border: "1px solid var(--border)",
         }}>
-          <div style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1.5, color: "var(--text-dim)", marginBottom: 14 }}>
+          <div style={{ fontSize: 14, fontWeight: 700, color: "var(--text-dim)", marginBottom: 14 }}>
             Schemat progresji
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
@@ -927,9 +881,9 @@ function CodingTreeMap() {
               { label: "Web (po S2)", ids: ["WEB1", "WEB2", "WEB3"] },
               { label: "Dane i AI (po PY2, opcjonalnie)", ids: ["DATA1"] },
             ].map(track => (
-              <div key={track.label} style={{ display: "flex", flexWrap: "wrap", gap: "2px 12px", fontSize: 13 }}>
+              <div key={track.label} style={{ display: "flex", flexWrap: "wrap", gap: "2px 12px", fontSize: 15 }}>
                 <span style={{ flex: "0 0 210px", color: "var(--text-muted)" }}>{track.label}</span>
-                <span style={{ fontFamily: "'Fira Code', monospace" }}>
+                <span style={{ fontWeight: 700 }}>
                   {track.ids.map((id, i) => (
                     <span key={id} style={{ color: LEVEL_COLORS[MODULES.find(m => m.id === id).level].text }}>
                       {i > 0 && <span style={{ color: "var(--text-dim)" }}> → </span>}{id}
@@ -939,13 +893,13 @@ function CodingTreeMap() {
               </div>
             ))}
           </div>
-          <div style={{ fontSize: 12, color: "var(--text-dim)", marginTop: 12, lineHeight: 1.6 }}>
+          <div style={{ fontSize: 15, color: "var(--text-dim)", marginTop: 12, lineHeight: 1.6 }}>
             Po module S2 (Scratch Zaawansowany) uczeń wybiera ścieżkę Python lub Web (lub obie równolegle).
             Ścieżka Python otwiera dodatkową gałąź Data & AI na poziomie Developer.
           </div>
         </div>
-      </div>
-    </div>
+      </main>
+    </>
   );
 }
 

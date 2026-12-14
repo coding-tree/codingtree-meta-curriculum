@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naukowiec i programista: do druku — Fundamenty myślenia</title>
+<meta name="description" content="Jedno zjawisko wyjaśniasz na dwa sposoby: jak działa i jak je zaprogramować.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../styl.css">
+</head>
+<body style="--deep: #00639f; --dim: #e1f1fb">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../../">Start</a>
+    <a href="../../../dzialy/">Działy</a>
+    <a href="../../../gry/" aria-current="true">Gry</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🔬</span>
+  <div>
+    <h1>Naukowiec i programista</h1>
+    <p>Jedno zjawisko wyjaśniasz na dwa sposoby: jak działa i jak je zaprogramować.</p>
+  </div>
+</div></header>
+<main class="wrap">
+<div class="game" data-game="naukowiec-i-programista">
+<section class="tools">
+  <p class="check"><button type="button" class="button" data-print>Drukuj</button> <a class="button second" href="../">Zagraj online</a></p>
+</section>
+<section>
+  <h2>W grupie</h2>
+  <p class="facts">cała grupa, 2 drużyny, 15 min</p>
+  <p>Naukowcy wyjaśniają, dlaczego zjawisko się dzieje. Programiści mówią, jak je zakodować. Za każde dobrze użyte pojęcie drużyna dostaje 1 punkt. Po każdym zjawisku zamiana ról.</p>
+  <p class="cutting">Wytnij paski i zegnij je na pół: z jednej strony zjawisko, z drugiej odpowiedzi dla osoby prowadzącej.</p>
+</section>
+</div>
+<div class="sheet visible">
+<div class="fold"><h3>Piłka odbija się od podłogi</h3><div><p><strong>Naukowiec:</strong> <span class="science">Przy uderzeniu piłka się ściska, a potem rozpręża i odpycha od podłogi. Za każdym razem traci trochę energii, więc odbija się coraz niżej.</span></p><p><strong>Programista:</strong> <span class="code">Zmienna prędkość_y. Co klatkę odejmij grawitację. Jeśli piłka dotyka podłogi, zmień znak prędkości i pomnóż ją przez 0.8.</span></p></div></div>
+<div class="fold"><h3>Lód topi się w szklance</h3><div><p><strong>Naukowiec:</strong> <span class="science">Ciepło z otoczenia przechodzi do lodu. Cząsteczki drgają coraz mocniej, aż przestają trzymać się w sztywnym układzie.</span></p><p><strong>Programista:</strong> <span class="code">Zmienna lód = 100. Powtarzaj: jeśli temperatura jest większa od 0, zmniejsz lód. Gdy lód = 0, zmień kostium na wodę.</span></p></div></div>
+<div class="fold"><h3>Dzień zmienia się w noc</h3><div><p><strong>Naukowiec:</strong> <span class="science">Ziemia obraca się wokół własnej osi w około 24 godziny, więc raz jesteśmy po stronie Słońca, raz po przeciwnej.</span></p><p><strong>Programista:</strong> <span class="code">Zmienna godzina rośnie w pętli od 0 do 23 i wraca do 0. Jeśli jest między 6 a 20, pokaż jasne tło, w przeciwnym razie ciemne.</span></p></div></div>
+<div class="fold"><h3>Magnes przyciąga spinacz</h3><div><p><strong>Naukowiec:</strong> <span class="science">Wokół magnesu jest pole magnetyczne. Działa na żelazo w spinaczu siłą, która rośnie, gdy spinacz jest bliżej.</span></p><p><strong>Programista:</strong> <span class="code">Zmierz odległość do magnesu. Jeśli jest mniejsza niż 150, przesuń spinacz w jego stronę. Im bliżej, tym większy krok.</span></p></div></div>
+<div class="fold"><h3>Echo w górach</h3><div><p><strong>Naukowiec:</strong> <span class="science">Dźwięk to fala. Odbija się od skały i wraca, a że potrzebuje na to czasu, słyszysz go drugi raz.</span></p><p><strong>Programista:</strong> <span class="code">Nagraj dźwięk. Czekaj tyle, ile trwa droga tam i z powrotem. Zagraj go jeszcze raz, ciszej.</span></p></div></div>
+<div class="fold"><h3>Plotka rozchodzi się po szkole</h3><div><p><strong>Naukowiec:</strong> <span class="science">Każda osoba mówi kilku następnym, więc wiedzących przybywa coraz szybciej. To sprzężenie zwrotne dodatnie. Zwalnia, gdy prawie wszyscy już wiedzą.</span></p><p><strong>Programista:</strong> <span class="code">Lista osób, które wiedzą. W pętli każda z nich dodaje do listy dwie losowe osoby. Zatrzymaj, gdy na liście są wszyscy.</span></p></div></div>
+<div class="fold"><h3>Cień jest długi wieczorem</h3><div><p><strong>Naukowiec:</strong> <span class="science">Słońce jest wtedy nisko, światło pada pod małym kątem i człowiek zasłania dłuższy kawałek ziemi.</span></p><p><strong>Programista:</strong> <span class="code">Długość cienia zależy od zmiennej wysokość_słońca: im jest mniejsza, tym większą długość ustaw.</span></p></div></div>
+<div class="fold"><h3>Rower hamuje</h3><div><p><strong>Naukowiec:</strong> <span class="science">Klocki trą o koło. Tarcie zamienia energię ruchu w ciepło, więc rower zwalnia.</span></p><p><strong>Programista:</strong> <span class="code">Jeśli hamulec jest wciśnięty, co klatkę zmniejsz prędkość. Jeśli prędkość jest mniejsza od 0, ustaw 0.</span></p></div></div>
+<div class="fold"><h3>Roślina rośnie w stronę okna</h3><div><p><strong>Naukowiec:</strong> <span class="science">Po ciemniejszej stronie łodyga rośnie szybciej, więc wygina się do światła.</span></p><p><strong>Programista:</strong> <span class="code">W pętli porównaj światło z lewej i z prawej. Obróć łodygę o 1 stopień w jaśniejszą stronę i dodaj kawałek.</span></p></div></div>
+<div class="fold"><h3>Woda wrze w czajniku</h3><div><p><strong>Naukowiec:</strong> <span class="science">Grzałka dostarcza energię. Około 100 stopni woda zamienia się w parę w całej objętości i powstają bąble.</span></p><p><strong>Programista:</strong> <span class="code">Powtarzaj aż temperatura = 100: zwiększ temperaturę o 1. Potem twórz klony bąbli i wyłącz grzałkę.</span></p></div></div>
+<div class="fold"><h3>Kostka do gry</h3><div><p><strong>Naukowiec:</strong> <span class="science">O wyniku decydują drobne różnice w rzucie, których nie umiemy zmierzyć, więc jest dla nas losowy. Każda ścianka ma szansę 1 na 6.</span></p><p><strong>Programista:</strong> <span class="code">Wylosuj liczbę od 1 do 6. Rzuć tysiąc razy, policz wyniki na liście i sprawdź, czy każdy wypada podobnie często.</span></p></div></div>
+<div class="fold"><h3>Huśtawka się waha</h3><div><p><strong>Naukowiec:</strong> <span class="science">Grawitacja ciągnie ją do najniższego punktu, ale rozpędzona mija go i leci dalej. To oscylacja. Bez popychania tarcie w końcu ją zatrzyma.</span></p><p><strong>Programista:</strong> <span class="code">Co klatkę zmień prędkość o małą część wychylenia, ale w przeciwną stronę. Potem dodaj prędkość do wychylenia.</span></p></div></div>
+<div class="fold"><h3>Balon klei się do ściany</h3><div><p><strong>Naukowiec:</strong> <span class="science">Po potarciu balon zbiera elektrony i ma ładunek ujemny. Odpycha elektrony w ścianie, więc bliżej zostaje ładunek dodatni, który go przyciąga.</span></p><p><strong>Programista:</strong> <span class="code">Zmienna ładunek rośnie, gdy pocierasz balon myszką. Jeśli ładunek &gt; 10 i balon dotyka ściany, zatrzymaj go tam.</span></p></div></div>
+<div class="fold"><h3>Korek na ulicy</h3><div><p><strong>Naukowiec:</strong> <span class="science">Jeden kierowca hamuje, następny musi zahamować trochę mocniej i zwolnienie przesuwa się do tyłu. Korek powstaje, choć nikt go nie planował. To emergencja.</span></p><p><strong>Programista:</strong> <span class="code">Każde auto to klon. Jeśli odległość do auta z przodu jest mała, zwolnij, w przeciwnym razie przyspiesz. Korek pojawi się sam.</span></p></div></div>
+</div>
+<script src="../../../gry.js"></script>
+</main>
+</body>
+</html>

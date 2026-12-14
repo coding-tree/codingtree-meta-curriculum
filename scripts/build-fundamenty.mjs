@@ -26,7 +26,7 @@ const colors = (color, dim) => `--deep: ${deep(color)}; --dim: ${dim}`;
 
 // base: droga z tej strony do fundamenty/; bar: pasek, który zostaje na ekranie
 function layout({ base, title, heading, icon, intro, tab, body, color = "#2b3a67", dim = "#e9ecf5", bar = "", jump = "" }) {
-  const tabs = [["start", "Start", base || "./"], ["dzialy", "Działy", `${base}dzialy/`], ["gry", "Gry", `${base}gry/`], ["projekt", "Projekt", `${base}projekt/`]];
+  const tabs = [["start", "Start", base || "./"], ["dzialy", "Działy", `${base}dzialy/`], ["gry", "Gry", `${base}gry/`]];
   return `<!DOCTYPE html>
 <html lang="pl">
 <!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
@@ -69,11 +69,10 @@ const card = ({ href, icon, title, text, count, color, dim }, h) => `<a class="c
   <span class="count">${count}</span>
 </a>`;
 
-function mainPage({ sections, games, project }) {
+function mainPage({ sections, games }) {
   const start = [
     { href: "dzialy/", icon: "🧩", title: "Działy", text: "Wszystkie pojęcia, ułożone tematami.", count: `${countSections(sections)}, ${countConcepts(sections)}`, color: "#5c6bc0", dim: "#e8eaf6" },
-    { href: "gry/", icon: "🎲", title: "Gry grupowe", text: "Gry z pojęciami dla całej grupy.", count: plural(games.length, "gra", "gry", "gier"), color: "#c8480c", dim: "#fdeee3" },
-    { href: "projekt/", icon: "🚀", title: "Mini projekt", text: project.desc, count: plural(project.steps.length, "krok", "kroki", "kroków"), color: "#00897b", dim: "#e0f2f1" },
+    { href: "gry/", icon: "🎲", title: "Gry", text: "Powtarzaj pojęcia sam lub sama, w grupie albo z wydrukiem.", count: plural(games.length, "gra", "gry", "gier"), color: "#c8480c", dim: "#fdeee3" },
   ];
   return layout({
     base: "", tab: "start", title: "Coding Tree — Fundamenty myślenia", heading: "Fundamenty myślenia",
@@ -108,6 +107,25 @@ ${sections.filter((s) => s.group === g.slug).map((s) => card({ href: `${s.slug}/
   });
 }
 
+// Projekt na końcu działu; concepts to lista "dział/pojęcie".
+function projectPart({ project }, section, sections) {
+  const links = project.concepts.map((ref) => {
+    const [from, slug] = ref.split("/");
+    const concept = sections.find((s) => s.slug === from)?.concepts.find((c) => c.slug === slug);
+    if (!concept) throw new Error(`Nie ma pojęcia ${ref}`);
+    return `<a href="${from === section ? "" : `../${from}/`}#${slug}">${esc(concept.name)}</a>`;
+  });
+  return `
+<section class="project" id="${project.slug}">
+  <h2>${esc(project.title)}</h2>
+  <p>${esc(project.desc)}</p>
+  <ol class="steps">
+${project.steps.map((step) => `    <li>${esc(step)}</li>`).join("\n")}
+  </ol>
+  <p><strong>Użyjesz pojęć:</strong> ${links.join(", ")}</p>
+</section>`;
+}
+
 function sectionPage({ groups, sections, presentations }, i) {
   const s = sections[i], prev = sections[i - 1], next = sections[i + 1];
   // Pojęcia przeniesione stąd do innego działu: stary link #pojęcie prowadzi na nowe miejsce.
@@ -140,7 +158,8 @@ ${part("W programowaniu", c.programming)}
 ${part("Pytanie", c.question)}
 ${part("Zadanie", c.task, " task")}
     </div>
-  </details>`).join("\n")}
+  </details>`).join("\n")}${s.project ? projectPart(s, s.slug, sections) : ""}
+  <p class="check"><strong>Sprawdź się:</strong> <a class="button" href="../../gry/co-to-za-pojecie/#${s.slug}">Quiz z tego działu</a> <a class="button second" href="../../gry/fiszki/#${s.slug}">Fiszki</a></p>
 </div>
 <aside>
 ${slides.length ? `<section class="slides" id="prezentacje">
@@ -166,28 +185,115 @@ ${siblings.map((t) => `    <li><a href="../${t.slug}/"><span aria-hidden="true">
   });
 }
 
+// Początki słów, po których poznajemy słowo w innej formie (atom, atomów). Dopisek w nawiasie się nie liczy.
+export const stems = (text) => (text.replace(/\(.*?\)/g, "").toLowerCase().match(/\p{L}{3,}/gu) ?? [])
+  .map((w) => w.slice(0, w.length > 5 ? -2 : w.length > 3 ? -1 : undefined));
+
+// Pytanie w quizie: wyjaśnienie z zasłoniętą nazwą albo własny tekst z pola clue.
+export const clue = (c) => c.clue ?? c.explain.replace(/\p{L}+/gu, (w) => stems(c.name).some((s) => w.toLowerCase().startsWith(s)) ? "____" : w);
+
 function gamesPage({ games }) {
   return layout({
-    base: "../", tab: "gry", title: "Gry grupowe — Fundamenty myślenia", heading: "Gry grupowe", icon: "🎲", intro: "Gry z pojęciami dla całej grupy.", color: "#c8480c", dim: "#fdeee3",
-    body: games.map((g) => `<section class="game">
-  <h2>${esc(g.title)}</h2>
-  <p class="facts">${esc(g.players)}, ${esc(g.time)}</p>
-  <p>${esc(g.rules)}</p>
-  <p class="muted">Materiały: ${esc(g.materials)}</p>
-</section>`).join("\n"),
+    base: "../", tab: "gry", title: "Gry — Fundamenty myślenia", heading: "Gry", icon: "🎲", color: "#c8480c", dim: "#fdeee3",
+    intro: "Powtarzaj pojęcia w przeglądarce. W każdą grę można też zagrać w grupie i każdą można wydrukować.",
+    body: `<div class="grid three">
+${games.map((g) => card({ href: `${g.slug}/`, icon: g.icon, title: g.title, text: g.desc, count: `1 osoba albo grupa, ${g.group.time}`, color: g.color, dim: g.dim }, "h2")).join("\n")}
+</div>`,
   });
 }
 
-function projectPage({ project }) {
+// Materiały do druku. Są widoczne na stronie druk/, a ukryte na stronie gry, gdzie gra w przeglądarce (gry.js) bierze z niego pytania i karty, więc treść jest w jednym miejscu.
+const sheets = {
+  "co-to-za-pojecie": ({ sections }) => [
+    ...sections.map((s) => `<section class="quiz" data-section="${s.slug}">
+  <h2>${esc(s.title)}</h2>
+  <p class="names">${[...s.concepts].sort((a, b) => a.name.localeCompare(b.name, "pl")).map((c) => `<span>${esc(c.name)}</span>`).join(" ")}</p>
+  <ol>
+${s.concepts.map((c) => `    <li data-name="${esc(c.name)}" data-slug="${c.slug}" data-explain="${esc(c.explain)}" data-hint="${esc(c.analogy)}">${esc(clue(c))}</li>`).join("\n")}
+  </ol>
+</section>`),
+    `<section class="answers">
+  <h2>Odpowiedzi</h2>
+${sections.map((s) => `  <p data-section="${s.slug}"><strong>${esc(s.title)}:</strong> ${s.concepts.map((c, i) => `${i + 1}. ${esc(c.name)}`).join(", ")}</p>`).join("\n")}
+</section>`].join("\n"),
+  "fiszki": ({ sections }) => sections.map((s) => `<section data-section="${s.slug}">
+  <h2>${esc(s.title)}</h2>
+${s.concepts.map((c) => `  <div class="fold" data-name="${esc(c.name)}" data-slug="${c.slug}"><h3>${esc(c.name)}</h3><p>${esc(c.explain)}</p></div>`).join("\n")}
+</section>`).join("\n"),
+  "lancuch-pojec": ({ sections }) => `<div class="cards">
+${sections.flatMap((s) => s.concepts.filter((c) => c.forbidden).map((c) => `<div class="cut" data-section="${s.slug}" data-slug="${c.slug}" data-name="${esc(c.name)}" data-explain="${esc(c.explain)}" data-stop="${[...stems(c.name), ...stems(c.forbidden.join(" "))].join(" ")}"><h3>${esc(c.name)}</h3><ul>${c.forbidden.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>`)).join("\n")}
+</div>`,
+  "buduj-system": ({ systems }) => [
+    ...systems.map((s) => `<section class="system" data-example="${esc(s.example)}">
+  <h2>${esc(s.title)}</h2>
+  <div class="cards">${s.elements.map((e) => `<div class="cut"><h3>${esc(e)}</h3></div>`).join("")}</div>
+</section>`),
+    `<section class="answers">
+  <h2>Przykładowe rozwiązania</h2>
+${systems.map((s) => `  <p><strong>${esc(s.title)}.</strong> ${esc(s.example)}</p>`).join("\n")}
+</section>`].join("\n"),
+  "naukowiec-i-programista": ({ phenomena }) => phenomena.map((p) => `<div class="fold"><h3>${esc(p.title)}</h3><div><p><strong>Naukowiec:</strong> <span class="science">${esc(p.science)}</span></p><p><strong>Programista:</strong> <span class="code">${esc(p.code)}</span></p></div></div>`).join("\n"),
+};
+
+// Działy, które można wybrać w grze. Gry bez pojęć z działów nie mają wyboru.
+function gameSections({ sections }, game) {
+  return game.slug === "lancuch-pojec" ? sections.filter((s) => s.concepts.some((c) => c.forbidden))
+    : ["co-to-za-pojecie", "fiszki"].includes(game.slug) ? sections : [];
+}
+
+const sectionPicker = (sections) => sections.length ? `  <p class="pick"><label for="dzial">Dział</label> <select id="dzial">
+    <option value="">Wszystkie</option>
+${sections.map((s) => `    <option value="${s.slug}">${esc(s.title)}</option>`).join("\n")}
+  </select></p>
+` : "";
+
+const groupRules = (game) => `  <h2>W grupie</h2>
+  <p class="facts">${esc(game.group.players)}, ${esc(game.group.time)}</p>
+  <p>${esc(game.group.rules)}</p>`;
+
+// Osobna strona z materiałami: widać je na ekranie tak, jak się wydrukują.
+function printPage(content, game) {
   return layout({
-    base: "../", tab: "projekt", title: "Mini projekt — Fundamenty myślenia", heading: project.title.replace(/^🚀 /u, ""), icon: "🚀", intro: project.desc, color: "#00897b", dim: "#e0f2f1",
-    body: `<ol class="steps">
-${project.steps.map((step) => `  <li>${esc(step)}</li>`).join("\n")}
-</ol>
-<section class="used">
-  <h2>Wykorzystane pojęcia</h2>
-  <p>${project.concepts.map(esc).join(", ")}</p>
-</section>`,
+    base: "../../../", tab: "gry", title: `${game.title}: do druku — Fundamenty myślenia`, heading: game.title, icon: game.icon, intro: game.desc, color: game.color, dim: game.dim,
+    body: `<div class="game" data-game="${game.slug}">
+<section class="tools">
+${sectionPicker(gameSections(content, game))}  <p class="check"><button type="button" class="button" data-print>Drukuj</button> <a class="button second" href="../">Zagraj online</a></p>
+</section>
+<section>
+${groupRules(game)}
+  <p class="cutting">${esc(game.print)}</p>
+</section>
+</div>
+<div class="sheet visible">
+${sheets[game.slug](content)}
+</div>
+<script src="../../../gry.js"></script>`,
+  });
+}
+
+function gamePage(content, game) {
+  return layout({
+    base: "../../", tab: "gry", title: `${game.title} — Fundamenty myślenia`, heading: game.title, icon: game.icon, intro: game.desc, color: game.color, dim: game.dim,
+    body: `<div class="game" data-game="${game.slug}">
+<section class="solo">
+  <h2>Gra dla jednej osoby</h2>
+  <p>${esc(game.solo)}</p>
+${sectionPicker(gameSections(content, game))}  <div class="play"></div>
+  <noscript><p>Ta gra potrzebuje włączonego JavaScriptu. Strona do druku działa bez niego.</p></noscript>
+</section>
+<section class="together">
+${groupRules(game)}
+${game.slug === "lancuch-pojec" ? `  <div class="timer"></div>\n` : ""}</section>
+<section class="paper">
+  <h2>Do druku</h2>
+  <p>${esc(game.print)}</p>
+  <p><a class="button" href="druk/">Strona do druku</a></p>
+</section>
+</div>
+<div class="sheet">
+${sheets[game.slug](content)}
+</div>
+<script src="../../gry.js"></script>`,
   });
 }
 
@@ -219,7 +325,12 @@ export function buildPages(content) {
       [`fundamenty/${s.slug}/index.html`, redirectPage(`../dzialy/${s.slug}/`, s.title)],
     ])),
     "fundamenty/gry/index.html": gamesPage(content),
-    "fundamenty/projekt/index.html": projectPage(content),
+    ...Object.fromEntries(content.games.flatMap((g) => [
+      [`fundamenty/gry/${g.slug}/index.html`, gamePage(content, g)],
+      [`fundamenty/gry/${g.slug}/druk/index.html`, printPage(content, g)],
+    ])),
+    // Dawna zakładka „Projekt”
+    "fundamenty/projekt/index.html": redirectPage("../dzialy/oddzialywania-i-wplyw/#pole-wplywu", "Pole wpływu"),
   };
 }
 

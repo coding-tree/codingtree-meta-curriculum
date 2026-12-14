@@ -82,6 +82,31 @@ test("sections link to their presentations", () => {
   assert.deepEqual([...used].sort(), Object.keys(content.presentations).sort(), "every listed presentation is used");
 });
 
+test("a project sits in its section and links to the concepts it uses", () => {
+  const withProject = content.sections.filter((s) => s.project);
+  assert.ok(withProject.length > 0);
+  for (const s of content.sections) {
+    const html = pages[`fundamenty/dzialy/${s.slug}/index.html`];
+    assert.equal(html.includes('class="project"'), Boolean(s.project), s.slug);
+    if (!s.project) continue;
+    const part = html.split(`<section class="project" id="${s.project.slug}">`)[1].split("</section>")[0];
+    assert.equal(part.split("<li>").length - 1, s.project.steps.length);
+    const links = [...part.matchAll(/href="([^"]*)#([^"]+)"/g)];
+    assert.equal(links.length, s.project.concepts.length);
+    for (const [, page, slug] of links) {
+      const target = new URL(page ? `${page}index.html` : "", new URL(`fundamenty/dzialy/${s.slug}/index.html`, root));
+      const path = target.href.slice(root.href.length);
+      assert.ok(pages[path]?.includes(`<details id="${slug}">`), `${page}#${slug}`);
+    }
+  }
+});
+
+test("the old project address leads to the project in its section", () => {
+  const target = "../dzialy/oddzialywania-i-wplyw/#pole-wplywu";
+  assert.ok(pages["fundamenty/projekt/index.html"].includes(`location.replace("${target}"`));
+  assert.ok(pages["fundamenty/dzialy/oddzialywania-i-wplyw/index.html"].includes('id="pole-wplywu"'));
+});
+
 test("a moved concept keeps its old link", () => {
   const moved = content.sections.flatMap((s) => s.concepts.filter((c) => c.movedFrom).map((c) => [c.movedFrom, c.slug, s.slug]));
   assert.ok(moved.length > 0);
@@ -98,8 +123,8 @@ test("code examples are Python or Scratch, not JavaScript", () => {
       assert.doesNotMatch(c.programming, /\b(let|const|function|console|React|JSON|setInterval|onClick)\b|Math\.|===|&&|\/\/|;\s*\}|\) \{|\b(true|false)\b/, `${s.slug}#${c.slug}`);
 });
 
-test("every page has the four tabs, each with its own address", () => {
-  const tabs = { "Start": "", "Działy": "dzialy/", "Gry": "gry/", "Projekt": "projekt/" };
+test("every page has the three tabs, each with its own address", () => {
+  const tabs = { "Start": "", "Działy": "dzialy/", "Gry": "gry/" };
   for (const [path, html] of Object.entries(pages)) {
     if (html.includes("location.replace(")) continue;
     for (const [label, address] of Object.entries(tabs)) {
@@ -111,9 +136,9 @@ test("every page has the four tabs, each with its own address", () => {
   }
 });
 
-test("the main page leads to sections, games and the project", () => {
+test("the main page leads to sections and games", () => {
   const main = pages["fundamenty/index.html"].split("<main")[1];
-  for (const href of ["dzialy/", "gry/", "projekt/"]) assert.ok(main.includes(`href="${href}"`), href);
+  for (const href of ["dzialy/", "gry/"]) assert.ok(main.includes(`href="${href}"`), href);
 });
 
 test("the section list shows every group with its sections, in page order", () => {
