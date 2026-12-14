@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pl">
+<!-- Plik generowany. Zmieniaj fundamenty/tresc.json i uruchom: node scripts/build-fundamenty.mjs -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buduj system — Fundamenty myślenia</title>
+<meta name="description" content="Z 10 elementów układasz działający system i rysujesz, co z czym się łączy.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styl.css">
+</head>
+<body style="--deep: #8e24aa; --dim: #f6e8f9">
+<div class="site"><div class="wrap">
+  <a class="home" href="../../../">Coding Tree</a>
+  <nav aria-label="Fundamenty myślenia">
+    <a href="../../">Start</a>
+    <a href="../../dzialy/">Działy</a>
+    <a href="../../gry/" aria-current="true">Gry</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <span class="icon" aria-hidden="true">🧩</span>
+  <div>
+    <h1>Buduj system</h1>
+    <p>Z 10 elementów układasz działający system i rysujesz, co z czym się łączy.</p>
+  </div>
+</div></header>
+<main class="wrap">
+<div class="game" data-game="buduj-system">
+<section class="solo">
+  <h2>Gra dla jednej osoby</h2>
+  <p>Narysuj elementy na kartce i połącz je strzałkami. Zaznacz, co wchodzi do systemu, a co z niego wychodzi. Potem porównaj z przykładem. Twój system może być inny.</p>
+  <div class="play"></div>
+  <noscript><p>Ta gra potrzebuje włączonego JavaScriptu. Strona do druku działa bez niego.</p></noscript>
+</section>
+<section class="together">
+  <h2>W grupie</h2>
+  <p class="facts">3-5 osób w grupie, 20 min</p>
+  <p>Każda grupa dostaje zestaw 10 elementów i układa z nich system: rysuje połączenia, opisuje przepływ, wejścia i wyjścia. Na koniec grupy pokazują swoje systemy i głosują na najlepszy.</p>
+</section>
+<section class="paper">
+  <h2>Do druku</h2>
+  <p>Wytnij elementy, każdy zestaw osobno. Przygotuj duży arkusz i markery. Przykładowe rozwiązania są na ostatniej stronie.</p>
+  <p><a class="button" href="druk/">Strona do druku</a></p>
+</section>
+</div>
+<div class="sheet">
+<section class="system" data-example="Panel słoneczny ładuje baterię, a bateria przewodem zasila żarówkę. Czujniki ruchu i światła wysyłają sygnały do programu. Gdy jest ciemno i ktoś idzie, program włącza żarówkę. Telefon przez router zmienia ustawienia, a przełącznik wyłącza wszystko ręcznie. Wejście: ruch i światło. Wyjście: świecenie.">
+  <h2>Inteligentna lampa</h2>
+  <div class="cards"><div class="cut"><h3>żarówka</h3></div><div class="cut"><h3>czujnik ruchu</h3></div><div class="cut"><h3>czujnik światła</h3></div><div class="cut"><h3>bateria</h3></div><div class="cut"><h3>panel słoneczny</h3></div><div class="cut"><h3>przewód</h3></div><div class="cut"><h3>przełącznik</h3></div><div class="cut"><h3>telefon</h3></div><div class="cut"><h3>router</h3></div><div class="cut"><h3>program</h3></div></div>
+</section>
+<section class="system" data-example="Gracz naciska pad, a konsola wysyła ruch przez router na serwer. Serwer łączy go z ruchem, który przysłał drugi gracz, pilnuje czasu na zegarze i zapisuje punkty w bazie wyników. Konsola pokazuje wynik na ekranie i gra dźwięk z głośnika. Wejście: przyciski. Wyjście: obraz i dźwięk.">
+  <h2>Gra online</h2>
+  <div class="cards"><div class="cut"><h3>gracz</h3></div><div class="cut"><h3>pad</h3></div><div class="cut"><h3>konsola</h3></div><div class="cut"><h3>ekran</h3></div><div class="cut"><h3>głośnik</h3></div><div class="cut"><h3>router</h3></div><div class="cut"><h3>serwer</h3></div><div class="cut"><h3>baza wyników</h3></div><div class="cut"><h3>drugi gracz</h3></div><div class="cut"><h3>zegar</h3></div></div>
+</section>
+<section class="system" data-example="Człowiek daje karmę rybie. Pompa przepycha wodę przez filtr, który ją czyści. Roślina dzięki lampie wytwarza tlen dla ryby. Termometr mierzy wodę i gdy jest za zimno, włącza się grzałka, a gdy dość ciepło, wyłącza. To sprzężenie zwrotne ujemne. Wejście: karma, światło, prąd. Wyjście: ciepło i zanieczyszczenia w filtrze.">
+  <h2>Akwarium</h2>
+  <div class="cards"><div class="cut"><h3>ryba</h3></div><div class="cut"><h3>woda</h3></div><div class="cut"><h3>roślina</h3></div><div class="cut"><h3>lampa</h3></div><div class="cut"><h3>filtr</h3></div><div class="cut"><h3>pompa</h3></div><div class="cut"><h3>grzałka</h3></div><div class="cut"><h3>termometr</h3></div><div class="cut"><h3>karma</h3></div><div class="cut"><h3>człowiek</h3></div></div>
+</section>
+<section class="system" data-example="Termometr, deszczomierz i wiatromierz wysyłają pomiary do mikrokomputera, który działa na baterię. Mikrokomputer zapisuje je na karcie pamięci i wysyła przez antenę do komputera w klasie. Komputer rysuje wykres, a uczeń sprawdza, czy brać kurtkę. Wejście: temperatura, deszcz, wiatr. Wyjście: wykres.">
+  <h2>Szkolna stacja pogody</h2>
+  <div class="cards"><div class="cut"><h3>termometr</h3></div><div class="cut"><h3>deszczomierz</h3></div><div class="cut"><h3>wiatromierz</h3></div><div class="cut"><h3>mikrokomputer</h3></div><div class="cut"><h3>bateria</h3></div><div class="cut"><h3>karta pamięci</h3></div><div class="cut"><h3>antena</h3></div><div class="cut"><h3>komputer w klasie</h3></div><div class="cut"><h3>wykres</h3></div><div class="cut"><h3>uczeń</h3></div></div>
+</section>
+<section class="system" data-example="Klient wrzuca monetę, czytnik ją rozpoznaje, a licznik dodaje pieniądze. Klient wybiera numer na klawiaturze. Jeśli pieniędzy wystarczy i czujnik widzi puszkę, silnik ją wypycha. Jeśli nie, wyświetlacz pokazuje komunikat. Lodówka cały czas chłodzi puszki. Wejście: moneta i numer. Wyjście: puszka i komunikat.">
+  <h2>Automat z napojami</h2>
+  <div class="cards"><div class="cut"><h3>moneta</h3></div><div class="cut"><h3>czytnik monet</h3></div><div class="cut"><h3>klawiatura</h3></div><div class="cut"><h3>licznik pieniędzy</h3></div><div class="cut"><h3>silnik</h3></div><div class="cut"><h3>puszka</h3></div><div class="cut"><h3>lodówka</h3></div><div class="cut"><h3>wyświetlacz</h3></div><div class="cut"><h3>czujnik puszek</h3></div><div class="cut"><h3>klient</h3></div></div>
+</section>
+<section class="answers">
+  <h2>Przykładowe rozwiązania</h2>
+  <p><strong>Inteligentna lampa.</strong> Panel słoneczny ładuje baterię, a bateria przewodem zasila żarówkę. Czujniki ruchu i światła wysyłają sygnały do programu. Gdy jest ciemno i ktoś idzie, program włącza żarówkę. Telefon przez router zmienia ustawienia, a przełącznik wyłącza wszystko ręcznie. Wejście: ruch i światło. Wyjście: świecenie.</p>
+  <p><strong>Gra online.</strong> Gracz naciska pad, a konsola wysyła ruch przez router na serwer. Serwer łączy go z ruchem, który przysłał drugi gracz, pilnuje czasu na zegarze i zapisuje punkty w bazie wyników. Konsola pokazuje wynik na ekranie i gra dźwięk z głośnika. Wejście: przyciski. Wyjście: obraz i dźwięk.</p>
+  <p><strong>Akwarium.</strong> Człowiek daje karmę rybie. Pompa przepycha wodę przez filtr, który ją czyści. Roślina dzięki lampie wytwarza tlen dla ryby. Termometr mierzy wodę i gdy jest za zimno, włącza się grzałka, a gdy dość ciepło, wyłącza. To sprzężenie zwrotne ujemne. Wejście: karma, światło, prąd. Wyjście: ciepło i zanieczyszczenia w filtrze.</p>
+  <p><strong>Szkolna stacja pogody.</strong> Termometr, deszczomierz i wiatromierz wysyłają pomiary do mikrokomputera, który działa na baterię. Mikrokomputer zapisuje je na karcie pamięci i wysyła przez antenę do komputera w klasie. Komputer rysuje wykres, a uczeń sprawdza, czy brać kurtkę. Wejście: temperatura, deszcz, wiatr. Wyjście: wykres.</p>
+  <p><strong>Automat z napojami.</strong> Klient wrzuca monetę, czytnik ją rozpoznaje, a licznik dodaje pieniądze. Klient wybiera numer na klawiaturze. Jeśli pieniędzy wystarczy i czujnik widzi puszkę, silnik ją wypycha. Jeśli nie, wyświetlacz pokazuje komunikat. Lodówka cały czas chłodzi puszki. Wejście: moneta i numer. Wyjście: puszka i komunikat.</p>
+</section>
+</div>
+<script src="../../gry.js"></script>
+</main>
+</body>
+</html>

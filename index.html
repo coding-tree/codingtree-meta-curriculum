@@ -4,219 +4,40 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Meta — Coding Tree</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg:      #09090f;
-  --bg2:     #0f0f1a;
-  --bg3:     #16162a;
-  --border:  #2a2a4a;
-  --border2: #3a3a6a;
-  --text:    #e8e8f0;
-  --muted:   #6060a0;
-  --green:   #00ff88;
-  --blue:    #4488ff;
-  --orange:  #ffaa00;
-  --pink:    #ff55ff;
-  --cyan:    #00ffff;
-  --font:    'Outfit', sans-serif;
-  --mono:    'DM Mono', monospace;
-}
-
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font);
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-header {
-  text-align: center;
-  padding: 60px 20px 40px;
-}
-
-header h1 {
-  font-size: 42px;
-  font-weight: 900;
-  letter-spacing: -1px;
-  margin-bottom: 8px;
-}
-header h1 .meta { color: var(--cyan); }
-header h1 .curriculum { color: var(--green); }
-
-header p {
-  font-size: 15px;
-  color: var(--muted);
-  max-width: 520px;
-  line-height: 1.6;
-}
-
-header .badge {
-  display: inline-block;
-  margin-top: 14px;
-  padding: 4px 14px;
-  font-size: 11px;
-  font-weight: 600;
-  font-family: var(--mono);
-  color: var(--orange);
-  border: 1px solid var(--orange);
-  border-radius: 20px;
-  opacity: .8;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
-  max-width: 900px;
-  width: 100%;
-  padding: 0 24px 60px;
-}
-
-.card {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 28px 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  transition: border-color .2s, transform .2s;
-  text-decoration: none;
-  color: inherit;
-  position: relative;
-  overflow: hidden;
-}
-
-.card:hover {
-  border-color: var(--border2);
-  transform: translateY(-3px);
-}
-
-.card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 3px;
-}
-
-.card[data-accent="green"]::before  { background: var(--green); }
-.card[data-accent="cyan"]::before   { background: var(--cyan); }
-.card[data-accent="orange"]::before { background: var(--orange); }
-
-.card .version {
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 500;
-  padding: 3px 10px;
-  border-radius: 6px;
-  align-self: flex-start;
-}
-
-.card[data-accent="green"] .version  { color: var(--green); background: #00ff8812; }
-.card[data-accent="cyan"] .version   { color: var(--cyan); background: #00ffff12; }
-.card[data-accent="orange"] .version { color: var(--orange); background: #ffaa0012; }
-
-.card h2 {
-  font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -.3px;
-}
-
-.card .desc {
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 1.6;
-  flex: 1;
-}
-
-.card .features {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 4px;
-}
-
-.card .features span {
-  font-family: var(--mono);
-  font-size: 10px;
-  padding: 3px 8px;
-  border-radius: 4px;
-  background: var(--bg3);
-  border: 1px solid var(--border);
-  color: var(--muted);
-}
-
-.card .status {
-  font-size: 11px;
-  font-weight: 600;
-  margin-top: 4px;
-}
-
-footer {
-  padding: 30px 20px;
-  text-align: center;
-  font-size: 12px;
-  color: var(--muted);
-  font-family: var(--mono);
-}
-
-footer a {
-  color: var(--green);
-  text-decoration: none;
-}
-footer a:hover { text-decoration: underline; }
-</style>
+<meta name="description" content="Mapa pasów i fundamenty myślenia szkoły programowania Coding Tree.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fundamenty/styl.css">
 </head>
-<body>
-
-<header>
-  <h1><span class="meta">Meta</span> <span class="curriculum">Curriculum</span></h1>
-  <p>Materiały meta-strukturalne dla szkoły programowania Coding Tree. Interaktywna mapa ścieżek kursów i fundamenty myślenia komputacyjnego.</p>
-  <div class="badge">Coding Tree — Kołobrzeg</div>
-</header>
-
-<div class="grid">
-
-  <a class="card" href="meta-struktura/" data-accent="cyan">
-    <span class="version">v1 — current</span>
-    <h2>Curriculum Map</h2>
-    <p class="desc">Droga pasów Coding Tree — 13 stopni od Baby Bird do czarnego pasa, 4 ścieżki boczne i 10 modułów dla grup 9-17 lat.</p>
-    <div class="features">
-      <span>13 stopni</span>
-      <span>4 ścieżki boczne</span>
-      <span>10 modułów</span>
-      <span>mapa + lista</span>
-      <span>prerekwizyty</span>
-      <span>efekty kształcenia</span>
-    </div>
-    <div class="status" style="color: var(--cyan);">&#x2B22; Mapa pasów</div>
-  </a>
-
-  <a class="card" href="fundamenty/" data-accent="green">
-    <span class="version">v1 — current</span>
-    <h2>Fundamenty myślenia</h2>
-    <p class="desc">123 kluczowe pojęcia z nauki, matematyki i programowania dla dzieci 11-14 lat. Analogie, zadania, gry grupowe.</p>
-    <div class="features">
-      <span>123 pojęcia</span>
-      <span>20 działów</span>
-      <span>analogie z gier</span>
-      <span>3 gry grupowe</span>
-      <span>mini projekt</span>
-    </div>
-    <div class="status" style="color: var(--green);">&#x2B22; Fundamenty</div>
-  </a>
-
+<body style="--deep: #2b3a67; --dim: #e9ecf5">
+<div class="site"><div class="wrap">
+  <a class="home" href="./" aria-current="page">Coding Tree</a>
+  <nav aria-label="Meta Curriculum">
+    <a href="meta-struktura/">Mapa pasów</a>
+    <a href="fundamenty/">Fundamenty</a>
+  </nav>
+</div></div>
+<header><div class="wrap">
+  <div>
+    <h1>Meta Curriculum</h1>
+    <p>Materiały meta-strukturalne dla szkoły programowania Coding Tree z Kołobrzegu: mapa ścieżek kursów i fundamenty myślenia.</p>
+  </div>
+</div></header>
+<main class="wrap">
+<div class="grid three">
+<a class="card" href="meta-struktura/" style="--deep: #1f6b3b; --dim: #e4f3e8">
+  <span class="icon" aria-hidden="true">🌳</span>
+  <h2>Curriculum Map</h2>
+  <p>Droga pasów Coding Tree od Baby Bird do czarnego pasa dla grup 9-17 lat, z prerekwizytami i efektami kształcenia.</p>
+  <span class="count">13 stopni, 4 ścieżki boczne, 10 modułów</span>
+</a>
+<a class="card" href="fundamenty/" style="--deep: #5461af; --dim: #e8eaf6">
+  <span class="icon" aria-hidden="true">🧩</span>
+  <h2>Fundamenty myślenia</h2>
+  <p>Kluczowe pojęcia z nauki, matematyki i programowania dla dzieci 11-14 lat: analogie z gier, zadania i gry do powtarzania.</p>
+  <span class="count">20 działów, 123 pojęcia, 5 gier</span>
+</a>
 </div>
-
-<footer>
-  <a href="https://github.com/coding-tree/codingtree-meta-curriculum">github.com/coding-tree/codingtree-meta-curriculum</a> &middot; meta.codingtree.pl
-</footer>
-
+<p class="muted" style="margin-top: 48px; font-size: 15px">Kod strony: <a href="https://github.com/coding-tree/codingtree-meta-curriculum" style="color: var(--deep); font-weight: 700">GitHub</a></p>
+</main>
 </body>
 </html>
